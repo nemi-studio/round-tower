@@ -1,5 +1,6 @@
-node_modules/
-dist/
-.generated/
-.vercel/
+/node_modules/
+/dist/
+/.generated/
+/.vercel/
 .DS_Store
+.env*
