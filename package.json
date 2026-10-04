@@ -1,0 +1,1 @@
+{"name":"round-tower","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node tools/build.mjs","verify":"node tools/verify.mjs"},"devDependencies":{"esbuild":"0.25.12"},"engines":{"node":">=22"}}

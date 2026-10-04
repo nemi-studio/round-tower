@@ -1,0 +1,50 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {build} from 'esbuild';
+import './verify.mjs';
+
+// Packaging only. Original artwork and adaptive sources remain byte-for-byte
+// in artwork/. Fail loudly if the reviewed integration points ever change.
+fs.rmSync('.generated',{recursive:true,force:true});
+fs.cpSync('artwork','.generated',{recursive:true});
+function edit(file,fn){const p='.generated/'+file;fs.writeFileSync(p,fn(fs.readFileSync(p,'utf8')));}
+function replace(s,a,b){if(!s.includes(a))throw Error('Packaging anchor missing: '+a);return s.replace(a,b);}
+edit('stage2-route/loop.js',s=>{
+ s=replace(s,"document.body.prepend(canvas);",'');
+ s=s.slice(0,s.indexOf('function frame(t,'));
+ return s+'export const loop={renderAt,renderer,camera,range,walk,early,collar,assembly,tower,threshold,sharedStair,opened,info:PATH_INFO};\n';
+});
+edit('stage2-craft/craft.js',s=>{
+ s=replace(s,"await import('../stage2-route/loop.js');","import {loop} from '../stage2-route/loop.js';");
+ s=replace(s,"new URLSearchParams(location.search).has('local-proof')",'false');
+ return s.slice(0,s.indexOf('window.craft='));
+});
+edit('stage2-final/renderer.js',s=>{
+ s="import {loop} from '../stage2-route/loop.js';\n"+s;
+ return s.slice(0,s.indexOf('// References support verification'))+'export {loop};\n';
+});
+edit('public/runtime.js',s=>{
+ const start=s.indexOf(' // These compatibility nodes'),end=s.indexOf(" canvas.id='world'");
+ if(start<0||end<0)throw Error('Runtime packaging anchor missing');
+ s=s.slice(0,start)+" const {loop:scene}=await import('../stage2-final/renderer.js');\n const renderer=scene.renderer,canvas=renderer.domElement;\n"+s.slice(end);
+ s=replace(s,"import {RenderMeter} from './meter.js';","import {RenderMeter} from './meter.js';\nimport {installLook} from '../../src/look.js';");
+ s=replace(s,'originalFrame=scene.frame.bind(scene),','');
+ s=replace(s,' const quality=new AdaptiveQuality()', ' const look=installLook(renderer,canvas);\n const quality=new AdaptiveQuality()');
+ s=replace(s,'  renderLive(t);','  look.advance(interval===null?0:Math.min(interval/1000,.06));\n  renderLive(t);');
+ const a=s.indexOf(' async function withExport('),b=s.indexOf(' let visibilityResume=false;');
+ if(a<0||b<0)throw Error('Export removal anchor missing');
+ s=s.slice(0,a)+s.slice(b);
+ const c=s.indexOf(' const experience={'),d=s.indexOf(' renderLive(0);');
+ s=s.slice(0,c)+` const experience={pause,resume,
+  restart(){pause();visibilityResume=false;time=0;origin=0;epoch=null;look.reset();renderLive(0);resume();},
+  dispose(){pause();meter.clear();look.dispose();renderer.setSize=originalSize;renderer.dispose();canvas.remove();}
+ };\n`+s.slice(d);
+ return s;
+});
+fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');fs.cpSync('static','dist',{recursive:true});
+const result=await build({entryPoints:['src/boot.js'],bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
+const entry=Object.keys(result.metafile.outputs).find(k=>result.metafile.outputs[k].entryPoint==='src/boot.js');
+fs.writeFileSync('dist/index.html',fs.readFileSync('src/index.html','utf8').replace('__BOOT__','/'+entry.replace(/^dist\//,'')));
+fs.copyFileSync('src/shell.css','dist/shell.css');
+fs.writeFileSync('.generated/build-meta.json',JSON.stringify(result.metafile,null,2));
+console.log('Static public build ready. Studio and export entry points excluded.');

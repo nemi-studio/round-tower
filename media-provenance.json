@@ -1,0 +1,23 @@
+{
+  "plate": {
+    "source": "work/stage2-final/01-tower-4k.png",
+    "treatment": "locked Stage 2 / B, tower unchanged",
+    "output": "1600 × 900 JPEG"
+  },
+  "film": {
+    "source": "outputs/stage2-final/NEMI-003-04-recognition-and-seam.mp4",
+    "start": 493.4411725213754,
+    "duration": 30,
+    "frames": 720,
+    "fps": 24,
+    "output": "1280 × 720 H.264, all source frames retained"
+  },
+  "social": {
+    "source": "same locked tower plate",
+    "size": [
+      1200,
+      630
+    ],
+    "furniture": "Nemi / Research 003 / Round Tower"
+  }
+}
