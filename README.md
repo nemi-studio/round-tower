@@ -4,7 +4,7 @@ Static public presentation of the locked Stage 2 / B — Medium Parity artwork.
 
 ## Build
 
-Node 22 or later. Run `npm ci`, then `npm run build`. Serve only `dist/`.
+Node 24.x (the pinned Vercel runtime). Run `npm ci`, then `npm run build`. Serve only `dist/`.
 Vercel uses the same command and output directory. No API, database, runtime secrets, or export service is required.
 
 ## Structure
@@ -37,3 +37,11 @@ GitHub repository → Vercel static project. The review branch deploys previews;
 ## Physical-device qualification
 
 The retained Apple M5 Pro / Chrome 154 / ANGLE Metal reference covers a real full loop at 1920 × 1080: completed-render mean 9.27 ms, p95 13.50 ms, p99 15.70 ms; GPU mean 5.85 ms, p95 9.34 ms, p99 10.66 ms. Initial and final tier 1.00, no automatic changes. This reports render cost, not a claim about headless presentation cadence. No lower-performance physical GPU is available; qualification remains open and does not block this preview.
+
+## Production verification
+
+The deployed review was compared to the locked renderer at 22 route samples and every frame of a 241-frame seam window. All matched exactly; no seam frame repeated. The exact boundary also passed with a nonzero visitor look offset. The 159 Stage 2 and 12 adaptive baseline files remain unchanged.
+
+The 390 × 844 browser fallback check recorded zero renderer module requests, zero WebGL contexts and zero canvases. Its 30-second muted inline film played successfully. Smaller fine-pointer, touch-tablet and reduced-motion cases passed the same isolation checks. Physical-phone testing is not claimed.
+
+The complete local production review, screenshots, build notes and QA evidence are retained in the parent workspace at `outputs/production/`; they are not included in the public static site.
