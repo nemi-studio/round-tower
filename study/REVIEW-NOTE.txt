@@ -1,0 +1,28 @@
+NEMI RESEARCH 003 — ROUND TOWER ARCHITECTURAL REALITY
+One proposal / plate review / 7 October 2026
+
+ARCHITECTURAL CHANGES
+• Four crossing flights retain their tread positions and primary silhouettes. Each now has explicit end landings and a short connection to a gallery, mezzanine or undercroft. Gallery rails are opened at the handoffs. Continuous rails replace the original stepped rail segments.
+• The travelled helical stair keeps its original treads and route. A continuous masonry belly supports it below; its remote ends connect to gallery landings.
+• Selected landings gain bearing courses, corbels or ties to existing structure. The low transverse bridge gains gallery abutments and pier feet; the great piers continue to the existing lower foundation.
+• Nine selected arcade bays acquire enclosed passage/chamber depth, solid spandrels and a second threshold. The two deepest chambers have lower inner vaults and offset openings. Selected lighter rooms reveal a rear gallery or stair fragment; not every opening is filled.
+• Selected arcade bases, capitals, archivolts and gallery cornices gain broad geometric profiles and shallow chamfers. No new surface texture, displacement, dense joint grid or decorative outline treatment.
+
+PLATE METHOD
+Current and refined architecture are freshly rendered using the same P1.5 material, physical lights, exposure and diffuse-bounce settings. These are matched static plate renders, not screenshots of the earlier baked live study. The three cameras and 1920 × 1080 framing are identical.
+The old graphic shadow constraint is removed on rebuilt bays and new geometry so recession and real occlusion produce their depth. It is retained on untouched architecture. There is no independent material or global lighting retune.
+
+ESTIMATED GEOMETRY / DRAW COST
+Current Tower: 209,452 triangles.
+Refined Tower: 224,428 triangles.
+Increase: 14,976 triangles / 7.15% / 44,928 non-indexed vertices.
+The proposal merges shared box, arch, landing and rail families into the same single opaque Tower surface batch: no necessary increase in opaque draw calls. A compact position/normal/UV representation of the added vertices would add approximately 1.37 MiB before indexing; lightmap storage is additional and unqualified.
+This is a geometry estimate, not a frame-time measurement. Bake cost, overdraw and live GPU timings remain to be measured after approval.
+
+PRESERVATION / CHECKS
+Study branch: study/tower-architectural-reality.
+The public renderer, complete route, camera timing/FOV, pace, 2A, 3B, Return Range and seam implementation were not edited. All 159 Stage 2 lock hashes and 12 adaptive-quality baseline hashes remain unchanged.
+A preliminary new-geometry clearance check sampled the canonical final approach (-12–0 s) and Tower path (0–60 s) every 0.1 s. No intrusion into the 0.65-unit envelope was found. The nearest revised surface was 2.011 units from the camera, on the underside of the helical stair. This is not a complete integrated-loop clearance or seam certification.
+The t=0 plate checks entry composition only. Revised Tower pixels are intentionally different. Full seam / State(T)=State(0), exact-frame determinism, motion at 1.00 and 0.70, and performance must be revalidated before any promotion.
+
+No public deployment. No full-loop render. Stop for visual review.
