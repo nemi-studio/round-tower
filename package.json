@@ -1,1 +1,22 @@
-{"name":"round-tower","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node tools/build.mjs","verify":"node tools/verify.mjs"},"devDependencies":{"esbuild":"0.25.12"},"engines":{"node":"24.x"},"dependencies":{"@nemi/ui":"file:vendor/nemi-ui-0.1.0.tgz"}}
+{
+  "name": "round-tower",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "test:ui": "node tools/ui-qa.cjs",
+    "test:contract": "node tools/ui-contract.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.62.1"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@nemi/ui": "file:vendor/nemi-ui-0.1.0.tgz"
+  }
+}

@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import './verify.mjs';
+const pkg=JSON.parse(fs.readFileSync('package.json')),lock=JSON.parse(fs.readFileSync('package-lock.json'));
+assert.equal(pkg.dependencies['@nemi/ui'],'file:vendor/nemi-ui-0.1.0.tgz');
+assert.equal(lock.packages['node_modules/@nemi/ui'].version,'0.1.0');
+for(const name of ['styles.css','fonts.css','tokens.css','base.css','button.css','panel.css'])assert.ok(fs.existsSync(fileURLToPath(import.meta.resolve('@nemi/ui/'+name))));
+assert.ok(import.meta.resolve('@nemi/ui/icons'));assert.ok(import.meta.resolve('@nemi/ui'));
+for(const group of ['dependencies','devDependencies'])for(const value of Object.values(pkg[group]||{})){assert.ok(!/workspace:|\/Users\/|localhost|file:(?:\/|\.\.)/.test(value));}
+const html=fs.readFileSync('src/index.html','utf8'),css=fs.readFileSync('src/shell.css','utf8'),boot=fs.readFileSync('src/boot.js','utf8');
+assert.ok(!html.includes('<body class="nemi-root">'));
+assert.ok(html.includes('nemi-entry nemi-root'));assert.ok(html.includes('nemi-leave'));
+assert.ok(css.includes('#experience { position: fixed; inset: 0; pointer-events: none; }'));
+assert.ok(css.includes('#world { pointer-events: auto;'));assert.ok(css.includes('#leave { pointer-events: auto;'));
+assert.ok(boot.includes("if(!loading)loading=import('./live.js')"));
+const installed=JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.resolve('@nemi/ui'))),'../package.json')));assert.equal(Object.keys(installed.dependencies||{}).length,0);
+const meta=JSON.parse(fs.readFileSync('.generated/build-meta.json'));const entry=Object.values(meta.outputs).find(x=>x.entryPoint==='src/boot.js');assert.ok(entry.cssBundle);assert.ok(!Object.keys(entry.inputs).some(x=>x.startsWith('.generated/')));
+assert.deepEqual(JSON.parse(fs.readFileSync('vercel.json')).rewrites,[{source:'/passage',destination:'/index.html'}]);
+console.log('Shared package exports, pinned install, lazy renderer boundary and CSS isolation pass.');
