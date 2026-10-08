@@ -1,0 +1,57 @@
+{
+  "adapter": "apple / metal-3",
+  "checks": [
+    "Hanken font loaded",
+    "Mono font loaded",
+    "Shared outline icons inherit ink and are decorative",
+    "Comfortable controls have 44px targets",
+    "Unnamed icon controls are rejected",
+    "Unnamed overlays are rejected",
+    "Normal text and button variants exceed 4.5:1",
+    "Native modal owns focus",
+    "Tab remains inside modal",
+    "Escape restores triggering control",
+    "Keyboard focus has an ink ring",
+    "Reduced motion shortens UI transitions",
+    "Reference has no horizontal overflow at 390px",
+    "Tower entry retains only Enter",
+    "Tower enters its existing artwork",
+    "Tower live controls remain Leave only",
+    "Leave is keyboard reachable",
+    "Leave restores entry and Enter focus",
+    "Escape still leaves Tower",
+    "Tower mobile keeps the existing static fallback",
+    "Tower mobile fits the viewport",
+    "Tower reduced-motion keeps the existing static fallback",
+    "Tower reduced-motion fits the viewport",
+    "No browser exceptions"
+  ],
+  "errors": [],
+  "contrast": [
+    {
+      "a": "--nemi-ink",
+      "b": "--nemi-paper",
+      "ratio": 14.357275690121515
+    },
+    {
+      "a": "--nemi-ink-muted",
+      "b": "--nemi-paper",
+      "ratio": 5.308818798767749
+    },
+    {
+      "a": "--nemi-ink-muted",
+      "b": "--nemi-paper-muted",
+      "ratio": 4.896190497480428
+    },
+    {
+      "a": "--nemi-paper",
+      "b": "--nemi-action-hover",
+      "ratio": 6.016848384279128
+    },
+    {
+      "a": "--nemi-paper",
+      "b": "--nemi-action-active",
+      "ratio": 5.07508567433699
+    }
+  ]
+}

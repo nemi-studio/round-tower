@@ -65,6 +65,11 @@ explicitly not a lower-performance physical-device qualification. WebKit uses ma
 Option-Tab traversal for all native controls. Viewport screenshots avoid Playwright's
 full-page mobile capture temporarily changing touch capability.
 
+For strict WebKit CSP/console checks, add `--no-screenshots`: its screenshot engine
+injects a temporary inline `body {}` rule. Capture review images separately; keep all
+console assertions enabled. `NEMI_QA_AUTH_HELPER` optionally supplies authenticated
+test request headers from an external local helper, never from the deployed build.
+
 The existing shared package check runs unchanged against its development reference and
 Tower's development server. Its screenshot-freeze CSS requires that environment. Separate
 Tower and hosted-preview tests retain the production CSP without adding `unsafe-inline`.

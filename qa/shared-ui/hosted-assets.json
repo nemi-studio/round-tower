@@ -1,0 +1,200 @@
+{
+  "preview": "https://round-tower-bi1bm87x4-nemi2.vercel.app",
+  "files": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "bytes": 4148,
+      "sha256": "a9996c2de9c16da17adf3de2baeb613a0ea277b5a1139621cae04b1a0251054c",
+      "matchesLocal": true
+    },
+    {
+      "file": "favicon.png",
+      "status": 200,
+      "bytes": 9450,
+      "sha256": "2923a3ab7c0891a1dace00d6f66c24d271de193371e5776e5863626980932b51",
+      "matchesLocal": true
+    },
+    {
+      "file": "favicon.svg",
+      "status": 200,
+      "bytes": 3895,
+      "sha256": "d478530eb44cead55bad7f309da4cdc96923d98deaeb2bc2f3c4e9231d9204d7",
+      "matchesLocal": true
+    },
+    {
+      "file": "favicon-dark.svg",
+      "status": 200,
+      "bytes": 2543,
+      "sha256": "144b0814c2a5fe925266aced40cfc3ee86a8a4106741abe4993baa4d4a5e9bc8",
+      "matchesLocal": true
+    },
+    {
+      "file": "favicon-light.svg",
+      "status": 200,
+      "bytes": 2543,
+      "sha256": "a39fb9c0e2c3e27f6d3ed1938dafbc54ff18057e1909ed88632048f766d57a09",
+      "matchesLocal": true
+    },
+    {
+      "file": "og.jpg",
+      "status": 200,
+      "bytes": 233170,
+      "sha256": "a6abbd1c6cd418d1b6e6c0365523c27243ce6b5ca2f3ca4fbbfad5d0d1e48750",
+      "matchesLocal": true
+    },
+    {
+      "file": "media/plate.jpg",
+      "status": 200,
+      "bytes": 567730,
+      "sha256": "c0cfe251c8e4348490df381be85ee3a42bcc51c496fa6578f1837ac1438c5834",
+      "matchesLocal": true
+    },
+    {
+      "file": "media/film-poster.jpg",
+      "status": 200,
+      "bytes": 86611,
+      "sha256": "aab591a72adae8605e23757ebb91369fd02a1e3d8ca0e8028821c282d17dde0d",
+      "matchesLocal": true
+    },
+    {
+      "file": "media/passage-30s.mp4",
+      "status": 200,
+      "bytes": 35620957,
+      "sha256": "92244ab47268370c2494787b190d68dd57b68846d23e22bbcf88f13419816bce",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/entry-ELMJD5XA.js",
+      "status": 200,
+      "bytes": 5819,
+      "sha256": "3e0711c5c5a66c78693e230a3fb1ccd3ef414787a25d79e21f2ba58c3d101f80",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/halls-CXCGJJMT.js",
+      "status": 200,
+      "bytes": 3388,
+      "sha256": "6a3ba47ea4b7b3186e372c223530d8bf658101920c63f318f6b94086deb190fa",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/return-PJDZXRM6.js",
+      "status": 200,
+      "bytes": 1365,
+      "sha256": "c65072e185d1f5d137655b383ff102fc9621b03faea35dc2a9f7bcc1150d6933",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/chunk-PWLKQJ4R.js",
+      "status": 200,
+      "bytes": 4911,
+      "sha256": "52291b04796c03e7f35383ac2387d1ffd84dbb717bd31535750aa178694f82c9",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/craft-O5G4GWW4.js",
+      "status": 200,
+      "bytes": 620,
+      "sha256": "276ee94dde603a7802b30d0bed956cfb69e1496d60b3557b31af2df88dcd5367",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/material-JOGN77GC.js",
+      "status": 200,
+      "bytes": 2283,
+      "sha256": "57a73aa2f4179f7cf6745a06c8d47e5aca09077687f8e999629b131a7a9cd07e",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/renderer-BLGTYQC2.js",
+      "status": 200,
+      "bytes": 829,
+      "sha256": "51a456c028b166d90e2107db83d0efad22399d6524c5a6d4df45ba2604c9ce52",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/chunk-Q3YSO2ZE.js",
+      "status": 200,
+      "bytes": 16440,
+      "sha256": "f6a4906255566e728cf3d0881e3b502f7ac4136a32f049e95e99577de7355ec2",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/chunk-HY5Z4SUT.js",
+      "status": 200,
+      "bytes": 20172,
+      "sha256": "cf9fb970345f4f5812a5cbae5435d95b9af24424641c6d69c67ea08bc0257875",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/chunk-IHXXN77X.js",
+      "status": 200,
+      "bytes": 37408,
+      "sha256": "08b76852b3dac79fb5e042aa998f5d481fe02c246e43a36e5f85d9832f58f3e5",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/live-UXPE6LVS.js",
+      "status": 200,
+      "bytes": 6847,
+      "sha256": "494ec11bd629aea6f6354a0cff5610852998de29fa7761bc2f0b9de8898185ba",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/chunk-6AJRFI2K.js.LEGAL.txt",
+      "status": 200,
+      "bytes": 92,
+      "sha256": "cd43b8cb3360818a1ede143c0905ed678e9fe989253cabe6c7e2a63d4a7e9673",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/chunk-6AJRFI2K.js",
+      "status": 200,
+      "bytes": 511900,
+      "sha256": "1424f4ee205e17e83b1a299c5516fe293e26bd46a16e46abf46b4735a4bc6da5",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/fonts/jetbrains-mono-latin-KWGKDJVK.woff2",
+      "status": 200,
+      "bytes": 31340,
+      "sha256": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/fonts/jetbrains-mono-latin-ext-NWBRWGFO.woff2",
+      "status": 200,
+      "bytes": 11596,
+      "sha256": "9c38cb2d0d2d93c1ee6e21fa78db76f13ea7e15e15cc64214c7ca89b6aaa35c4",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/fonts/hanken-grotesk-latin-GE2RBYTR.woff2",
+      "status": 200,
+      "bytes": 34664,
+      "sha256": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/fonts/hanken-grotesk-latin-ext-VCUN24TX.woff2",
+      "status": 200,
+      "bytes": 19572,
+      "sha256": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2",
+      "matchesLocal": true
+    },
+    {
+      "file": "assets/entry-ITV4MFJ6.css",
+      "status": 200,
+      "bytes": 15616,
+      "sha256": "1509a3e6c6ba6f89315738d41674cadb139f4b31fbe3598e4953a40376a95430",
+      "matchesLocal": true
+    }
+  ],
+  "allExact": true,
+  "publicProduction": {
+    "status": 200,
+    "unchangedHTML": true,
+    "sha256": "83979c963e9e5d0b0d2cc1959b0b2ce6744c0e61edc94b6379e1d4bb04e4330f"
+  }
+}
