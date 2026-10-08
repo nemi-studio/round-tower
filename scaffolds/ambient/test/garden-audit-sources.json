@@ -1,0 +1,37 @@
+{
+  "mode": "Read-only audit; no Garden changes",
+  "files": [
+    {
+      "file": "ambient/webflow-embed.html",
+      "sha256": "cc3982dbe9891c56c9963e508f9333f2c250d5243517cba5632eab5124934f05"
+    },
+    {
+      "file": "ambient/public/embed.js",
+      "sha256": "ba8190e8b95b9ca36c3293b268048ae9b61b437542f8494c6a78047b4506b7ee"
+    },
+    {
+      "file": "ambient/src-entry.ts",
+      "sha256": "64b68ea84cbf07d15b22781d8c7f9e3185d15b9c5936a0365bd6790ff7a9e1ed"
+    },
+    {
+      "file": "src/ambient/runtime.ts",
+      "sha256": "004e506012e7cb2ef4c0e6b1b3b8bde5fe4b94bb29663e9f55ca758396b8f51a"
+    },
+    {
+      "file": "src/ambient/loop.ts",
+      "sha256": "390d066c17f88a10ec7da9dca8505958680c5e745b39387663cef7a33f791df0"
+    },
+    {
+      "file": "ambient/DEPLOYMENT.md",
+      "sha256": "4680dc9bf5021d403d01a23a3648b45bae01e2b93c93ef9a73a6891750a31e65"
+    },
+    {
+      "file": "AMBIENT-EMBED.md",
+      "sha256": "8cdaec915af26a95c1c577f1174d82e9e1aaa6483d5d3af550922afedd187419"
+    },
+    {
+      "file": "tests/ambient.test.ts",
+      "sha256": "c8d3990c36255cb7658bd77b57e956408581386a5dc522dad5619959af8ff93d"
+    }
+  ]
+}

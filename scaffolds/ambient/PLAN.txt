@@ -1,0 +1,319 @@
+NEMI RESEARCH 003 — ROUND TOWER AMBIENT
+Plan and non-artwork scaffold only · 8 October 2026
+
+STATUS
+
+The recommended final URL is https://tower.nemi.studio/ambient, in the existing Tower
+Vercel project. Nothing is deployed, connected to Webflow or imported by the public
+Tower build. The live Tower, UI preview, private P1.5 study and Garden are unchanged.
+
+This directory is deliberately outside src/, static/ and the build entry graph.
+frame.html is a non-rendering test page, not an ambient artwork implementation.
+Its adapter records clock values in a DOM element; it creates no canvas, WebGL
+context, architecture, camera, texture or visual animation. The labelled temporary
+SVG is not a proposed final poster or a rendering-language study.
+
+1. GARDEN AUDIT
+
+Read-only source: the existing the-garden-v3 checkout.
+
+ambient/webflow-embed.html:
+  Initial HTML poster beneath a lazy iframe; reserved 16:9 host. Width >=768 CSS px,
+  no reduced motion, no Save-Data. IntersectionObserver with no preload margin and
+  document visibility control creation. A disposable 1px low-power WebGL2 probe
+  checks context existence/loss, then releases it. Only then is the iframe created.
+  The frame is inert, aria-hidden, tabindex -1, pointer-events none, borderless and
+  uses strict-origin-when-cross-origin. Messages validate frame source and origin.
+  Width/preference invalidation removes the frame permanently for that page visit;
+  initial rejection also stays poster-only until reload. Hiding only pauses.
+
+ambient/public/embed.js:
+  A reusable mounting helper over an existing poster. It defers src until visible,
+  relays visibility and provides explicit cleanup. It does not itself implement the
+  full Webflow eligibility/probe policy. The self-contained Webflow block is the
+  more complete structural reference for this task.
+
+ambient/src-entry.ts and src/ambient/runtime.ts:
+  Entry defers the shared runtime import until locally visible. The runtime uses
+  the canonical Garden world/material modules, a source/origin-checked parent
+  visibility handshake, document visibility, IntersectionObserver, ResizeObserver,
+  pagehide/pageshow and a first completed GPU frame before revealing the canvas.
+  Import/GPU failures leave a transparent frame over the poster. Runtime cleanup
+  stops its loop and disposes resources. Reduced motion can draw a single frame.
+  AmbientLoop cancels RAF while paused, resumes with zero first delta, caps active
+  cadence at 30 fps and clamps long frame deltas. Garden also compacts its fixed
+  shot and applies a DPR floor.
+
+Tower reuses the embedding structure, not Garden's artwork-specific runtime:
+  - Keep the poster, lazy frame, trusted handshake, pause/resume and sticky refusal.
+  - Do not adopt Garden's fixed shot, compaction, 30 fps cap, delta clamp, DPR floor,
+    diagnostic URL or one-frame reduced-motion GPU behavior. Tower keeps its full
+    canonical route, physical pace, projection and approved quality controller.
+  - Add explicit ready/error replies and a bounded active-time boot timeout. Garden's
+    transparent failure path is retained, but Tower also removes a failed frame.
+  - Begin with hostActive=false and require the trusted parent before loading even
+    the test adapter. A direct visit to the test frame does not begin a workload.
+
+2. ELIGIBILITY DECISIONS AND THE GPU-HEALTH CONFLICT
+
+Use Garden's existing >=768px parent-page breakpoint provisionally; it is an existing
+Nemi embed breakpoint, not a newly invented one. Confirm it against the actual final
+Webflow section before release. Tower's current standalone threshold remains unchanged.
+The iframe's own width is NOT used as a device-class test: a desktop page can contain
+a smaller 16:9 block. The host owns eligibility and supplies the actual display size.
+
+Retain Tower's desktop-only safeguards as additional parent checks:
+  reject coarse primary pointer with no fine pointer; reject touch/coarse devices at
+  <=1100px; no UA sniffing. This preserves the existing treatment of hybrid devices
+  instead of admitting a landscape phone merely because it is wider than 768px.
+Reduced motion and Save-Data are absolute poster-only gates. An absent Save-Data API
+means unknown, not an affirmative data-saving request, matching Garden.
+
+Provisional active visibility is >=10% of the host rectangle, with no root margin,
+and a visible document. This avoids booting for a one-pixel fringe; validate the
+threshold in the final Webflow composition. A hidden block keeps the same iframe.
+
+IMPORTANT: “WebGL2 is healthy before creating an iframe” and “create no WebGL context
+if eligibility fails” cannot both be guaranteed by browser JavaScript. Garden's
+health probe necessarily creates a context, even when it discovers an unhealthy GPU.
+The existence of WebGL2RenderingContext alone cannot prove GPU health.
+
+This scaffold chooses the strict zero-probe interpretation:
+  1. Width, pointer, preference, visibility, required API and WebGL2 API checks create
+     no canvas/context. A failure here creates no iframe and fetches no child modules.
+  2. Only an otherwise eligible visible embed may load the shell/adapter. In the final
+     implementation, its one real renderer context must initialize and complete a
+     healthy first frame before the parent reveals the iframe. Failed initialization
+     disposes that context and frame and leaves the poster; there is no retry loop.
+
+Approval gate: accept this two-stage policy for actual GPU failures, OR explicitly
+permit Garden's disposable preflight context as an exception. The scaffold does not
+claim to solve this contradiction or certify a GPU. No real health probe exists here.
+
+3. ROUTE, SOURCE AND FILE BOUNDARY
+
+Current, non-published files:
+  scaffolds/ambient/PLAN.txt                 this audit, plan and release checklist
+  scaffolds/ambient/adapter.d.ts             proposed final adapter contract
+  scaffolds/ambient/clock.mjs                visibility-owned active clock
+  scaffolds/ambient/shell.mjs                trusted parent / adapter lifecycle
+  scaffolds/ambient/frame.html + frame.css   transparent test document; no controls
+  scaffolds/ambient/frame-entry.mjs          explicit test entry and parent allowlist
+  scaffolds/ambient/stub-adapter.mjs          time-only test double; NEVER ship
+  scaffolds/ambient/poster-placeholder.svg   labelled temporary 1920 x 1080 image
+  scaffolds/ambient/webflow-embed.html        generated, self-contained provisional block
+  scaffolds/ambient/webflow-embed.template.html  maintainable source of the block
+  scaffolds/ambient/demo.html                local review page; NEVER ship
+  scaffolds/ambient/tools/prepare.mjs        embeds the SVG and prepares the local demo
+  scaffolds/ambient/test/                    clock and cross-origin browser tests
+
+Future production layout, after approval (not created or wired now):
+  src/artwork/locked.js       one canonical final artwork factory/export consumed by
+                             BOTH standalone and ambient adapters, not a copied scene
+  src/ambient/index.html     artwork-only document, no normal @nemi/ui components
+  src/ambient/entry.js        eligibility/handshake and lazy final-adapter import
+  src/ambient/adapter.js     imports that same locked artwork and unchanged quality/meter
+  src/ambient/shell.js       reviewed shell/clock from this scaffold
+  static/ambient/poster.avif final approved 16:9 poster (format/bytes checked on Webflow)
+  dist/ambient/index.html    produced by the existing Tower build, after explicit wiring
+
+The exact final factory filename can follow the approved renderer's export shape;
+the invariant is ONE source identity, not a second artwork bundle maintained by hand.
+Current public runtime packaging installs look handlers and standalone behavior. It
+must not be imported blindly into the ambient frame. Expose the final canonical
+render primitive without those presentation side effects, then verify standalone
+pixel/state parity. Do not import the obsolete engraving runtime or study assets now.
+
+                         parent Webflow page
+       initial poster <- eligibility / visibility -> one lazy iframe
+                               |                         |
+                               | visibility              | request / ready / error
+                               v                         v
+                         ambient shell + active clock
+                                       |
+                               final approved adapter
+                                       |
+                       SAME canonical artwork / quality controller
+                                       |
+                           exact authored loop and seam
+
+4. MESSAGE CONTRACT — VERSION 1
+
+Child -> parent:
+  {type: 'tower-ambient:request-visibility', version: 1}
+Parent -> child:
+  {type: 'tower-ambient:visibility', version: 1, visible: boolean}
+Child -> parent:
+  {type: 'tower-ambient:ready', version: 1}
+  {type: 'tower-ambient:error', version: 1}
+
+ready means the first actual GPU frame completed and passed health checks in the
+FINAL adapter. The stub's ready is only a transport test and is not GPU evidence.
+error is terminal for that page visit. A missing reply times out after 30 seconds of
+active visible time; hidden time does not consume the timeout. Validate this budget
+against the actual final cold-load size before release. No continuous retries.
+
+Parent validates event.source === iframe.contentWindow AND event.origin === the
+configured route origin. Child validates source === parent, a referrer-derived
+origin on an explicit allowlist, version and boolean type. No wildcard targetOrigin.
+No message accepts camera time, look, quality, arbitrary URLs or material settings.
+Messages from unrelated frames cannot start, hide, reconfigure or dispose the artwork.
+
+No normal @nemi/ui components are rendered inside the frame. Parent controls remain
+interactive. No audio, autoplay media permission, pointer/wheel/touch/key listener,
+tab stop or focus call is installed by the frame. Future adapter must preserve this.
+
+5. TIME, PROJECTION, QUALITY AND LIFECYCLE
+
+The shell owns the sole requestAnimationFrame scheduler. It records elapsed active
+time from a monotonic epoch, with an internal start offset. Pausing cancels RAF and
+preserves the last rendered route time. The first resumed frame uses exactly that
+time; subsequent frames advance at the same physical pace. There is no catch-up for
+hidden wall time, speed change, idle RAF, polling interval or duplicated-frame seam.
+Loop normalization, camera orientation, projection, clipping and deterministic state
+remain owned by the canonical artwork, not this clock.
+
+Internal offset candidates remain t=0 and t=15 (or another approved pose). No query
+parameter or public setting exposes the offset. Whichever offset is approved, the
+full canonical 518.4411725213754-second route must play indefinitely, including the
+same exact impossible join. This scaffold does NOT validate that artwork seam.
+
+ResizeObserver caches the actual host dimensions outside the frame loop. The fixed
+16:9 wrapper avoids cropping; the adapter receives CSS dimensions independent of
+buffer scale. A defensive contain rectangle preserves 16:9 if a host is mis-sized.
+No per-frame layout measurement. Final non-16:9 design requires explicit approval.
+
+Start quality is 1.00. Import the approved 1.00 -> 0.85 -> 0.70 controller/meter exactly;
+do not copy its constants, lower the initial tier, add a DPR floor or expose controls.
+Only the drawing buffer changes. Keep production power preference until actual
+embedded-page testing justifies an approved ambient-only adjustment. Pause/resume
+suspends measurement and clears stale probes using the existing policy; inactive
+time must not be mistaken for a slow render. The stub tests none of these GPU costs.
+
+Lifecycle: no instance -> waiting for trusted visible parent -> lazy module load ->
+initialization -> completed first frame -> active / paused -> terminal disposal.
+An adapter module arriving after the block is hidden waits for visibility before
+initialization. Already-started asynchronous initialization must honor AbortSignal;
+if it finishes after disposal, dispose its result. No rendering occurs while paused.
+Resize while paused only caches dimensions; apply on resume. Invalid width/preferences,
+context loss or other fatal error ends the instance. BFCache pagehide pauses; pageshow
+resynchronizes. Permanent pagehide or an explicit host disposal event releases it.
+
+6. WEBFLOW / POSTER / DEPLOYMENT PLAN
+
+webflow-embed.html is self-contained, with an embedded labelled placeholder image,
+no external JavaScript, and ONE configurable AMBIENT_URL. Its reserved .invalid URL
+is deliberately not a live endpoint. Do not paste it into the live website. demo.html
+derives a local test-frame URL from its own location; no localhost address is committed.
+Final promotion replaces the placeholder src with the approved Webflow asset URL and
+AMBIENT_URL with the approved Tower ambient URL. Keep the poster in initial HTML.
+
+Create the final poster only from the locked final renderer at the chosen initial
+time and canonical 16:9 framing. Optimize its transfer size and use explicit intrinsic
+dimensions, empty decorative alt, no cover crop and no mobile film. The parent may
+reveal a completed artwork frame with a quiet 160ms opacity transition. The poster
+remains underneath and survives every failure. Reduced motion never loads the live iframe.
+
+Use the SAME Tower Vercel project; no additional domain or project. Final build must
+explicitly add the ambient entry and route. Nothing in this scaffold changes active
+build or route configuration.
+
+Current blocker: Tower's catch-all CSP has frame-ancestors 'none'. The final /ambient
+document needs a separate, complete CSP allowing ONLY the verified parent origins
+(candidate https://nemi.studio and https://www.nemi.studio, plus the exact Webflow staging
+origin when supplied). Preserve frame-ancestors 'none' on the standalone Tower. Do not
+merely append a looser CSP: multiple policies would still enforce the restrictive one.
+Do not allow every *.webflow.io site. Check for conflicting X-Frame-Options as well.
+The parent needs frame-src for the Tower origin and img-src for its final poster CDN.
+
+Verify /ambient and /ambient/ routing, asset URLs, MIME types, headers and cache behavior
+on the eventual Vercel preview. Cross-origin iframe QA needs an explicitly authorized
+publicly reachable staging deployment; never put a protection-bypass secret in the
+Webflow block. Production /ambient must be public without Vercel login. No staging
+access, security-header, domain or deployment settings are changed now.
+
+7. EXACT DEPENDENCIES STILL OPEN
+
+P1.5 rendering language:
+  Preferred, but final visual lock is NOT complete. The private integration reports
+  local fixed-light-map unevenness on segmented landings / curved recesses and fine
+  rail/chain aliasing at 0.70. Need an approved final surface/lighting implementation
+  and canonical source revision. Do not treat the existing real-time study as final.
+
+Integrated Tower architecture:
+  Round 2 circulation DESIGN is approved. Its study integration is implemented, with
+  technical clearance/seam/repeatability passing. Need final production-candidate
+  approval and incorporation in the single canonical production factory. No new
+  circulation design is requested; minor endpoint integration remains within its lock.
+
+Shared @nemi/ui:
+  Version 0.1.0 migration is committed and passes preview QA at
+  https://round-tower-bi1bm87x4-nemi2.vercel.app . Owner preview approval / production
+  promotion is still pending. Ambient itself needs no UI components. The containing
+  Nemi page may use the approved shared furniture outside the artwork rectangle.
+
+Final renderer QA:
+  Private study technical continuity passes; visual qualification is open. Need the
+  final production source and asset hashes, approved 1.00/.70 motion checks, exact
+  boundary / repeated-frame checks, and final 1080p/1440p performance measurements.
+  Also test real embedded-page workload, pause/resume, cold initialization and quality
+  changes separately from the standalone report. Lower-performance physical GPU
+  qualification remains unavailable; do not label simulation as a physical device.
+
+Presentation / infrastructure decisions:
+  Confirm actual Webflow parent + staging origins and layout breakpoint; accept the
+  two-stage GPU-health policy (or authorize the disposable-probe exception); choose
+  internal start offset and final poster after the lock; approve framing policy and
+  the eventual staging deployment. No final poster, ambient route or Webflow update now.
+
+8. TEST CHECKLIST
+
+Scaffold checks (implemented; results in test/):
+  [x] Active clock freezes exactly, cancels RAF, resumes without wall-time catch-up.
+  [x] Repeated events never create duplicate scheduler or iframe.
+  [x] Clock preserves elapsed physical pace and delegates normalization to the adapter.
+  [x] Narrow/touch, reduced-motion, Save-Data, missing APIs: poster only, no child fetch,
+      canvas or WebGL context. Initial refusal remains sticky through resize.
+  [x] Cross-origin request/visibility/ready/error, source/origin validation and failures.
+  [x] Hidden parent/child and offscreen pause; same-instance re-entry; BFCache lifecycle.
+  [x] Resize preserves 16:9; no public input listeners or focusable frame controls.
+  [x] Width/data/preference invalidation, explicit disposal, bounded no-ready timeout.
+  [x] Delayed module arrival while hidden waits; no background initialization or RAF.
+  [x] Production source locks and output graph exclude the scaffold.
+
+After final artwork lock; NOT performed or claimed here:
+  [ ] Same final canonical geometry/material/camera/quality source in both modes.
+  [ ] Exact State(T)=State(0), velocity/angular-velocity and frame progression, including
+      different internal offsets and pause/resume immediately around the seam.
+  [ ] Worst Tower motion and Long Hall at 1.00 / .70; no light-map pop, crawling, edge
+      instability or look offset. Same full route and pace; no shortened ambient route.
+  [ ] First completed GPU frame matches poster framing before reveal; injected GPU
+      failure/context loss retains poster and releases resources without retry loops.
+  [ ] Zero RAF, draws, GPU queries and route progression while offscreen/hidden.
+  [ ] 1920x1080 / 2560x1440 embedded performance, completed render cost mean/p95/p99,
+      GPU timings if available, warm-up exclusion and automatic tier history. Include
+      the surrounding Webflow page; record insertion/initialization spikes and bytes.
+  [ ] Actual M5 Pro and available lower-performance physical desktop/laptop; no false
+      physical-device claim. No mobile renderer qualification needed; fallback only.
+  [ ] Live quality changes drawing buffer only; no CSS/projection/time/material change.
+  [ ] Main Tower plate+film fallback unchanged; ambient fallback remains poster only.
+  [ ] Public staging /ambient iframe, exact parent origin allowlist and no auth screen.
+  [ ] Webflow staging scroll, navigation, focus, visibility, resize, data/motion changes,
+      multiple embeds, safe removal and BFCache; no scroll interference or missing assets.
+  [ ] Final poster bytes, first-frame matching and chosen start offset approved.
+  [ ] Owner approves final embedded staging experience before Nemi website publication.
+
+REPRODUCTION
+
+From the Tower production repository, using its existing development dependencies:
+  node scaffolds/ambient/tools/prepare.mjs
+  node --test scaffolds/ambient/test/clock.test.mjs
+  node scaffolds/ambient/test/browser.cjs
+  node scaffolds/ambient/test/browser.cjs --webkit
+  npm run build
+  npm run verify
+
+Serve this scaffold directory with any local static server and open demo.html. The
+tests serve reserved cross-origin fixtures from disk through Playwright interception;
+they do not request the live Tower, mutate Garden or use an actual renderer. Browser
+visibility events include controlled test events, not physical tab/phone qualification.
