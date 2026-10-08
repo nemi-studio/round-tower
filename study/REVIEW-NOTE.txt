@@ -1,28 +1,28 @@
-NEMI RESEARCH 003 — ROUND TOWER ARCHITECTURAL REALITY
-One proposal / plate review / 7 October 2026
+NEMI RESEARCH 003 — ARCHITECTURAL REALITY / ROUND 2
+One proposal for review. Before = the unapproved round-one proposal.
 
-ARCHITECTURAL CHANGES
-• Four crossing flights retain their tread positions and primary silhouettes. Each now has explicit end landings and a short connection to a gallery, mezzanine or undercroft. Gallery rails are opened at the handoffs. Continuous rails replace the original stepped rail segments.
-• The travelled helical stair keeps its original treads and route. A continuous masonry belly supports it below; its remote ends connect to gallery landings.
-• Selected landings gain bearing courses, corbels or ties to existing structure. The low transverse bridge gains gallery abutments and pier feet; the great piers continue to the existing lower foundation.
-• Nine selected arcade bays acquire enclosed passage/chamber depth, solid spandrels and a second threshold. The two deepest chambers have lower inner vaults and offset openings. Selected lighter rooms reveal a rear gallery or stair fragment; not every opening is filled.
-• Selected arcade bases, capitals, archivolts and gallery cornices gain broad geometric profiles and shallow chamfers. No new surface texture, displacement, dense joint grid or decorative outline treatment.
+The main S4 diagonal now runs directly from the bay-13 gallery (+10.8) to a bay-wide landing and vaulted threshold at bay 09 (+29.8). Its two corrected endpoint pads and north-gallery bridge are gone. The flight rotates in plan and lengthens so it clears the locked central pier and meets the existing gallery elevations.
 
-PLATE METHOD
-Current and refined architecture are freshly rendered using the same P1.5 material, physical lights, exposure and diffuse-bounce settings. These are matched static plate renders, not screenshots of the earlier baked live study. The three cameras and 1920 × 1080 framing are identical.
-The old graphic shadow constraint is removed on rebuilt bays and new geometry so recession and real occlusion produce their depth. It is retained on untouched architecture. There is no independent material or global lighting retune.
+S1 retains the steep lower crossing and now spans gallery −27.2 to +29.8. Its column landing, transverse catwalk and mezzanine correction are removed. S2 and S3 connect directly at existing gallery levels and remain secondary. The transverse bridge has straight broad end steps embedded in the gallery rather than separate endpoint pads.
 
-ESTIMATED GEOMETRY / DRAW COST
-Current Tower: 209,452 triangles.
-Refined Tower: 224,428 triangles.
-Increase: 14,976 triangles / 7.15% / 44,928 non-indexed vertices.
-The proposal merges shared box, arch, landing and rail families into the same single opaque Tower surface batch: no necessary increase in opaque draw calls. A compact position/normal/UV representation of the added vertices would add approximately 1.37 MiB before indexing; lightmap storage is additional and unqualified.
-This is a geometry estimate, not a frame-time measurement. Bake cost, overdraw and live GPU timings remain to be measured after approval.
+All eight stair landings are concentric stone gallery extensions. S4: 12.71-unit inner chord and 10.90 radial depth, allowing the full oblique stair width to arrive on stone. S1–S3: 13.06 inner chord and 9.90 radial depth. All widen to a 16.50 outer chord, with 2.05 slab thickness. The slab is cut to the actual oblique stair mouth, with an embedded bearing, so it does not bury the final treads. Broad haunches meet existing bay piers. Four 5.00-unit side passages continue behind the arcade at the primary landings; the new upper S4 threshold leads into an offset chamber.
 
-PRESERVATION / CHECKS
-Study branch: study/tower-architectural-reality.
-The public renderer, complete route, camera timing/FOV, pace, 2A, 3B, Return Range and seam implementation were not edited. All 159 Stage 2 lock hashes and 12 adaptive-quality baseline hashes remain unchanged.
-A preliminary new-geometry clearance check sampled the canonical final approach (-12–0 s) and Tower path (0–60 s) every 0.1 s. No intrusion into the 0.65-unit envelope was found. The nearest revised surface was 2.011 units from the camera, on the underside of the helical stair. This is not a complete integrated-loop clearance or seam certification.
-The t=0 plate checks entry composition only. Revised Tower pixels are intentionally different. Full seam / State(T)=State(0), exact-frame determinism, motion at 1.00 and 0.70, and performance must be revalidated before any promotion.
+CHANGED ANGLES AND ENDPOINTS
+Headings are clockwise from world +Z. Incline is above horizontal. Coordinates are (X,Y,Z) in scene units; revised Y is the walking surface, whereas round-one nominal endpoints were tread-centre datums.
+S1: heading 109.72° → 107.57°; incline 37.37° → 36.69°.
+  Lower end (-31.00, -26.00, 3.00) → (-39.08, -27.20, 3.54); upper end (22.00, 17.00, -16.00) → (33.86, 29.80, -19.55).
+S2: heading 53.84° → 50.50°; incline 15.61° → 15.45°.
+  Lower end (-22.00, 25.00, -31.00) → (-13.37, 29.80, -36.74); upper end (30.00, 43.00, 7.00) → (39.69, 48.80, 7.00).
+S3: heading 68.52° → 70.00°; incline 20.11° → 13.86°.
+  Lower end (-30.00, -49.00, -10.00) → (-38.51, -46.20, -6.79); upper end (31.00, -25.00, 14.00) → (33.86, -27.20, 19.55).
+S4: heading 122.74° → 129.28°; incline 34.64° → 20.42°.
+  Lower end (-34.00, 7.00, -15.00) → (-38.51, 10.80, -6.79); upper end (-6.00, 30.00, -33.00) → (1.00, 29.80, -39.10).
 
-No public deployment. No full-loop render. Stop for visual review.
+REMOVED FROM ROUND ONE
+Detached endpoint pads and bearing courses; small return guard frames; S1 column catwalk and mezzanine link; S2 corrective end stairs, vertical hanger ties and bearing plates; S3 independent abutment posts and end links; S4 corrective lower steps, north bridge and isolated corbel. The obsolete arrival mezzanines in bays 1/7 and 2/4 are also removed. Each flight has one open gallery guard and one masonry rear cheek, instead of paired exposed rails and extra stringers.
+
+RETAINED
+The deeper rooms, inner vaults, offset thresholds, secondary chambers and their selected gallery fragments; broad stone articulation; helical stair body; lower pier foundations and dark mass. No new ornament or surface tuning.
+
+SCOPE
+Same three 1920 × 1080 cameras and unchanged P1.5 static-render settings. Architectural shadowing is recomputed for the new geometry. Camera path, timing, FOV, pace, gallery elevations, central columns and chains are unchanged. Public production, other spaces and impossible-join code are untouched. This remains a Tower-only plate study; no full-loop integration or renewed motion/seam/performance claim. Stop for architectural review.

@@ -2,7 +2,7 @@ import bpy,sys,os,json,math
 import numpy as np
 from mathutils import Quaternion,Vector
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-W=os.path.join(ROOT,'work','tower-reality')
+W=os.path.join(ROOT,'work','tower-reality-round2')
 a=sys.argv[sys.argv.index('--')+1:];mode=a[0];time=int(a[1]);preview='--preview' in a
 source=json.load(open(os.path.join(W,mode+'-scene.json')))
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)

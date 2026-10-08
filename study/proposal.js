@@ -1,15 +1,18 @@
 import * as THREE from 'three';
+import {REVISED_FLIGHTS,LANDINGS} from './circulation.js';
 // One proposal. Selected bay openings replace their shallow rear wall with real
 // enclosed passage/chamber volumes. Other bays remain quiet and unchanged.
-export const OPENED_BAYS=new Set(['0/10','1/12','1/11','0/9','-1/10','2/12','1/13','1/7','2/4']);
-export const GALLERY_GAPS=new Map(Object.entries({'2/9':[2,2.8],'2/11':[-2,2.6],'1/12':[1.0,2.8],'-1/14':[-2.2,3.1],'-2/13':[-1,3.3],'-1/3':[.7,3.3],'0/13':[-2,3.5],'0/5':[2,3.5],'2/17':[-2.8,3.0],'0/9':[2.4,2.9]}));
+export const OPENED_BAYS=new Set(['0/10','1/12','1/11','0/9','-1/10','2/12','1/13','1/7','2/4','2/9']);
+export const GALLERY_GAPS=new Map(LANDINGS.map(l=>[`${l.level}/${l.bay}`,[0,7.05]]));
+// The low bridge meets the gallery at an existing inter-bay pier, not a new post.
+for(const[k,v]of Object.entries({'0/13':[-4.5,3.9],'0/12':[6.5,2],'0/5':[4.5,3.9],'0/6':[-6.5,2],'2/17':[-2.8,3],'0/9':[2.4,2.9]}))GALLERY_GAPS.set(k,v);
 export const CONNECTIONS=[
- {id:'S0',title:'Travelled helical stair',from:'Upper return landing',to:'Lower radial landing',note:'Approved camera stair unchanged; continuous masonry belly added below it.'},
- {id:'S1',title:'Main crossing',from:'West lower gallery / L1',to:'East column landing / L2',note:'Upper landing connects behind the arcade through a mezzanine passage.'},
- {id:'S2',title:'High crossing',from:'West intermediate balcony / L3',to:'East upper landing / L4',note:'A short descending link enters the upper arcade; onward circulation is untravelled.'},
- {id:'S3',title:'Lower crossing',from:'West undercroft / L5',to:'East lower gallery / L6',note:'Masonry abutments and short level changes resolve both ends.'},
- {id:'S4',title:'West diagonal',from:'West recessed landing / L7',to:'Upper north gallery / L8',note:'Its top now meets a supported radial bridge and a genuine gallery destination.'},
- {id:'B0',title:'Low transverse bridge',from:'West gallery threshold',to:'East gallery threshold',note:'End abutments, landing steps and broad pier footings complete the bridge.'}
+ {id:'S4',title:'Principal suspended diagonal',from:'Bay 13 / gallery +10.8',to:'Bay 9 / recessed threshold +29.8',note:'Direct flight between two bay-wide concentric landings. Upper threshold continues into an offset chamber.'},
+ {id:'S1',title:'Lower crossing',from:'Bay 14 / gallery −27.2',to:'Bay 6 / gallery +29.8',note:'One extended diagonal directly between gallery extensions; no column catwalk or mezzanine correction.'},
+ {id:'S2',title:'High secondary crossing',from:'Bay 10 / gallery +29.8',to:'Bay 4 / gallery +48.8',note:'Gallery-to-gallery, partly concealed by the existing high lintel and arcade.'},
+ {id:'S3',title:'Undercroft crossing',from:'Bay 13 / gallery −46.2',to:'Bay 3 / gallery −27.2',note:'Secondary route beneath the transverse bridge, with wall-bearing ends.'},
+ {id:'B0',title:'Low transverse bridge',from:'West inter-bay gallery',to:'East inter-bay gallery',note:'Straight broad end steps embedded in masonry gallery extensions; existing piers retained.'},
+ {id:'S0',title:'Travelled helical stair',note:'Camera stair, route, tread geometry and supported belly unchanged from round one.'}
 ];
 export function addReality({add,flights}){
  const up=new THREE.Vector3(0,1,0),identity=new THREE.Matrix4(),cache=new Map();
@@ -45,50 +48,72 @@ export function addReality({add,flights}){
   beam([a[0],a[1]-.8,a[2]],[b[0],b[1]-.8,b[2]],width,1.25,name+'/body');
   for(const side of [-1,1]){const dx=Math.cos(angle)*width/2*side,dz=-Math.sin(angle)*width/2*side;guard([a[0]+dx,a[1],a[2]+dz],[b[0]+dx,b[1],b[2]+dz],1.3,name+'/rail');}
  }
- // Existing crossing flights retain their complete tread/body geometry. Replace
- // their crenellated step-by-step handrails with genuinely continuous rails.
- for(const f of flights){
+ // A masonry rear cheek and one established open gallery guard keep treads legible.
+ // The flight itself reaches the architectural landing; no corrective catwalk.
+ for(const f of REVISED_FLIGHTS){
   const a=f.from,b=f.to,angle=Math.atan2(b[0]-a[0],b[2]-a[2]);
-  for(const side of [-1,1]){const dx=Math.cos(angle)*f.width/2*side,dz=-Math.sin(angle)*f.width/2*side;
-   guard([a[0]+dx,a[1]+.35,a[2]+dz],[b[0]+dx,b[1]+.35,b[2]+dz],1.3,`S${f.id}/continuous-rail`);
-   beam([a[0]+dx,a[1]-.62,a[2]+dz],[b[0]+dx,b[1]-.62,b[2]+dz],.36,.70,`S${f.id}/edge-stringer`);
+  for(const side of [-1,1]){
+   const dx=Math.cos(angle)*(f.width/2+.18)*side,dz=-Math.sin(angle)*(f.width/2+.18)*side;
+   if(side===1)beam([a[0]+dx,a[1]+.58,a[2]+dz],[b[0]+dx,b[1]+.58,b[2]+dz],.36,1.25,`S${f.id}/masonry-parapet`);
+   else guard([a[0]+dx,a[1],a[2]+dz],[b[0]+dx,b[1],b[2]+dz],1.35,`S${f.id}/single-gallery-guard`);
   }
  }
- // End levels follow the actual highest/lowest tread surfaces, not the nominal
- // flight centre points. Landing rails only enclose free sides, never the exit.
- const ends=flights.map(f=>{const dy=(f.to[1]-f.from[1])/f.steps;return{a:[f.from[0],f.from[1]+dy*.5+.375,f.from[2]],b:[f.to[0],f.to[1]-dy*.5+.375,f.to[2]]}});
- for(const [i,e]of ends.entries())for(const end of ['a','b'])landing(e[end],flights[i].width+1.1,5.8,Math.atan2(flights[i].to[0]-flights[i].from[0],flights[i].to[2]-flights[i].from[2]),`S${i+1}/${end}`);
- // S1: lower gallery → crossing → column-supported mezzanine → bay 7.
- const L1=ends[0].a,L2=ends[0].b;
- shortStair([-41.2,-27.2,5.2],L1,5.2,'S1/lower-gallery-link');
- const columnLanding=[24,L2[1],-28];guardedBridge(L2,columnLanding,5.4,'S1/column-crossing');landing(columnLanding,7,7,0,'S1/column-landing');
- const bay7=radial(7*Math.PI/9,0,L2[1],3.8);guardedBridge(columnLanding,bay7,5.0,'S1/mezzanine-threshold');
- box(7,1.2,7,[24,L2[1]-1.8,-28],0,'S1/column-corbel');
- // S2: high diagonal arrives on a broad landing; the final few steps descend
- // into the high east arcade without cutting through its arch crown.
- const L3=ends[1].a,L4=ends[1].b;
- shortStair(radial(11*Math.PI/9,0,29.8,-2),L3,4.5,'S2/west-balcony-link');
- const entry4=radial(4*Math.PI/9,0,40.0,2.2);shortStair(L4,entry4,4.6,'S2/east-arcade-link');
- // The high landing hangs from the existing overhead lintel at z=8.
- // Two broad ties and explicit bearing plates replace a bracket in the arch void.
- for(const x of [L4[0]-1.8,L4[0]+1.8]){
-  beam([x,L4[1]-.85,8],[x,49.25,8],.42,.42,'S2/lintel-hanger');
-  box(1.3,.32,1.5,[x,L4[1]-.80,8],0,'S2/lower-bearing-plate');
-  box(1.3,.50,1.5,[x,49.35,8],0,'S2/lintel-bearing-plate');
+ function sector(a0,a1,inner,outer,top,h,name){
+  const p=[],ind=[],n=Math.max(2,Math.ceil((a1-a0)*90));
+  for(let i=0;i<=n;i++){const a=a0+(a1-a0)*i/n;for(const[r,y]of[[inner,top],[outer,top],[inner,top-h],[outer,top-h]])p.push(Math.sin(a)*r,y,Math.cos(a)*r);}
+  for(let i=0;i<n;i++){const a=i*4,b=a+4;for(const q of [[0,1],[1,3],[3,2],[2,0]])ind.push(a+q[0],b+q[0],b+q[1],a+q[0],b+q[1],a+q[1]);}
+  ind.push(0,2,3,0,3,1);const e=n*4;ind.push(e,e+1,e+3,e,e+3,e+2);
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setIndex(ind);const flat=g.toNonIndexed();flat.computeVertexNormals();add(flat,identity,name);g.dispose();
  }
- // S3: low crossing has genuine undercroft/gallery abutments at both ends.
- const L5=ends[2].a,L6=ends[2].b;
- shortStair(radial(13*Math.PI/9,0,-46.2,-2),L5,6,'S3/west-undercroft-link');
- shortStair(L6,radial(3*Math.PI/9,0,-27.2,-2),6,'S3/east-lower-link');
- for(const p of [L5,L6]){chamfer(7.8,1.4,8.2,.30,[p[0],p[1]-2.1,p[2]],0,'S3/abutment-cap');box(5.0,8,5.5,[p[0],p[1]-6.8,p[2]],0,'S3/abutment');}
- // S4: west landing and north upper gallery give the short diagonal two exits.
- const L7=ends[3].a,L8=ends[3].b;
- shortStair(radial(12*Math.PI/9,0,10.8,-2),L7,4.6,'S4/west-recess-link');
- guardedBridge(L8,[0,29.8,-43],4.8,'S4/north-gallery-bridge');
- beam([-4,27.2,-44],[-5.5,28.9,-34.5],2.4,1.8,'S4/gallery-corbel');
- // Primary stair landings have one quiet outer guard return. The approach and
- // onward link remain open. No additional repetitive slat arrays.
- for(const [i,e]of ends.entries())for(const end of ['a','b']){const p=e[end],d=2.65;guard([p[0]-2.5,p[1],p[2]+d],[p[0]+2.5,p[1],p[2]+d],1.35,`S${i+1}/${end}/guard-return`);}
+ // Trim the slab to the actual oblique stair end. A circular slab must not
+ // bury the final treads or introduce a vertical corrective step at the joint.
+ function landingSlab(l,f){
+  const A=[f.from[0],f.from[2]],B=[f.to[0],f.to[2]],dx=B[0]-A[0],dz=B[1]-A[1],len=Math.hypot(dx,dz),v=[dz/len,-dx/len],half=f.width/2+.4;
+  const rect=[[A[0]+v[0]*half,A[1]+v[1]*half],[B[0]+v[0]*half,B[1]+v[1]*half],[B[0]-v[0]*half,B[1]-v[1]*half],[A[0]-v[0]*half,A[1]-v[1]*half]];
+  const cross=(a,b,p)=>(b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0]);
+  function clip(poly,a,b,sign){
+   const out=[];for(let i=0;i<poly.length;i++){
+    const p=poly[i],q=poly[(i+1)%poly.length],dp=cross(a,b,p)*sign,dq=cross(a,b,q)*sign;
+    if(dp>=-1e-9)out.push(p);
+    if((dp>1e-9&&dq<-1e-9)||(dp<-1e-9&&dq>1e-9)){const t=dp/(dp-dq);out.push([p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t]);}
+   }return out;
+  }
+  const a=l.bay*Math.PI/9,n=40;
+  for(let k=0;k<n;k++){
+   const lo=a-l.halfAngle+2*l.halfAngle*k/n,hi=lo+2*l.halfAngle/n;
+   let inside=[[Math.sin(lo)*l.innerRadius,Math.cos(lo)*l.innerRadius],[Math.sin(lo)*l.outerRadius,Math.cos(lo)*l.outerRadius],[Math.sin(hi)*l.outerRadius,Math.cos(hi)*l.outerRadius],[Math.sin(hi)*l.innerRadius,Math.cos(hi)*l.innerRadius]],pieces=[];
+   for(let e=0;e<4&&inside.length>=3;e++){const p=rect[e],q=rect[(e+1)%4],outside=clip(inside,p,q,-1);if(outside.length>=3)pieces.push(outside);inside=clip(inside,p,q,1);}
+   for(const poly of pieces){
+    let area=0;for(let i=0;i<poly.length;i++){const p=poly[i],q=poly[(i+1)%poly.length];area+=p[0]*q[1]-p[1]*q[0];}if(Math.abs(area)<1e-7)continue;
+    const shape=new THREE.Shape();shape.moveTo(poly[0][0],-poly[0][1]);for(const p of poly.slice(1))shape.lineTo(p[0],-p[1]);shape.closePath();
+    const g=new THREE.ExtrudeGeometry(shape,{depth:l.thickness,bevelEnabled:false,curveSegments:1});g.rotateX(-Math.PI/2);add(g,matrix([0,l.y-l.thickness,0]),l.id+'/gallery/concentric-slab');
+   }
+  }
+  const p=l.position,sign=l.end==='to'?1:-1;
+  beam([p[0],l.y-1.6,p[2]],[p[0]+sign*dx/len*2,l.y-1.6,p[2]+sign*dz/len*2],f.width,1.2,l.id+'/gallery/embedded-bearing');
+ }
+ for(const l of LANDINGS){
+  const a=l.bay*Math.PI/9,lo=a-l.halfAngle,hi=a+l.halfAngle,name=l.id+'/gallery';
+  landingSlab(l,REVISED_FLIGHTS.find(f=>f.id===l.flight));
+  // Broad haunches bear on the existing bay piers / gallery beam.
+  for(const sign of [-1,1]){
+   const bearing=a+sign*l.halfAngle;
+   const A=[Math.sin(bearing)*44,l.y-5.7,Math.cos(bearing)*44],B=[Math.sin(bearing)*(l.innerRadius+.9),l.y-2.5,Math.cos(bearing)*(l.innerRadius+.9)];
+   beam(A,B,2.15,1.65,name+'/pier-aligned-haunch');
+  }
+  const f=REVISED_FLIGHTS.find(f=>f.id===l.flight),A=f.from,B=f.to;
+  const dx=B[0]-A[0],dz=B[2]-A[2],len=Math.hypot(dx,dz);
+  // A single curved guard, interrupted only by the actual oblique stair mouth.
+  const n=64,step=(hi-lo)/n,segments=[];let begin=null;
+  for(let i=0;i<n;i++){
+   const theta=lo+(i+.5)*step,x=Math.sin(theta)*(l.innerRadius+.2),z=Math.cos(theta)*(l.innerRadius+.2);
+   const distance=Math.abs((x-A[0])*dz-(z-A[2])*dx)/len;
+   if(distance>f.width/2+.48){if(begin===null)begin=lo+i*step;}
+   else if(begin!==null){segments.push([begin,lo+i*step]);begin=null;}
+  }
+  if(begin!==null)segments.push([begin,hi]);
+  for(const[begin,end]of segments)sector(begin,end,l.innerRadius,l.innerRadius+.45,l.y+1.65,1.65,name+'/curved-parapet');
+ }
  // Continuous load-bearing belly below the camera stair. It remains entirely
  // below the tread plane and outside the unchanged camera clearance envelope.
  const vertices=[],indices=[],count=206;
@@ -99,7 +124,15 @@ export function addReality({add,flights}){
  for(const a of [-.45,3.24]){const y=16-(a-.43)*9.5-1.9+.15,p=[Math.sin(a)*33.2,y,Math.cos(a)*33.2];landing(p,7.3,6.0,a+Math.PI/2,'S0/end-landing');const j=a<0?17:9,target=radial(j*Math.PI/9,a<0?-2:2,a<0?29.8:-8.2,-1);shortStair(p,target,5.2,'S0/radial-gallery-link');}
  // Transverse bridge: broad feet, proper gallery abutments and shallow steps.
  for(const x of [-25,-8,9,26]){chamfer(5.6,1.3,8,.28,[x,-33.0,-12],0,'B0/pier-footing');box(4.5,12.1,7,[x,-39.7,-12],0,'B0/pier-extension');}
- for(const side of [-1,1]){landing([side*32.5,-9.45,-12],7,7,0,'B0/end-landing');shortStair([side*32.5,-9.45,-12],radial((side<0?13:5)*Math.PI/9,0,-8.2,-1),6.2,'B0/gallery-link');}
+ for(const side of [-1,1]){
+  const a=[side*32.5,-9.45,-12],b=[side*38.5,-8.2,-12],angle=Math.atan2(b[0]-a[0],0),n=6;
+  for(let i=0;i<n;i++)box(6.2,.5,1.03,[a[0]+(b[0]-a[0])*(i+.5)/n,a[1]+(b[1]-a[1])*(i+1)/n-.25,-12],angle,'B0/direct-gallery-steps');
+  beam([a[0],a[1]-1.1,-12],[b[0],b[1]-1.1,-12],6.2,2.1,'B0/integrated-end-body');
+  for(const z of [-15.3,-8.7])beam([a[0],a[1]+.6,z],[b[0],b[1]+.6,z],.4,1.3,'B0/masonry-end-parapet');
+  const theta=Math.atan2(b[0],b[2]);sector(theta-.16,theta+.16,36.9,47.5,-8.2,2.05,'B0/pier-gallery-extension');
+  const bearing=side<0?25*Math.PI/18:11*Math.PI/18;
+  beam([Math.sin(bearing)*44,-13.9,Math.cos(bearing)*44],[Math.sin(bearing)*38.5,-10.7,Math.cos(bearing)*38.5],3.2,2,'B0/existing-pier-haunch');
+ }
  // Only the three existing primary piers acquire bases and broad capital seats.
  for(const [x,z]of [[-24,-28],[24,-28],[-24,8]]){
   chamfer(6.1,1.0,7.1,.24,[x,-21.9,z],0,'pier/base-plinth');chamfer(5.1,1.4,6.1,.2,[x,-20.9,z],0,'pier/base-neck');
@@ -161,8 +194,6 @@ export function addReality({add,flights}){
    bBox(a,12,.22,.28,0,y+6.6,depth*.62-2.1,name+'/rear-gallery-rail');
    const A=radial(a,-4,y+5.225,depth*.6),B=radial(a,3,y-.05,depth*.6+9);shortStair(A,B,2.8,name+'/untravelled-stair');
   }
-  // The two stair destinations receive a mezzanine slab aligned to their exact
-  // landing heights. Their onward stairs are concealed within the existing bay.
-  if(j===7||j===4){const h=j===7?L2[1]:40; bBox(a,11.5,1.1,12,0,h-.55,7.8,name+'/arrival-mezzanine');shortStair(radial(a,-3,h,10),radial(a,3,y-.2,20),3.4,name+'/inner-level-change');}
+
  }
 }

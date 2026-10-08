@@ -1,6 +1,6 @@
 process.chdir(require('path').resolve(__dirname,'../../..'));
 const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto'),{chromium}=require('/Users/calvinhayes/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
-const W='work/tower-reality',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const W='work/tower-reality-round2',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 (async()=>{const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--use-angle=metal']});try{
  const page=await browser.newPage({viewport:{width:1920,height:1080}}),errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('http://127.0.0.1:4318/tower-architecture-study/study/');await page.waitForFunction(()=>window.reality,{},{timeout:180000});
  const poses={};for(const t of [0,15,43])poses[t]=await page.evaluate(t=>reality.pose(t),t);

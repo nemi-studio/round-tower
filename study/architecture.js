@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {mergeGeometries} from '../artwork/round-tower/dist/vendor/BufferGeometryUtils.js';
 import {engravingMaterial,makeContours} from '../artwork/round-tower/dist/engraving.js';
 import {addReality,OPENED_BAYS,GALLERY_GAPS} from './proposal.js';
+import {REVISED_FLIGHTS,GALLERY_DOORS} from './circulation.js';
 export function makeArchitecture({refined=false}={}){
  const scene=new THREE.Scene();scene.background=new THREE.Color(.895,.895,.895);
  let surface=0,part='drum',changed=false;const records=[];let cursor=0;
@@ -54,7 +55,16 @@ export function makeArchitecture({refined=false}={}){
    localBox(span+.8,.65,7.3,0,18.6,-.5,a,R,y,[.85,.02,1]);
    // Recessed interior return walls close off every apparent opening.
    if(!opened)localBox(span+3,19,1.4,0,8.5,11,a,R,y,[.45,0,2]);
-   localBox(1.3,17,11,-span/2,8,5,a,R,y,[1.4,.12,2]);
+   if(refined&&GALLERY_DOORS.has(`${level}/${j}`)){
+    // The primary landing continues through a real side passage behind the
+    // arcade. Keep the original wall envelope; remove only its doorway void.
+    changed=true;
+    localBox(1.3,9.2,11,-span/2,11.9,5,a,R,y,[1.4,.12,2]);
+    localBox(1.3,17,3.5,-span/2,8,1.25,a,R,y,[1.4,.12,2]);
+    localBox(1.3,17,2.5,-span/2,8,9.25,a,R,y,[1.4,.12,2]);
+    localBox(3,.9,5,-span/2,-.65,5.5,a,R,y,[1,.12,1]);
+    changed=opened;
+   }else localBox(1.3,17,11,-span/2,8,5,a,R,y,[1.4,.12,2]);
    localBox(span+2,.9,15,0,-.65,5,a,R,y,[1,.12,1]);
    // Gallery parapet and narrow stanchions.
    const gap=refined?GALLERY_GAPS.get(`${level}/${j}`):null;
@@ -97,7 +107,7 @@ export function makeArchitecture({refined=false}={}){
   const A=new THREE.Vector3(...from),B=new THREE.Vector3(...to),v=B.clone().sub(A),horizontal=Math.hypot(v.x,v.z),ang=Math.atan2(v.x,v.z),rise=v.y/steps,run=horizontal/steps;
   for(let i=0;i<steps;i++){
    let p=A.clone().lerp(B,(i+.5)/steps);
-   box(width,.75,run+.04,p.x,p.y,p.z,[.82,.035,1],ang);
+   box(width,.75,run+.04,p.x,refined?from[1]+rise*(i+1)-.375:p.y,p.z,[.82,.035,1],ang);
    if(rails&&!refined){for(let side of [-1,1]){
     let x=p.x+side*(width/2)*Math.cos(ang),z=p.z-side*(width/2)*Math.sin(ang);
     box(.25,.25,run+.04,x,p.y+1.3,z,[.85,.025,0],ang);
@@ -109,10 +119,13 @@ export function makeArchitecture({refined=false}={}){
   const q=new THREE.Quaternion().setFromEuler(new THREE.Euler(-Math.atan2(v.y,horizontal),ang,0,'YXZ'));
   add(geo,new THREE.Matrix4().compose(mid.clone().add(new THREE.Vector3(0,-1,0)),q,new THREE.Vector3(1,1,1)),[1.25,.04,1]);
  }
+ if(refined)for(const f of REVISED_FLIGHTS)stairs(f.from,f.to,f.width,f.steps);
+ else{
  stairs([-31,-26,3],[22,17,-16],5.4,89);
  stairs([-22,25,-31],[30,43,7],4.5,76);
  stairs([-30,-49,-10],[31,-25,14],7.3,82);
  stairs([-34,7,-15],[-6,30,-33],4.6,52);
+ }
  surface=0;
  part='transverse-bridge';
  // A long transverse bridge, with three load-bearing arches beneath it.

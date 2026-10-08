@@ -1,6 +1,6 @@
 import subprocess,os,sys
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[3];W=ROOT/'work/tower-reality';B='/private/tmp/nemi-blender-reality/Blender.app/Contents/MacOS/Blender'
+ROOT=Path(__file__).resolve().parents[3];W=ROOT/'work/tower-reality-round2';B='/private/tmp/nemi-blender-reality/Blender.app/Contents/MacOS/Blender'
 preview='--preview' in sys.argv
 jobs=[('REFINED',15),('REFINED',43),('REFINED',0)] if preview or '--refined' in sys.argv else [('CURRENT',15),('CURRENT',43),('CURRENT',0),('REFINED',15),('REFINED',43),('REFINED',0)]
 for mode,t in jobs:

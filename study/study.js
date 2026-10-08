@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import {makeArchitecture,cameraAt} from './architecture.js';
 import {makeStage1Material} from '../artwork/round-tower/dist/stage1/material.js';
 import {CONNECTIONS,GALLERY_GAPS} from './proposal.js';
+import {LANDINGS} from './circulation.js';
 const models={CURRENT:makeArchitecture(),REFINED:makeArchitecture({refined:true})};
 const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setPixelRatio(1);renderer.setSize(1920,1080);document.body.appendChild(renderer.domElement);
 const camera=new THREE.PerspectiveCamera(61,16/9,.14,270);
@@ -17,13 +18,13 @@ function pose(t){cameraAt(t,camera);return{position:camera.position.toArray(),qu
 window.reality={
  pose,
  value(id,t){pose(t);renderer.render(models[id].scene,camera);return renderer.domElement.toDataURL('image/png')},
- export(id){const m=models[id],g=m.mesh.geometry;return{geometry:{positions:encode(g.attributes.position.array),normals:encode(g.attributes.normal.array),form:encode(g.attributes.aForm.array),size:encode(g.attributes.aSize.array),changed:encode(g.attributes.aRevised.array)},records:m.records,flights:m.flights,stats:m.stats,connections:CONNECTIONS}},
+ export(id){const m=models[id],g=m.mesh.geometry;return{geometry:{positions:encode(g.attributes.position.array),normals:encode(g.attributes.normal.array),form:encode(g.attributes.aForm.array),size:encode(g.attributes.aSize.array),changed:encode(g.attributes.aRevised.array)},records:m.records,flights:m.flights,stats:m.stats,connections:CONNECTIONS,landings:LANDINGS}},
  clearance(){
   // Only proposal interventions need this preliminary check. Exact point-to-
   // triangle distance, not a bounding-box clearance claim. Full promoted-world
   // checks remain a later gate, including reflected/seam instances.
   const m=models.REFINED,p=m.mesh.geometry.attributes.position,a=new THREE.Vector3(),b=a.clone(),c=a.clone(),closest=a.clone(),triangle=new THREE.Triangle();
-  const triangles=[];for(const r of m.records)if(r.changed||(r.part.startsWith('drum/')&&GALLERY_GAPS.has(r.part.slice(5))))for(let i=r.start;i<r.start+r.count;i+=3){a.fromBufferAttribute(p,i);b.fromBufferAttribute(p,i+1);c.fromBufferAttribute(p,i+2);const box=new THREE.Box3().setFromPoints([a,b,c]);triangles.push({i,part:r.part,box})}
+  const triangles=[];for(const r of m.records)if(r.changed||r.part.startsWith('flight/')||(r.part.startsWith('drum/')&&GALLERY_GAPS.has(r.part.slice(5))))for(let i=r.start;i<r.start+r.count;i+=3){a.fromBufferAttribute(p,i);b.fromBufferAttribute(p,i+1);c.fromBufferAttribute(p,i+2);const box=new THREE.Box3().setFromPoints([a,b,c]);triangles.push({i,part:r.part,box})}
   let nearest={distance:1e9};const hits=[];
   for(let k=0;k<=720;k++){const t=-12+k*.1;cameraAt(t,camera);const pos=camera.position;
    for(const tri of triangles){if(tri.box.distanceToPoint(pos)>nearest.distance)continue;triangle.set(a.fromBufferAttribute(p,tri.i),b.fromBufferAttribute(p,tri.i+1),c.fromBufferAttribute(p,tri.i+2));triangle.closestPointToPoint(pos,closest);const d=pos.distanceTo(closest);if(d<nearest.distance)nearest={distance:d,time:t,part:tri.part,point:closest.toArray()};if(d<.65)hits.push({time:t,distance:d,part:tri.part});}

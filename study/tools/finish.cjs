@@ -1,6 +1,6 @@
 process.chdir(require('path').resolve(__dirname,'../../..'));
 const fs=require('fs'),sharp=require('/Users/calvinhayes/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/sharp');
-const W='work/tower-reality',O='outputs/tower-reality',preview=process.argv.includes('--preview');
+const W='work/tower-reality-round2',O='outputs/tower-reality-round2',preview=process.argv.includes('--preview');
 (async()=>{for(const id of ['CURRENT','REFINED'])for(const t of [15,43,0]){
  const input=`${W}/${id}-${t}-${preview?'preview':'physical'}.png`;if(!fs.existsSync(input))continue;
  const p=await sharp(input).removeAlpha().toColourspace('srgb').raw().toBuffer({resolveWithObject:true}),w=p.info.width,h=p.info.height;
