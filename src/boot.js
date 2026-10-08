@@ -1,3 +1,8 @@
+import '@nemi/ui/styles.css';
+import './shell.css';
+import {icon} from '@nemi/ui/icons';
+document.querySelector('#leave').append(icon('arrow-up-right'));
+
 const entry=document.querySelector('#entry'),enter=document.querySelector('#enter'),experience=document.querySelector('#experience'),leave=document.querySelector('#leave'),staticPage=document.querySelector('#static-view'),hint=document.querySelector('#look-hint');
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 function fallback(){return new URLSearchParams(location.search).get('view')==='static'||motion.matches||innerWidth<=760||(matchMedia('(pointer: coarse)').matches&&!matchMedia('(any-pointer: fine)').matches)||(innerWidth<=1100&&(matchMedia('(pointer: coarse)').matches||navigator.maxTouchPoints>0));}

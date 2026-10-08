@@ -1,0 +1,63 @@
+{
+  "productionBaseline": "bd31237d25b0926c4c25d45e23154a2e751c7249",
+  "protectedFiles": 39,
+  "changedProtectedFiles": [],
+  "rendererBundles": [
+    {
+      "file": "assets/halls-CXCGJJMT.js",
+      "sha256": "6a3ba47ea4b7b3186e372c223530d8bf658101920c63f318f6b94086deb190fa",
+      "same": true
+    },
+    {
+      "file": "assets/return-PJDZXRM6.js",
+      "sha256": "c65072e185d1f5d137655b383ff102fc9621b03faea35dc2a9f7bcc1150d6933",
+      "same": true
+    },
+    {
+      "file": "assets/chunk-PWLKQJ4R.js",
+      "sha256": "52291b04796c03e7f35383ac2387d1ffd84dbb717bd31535750aa178694f82c9",
+      "same": true
+    },
+    {
+      "file": "assets/craft-O5G4GWW4.js",
+      "sha256": "276ee94dde603a7802b30d0bed956cfb69e1496d60b3557b31af2df88dcd5367",
+      "same": true
+    },
+    {
+      "file": "assets/material-JOGN77GC.js",
+      "sha256": "57a73aa2f4179f7cf6745a06c8d47e5aca09077687f8e999629b131a7a9cd07e",
+      "same": true
+    },
+    {
+      "file": "assets/renderer-BLGTYQC2.js",
+      "sha256": "51a456c028b166d90e2107db83d0efad22399d6524c5a6d4df45ba2604c9ce52",
+      "same": true
+    },
+    {
+      "file": "assets/chunk-Q3YSO2ZE.js",
+      "sha256": "f6a4906255566e728cf3d0881e3b502f7ac4136a32f049e95e99577de7355ec2",
+      "same": true
+    },
+    {
+      "file": "assets/chunk-HY5Z4SUT.js",
+      "sha256": "cf9fb970345f4f5812a5cbae5435d95b9af24424641c6d69c67ea08bc0257875",
+      "same": true
+    },
+    {
+      "file": "assets/chunk-IHXXN77X.js",
+      "sha256": "08b76852b3dac79fb5e042aa998f5d481fe02c246e43a36e5f85d9832f58f3e5",
+      "same": true
+    },
+    {
+      "file": "assets/live-UXPE6LVS.js",
+      "sha256": "494ec11bd629aea6f6354a0cff5610852998de29fa7761bc2f0b9de8898185ba",
+      "same": true
+    },
+    {
+      "file": "assets/chunk-6AJRFI2K.js",
+      "sha256": "1424f4ee205e17e83b1a299c5516fe293e26bd46a16e46abf46b4735a4bc6da5",
+      "same": true
+    }
+  ],
+  "allRendererBundlesByteIdentical": true
+}

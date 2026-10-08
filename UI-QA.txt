@@ -1,0 +1,106 @@
+ROUND TOWER — SHARED NEMI UI PREVIEW
+8 October 2026. Preview approval required before promotion.
+
+Preview: https://round-tower-bi1bm87x4-nemi2.vercel.app
+Deployment: dpl_D1WtozSGs98sMMGaaQzoRj7PyhD6
+Branch: presentation/shared-nemi-ui
+Baseline: bd31237d25b0926c4c25d45e23154a2e751c7249
+The preview retains Vercel sign-in protection. No production promotion, DNS change,
+main-branch push or Garden deployment was performed. Public production HTML remains
+byte-identical to the pre-work snapshot. This preview contains the locked engraving
+artwork, not the separate P1.5 architectural study.
+
+AUDIT / DISTRIBUTION
+The earlier local migration already used the package's documented static contracts
+for NemiEntry, NemiProjectMark, NemiButton and NemiLeave, plus its Lucide arrow factory.
+These are retained. No framework, duplicate kit or new public controls were added.
+
+@nemi/ui version 0.1.0 is pinned in vendor/nemi-ui-0.1.0.tgz and package-lock.json.
+SHA-256: c49c47da9bd343da81d55728ec9e42ac907b310ac59c0b42f3161c45bbabf3df
+All 21 archive files match the canonical package. It has no runtime dependencies.
+The repository-contained file: archive is deliberate: unlike a sibling-path or
+unpublished workspace dependency, it travels with every clone and installs without
+Garden, publishing credentials or an absolute machine path. No package redesign.
+
+STYLE OWNERSHIP
+Removed Tower-local font choices, independent grey palette, entry type/button/focus
+styling and broad resets. Shared tokens supply type, paper/ink, spacing, borders,
+control targets, focus and quiet motion. Both fonts are supplied by the package.
+
+Retained Tower-specific viewport placement, overflow, canvas dimensions and pointer
+behaviour, canvas focus outline, Leave position, hint, responsive media and no-script
+layout. Safe-area margins are local. Shared resets attach only to UI regions; the
+canvas is outside .nemi-root. The live overlay passes pointer input through except
+at Leave. The original start/stop/history, look, fallback predicate and adaptive
+controller remain unchanged. /passage now resolves to the intentional entry gate
+instead of the previous deployment's 404; the existing #passage history flow remains.
+
+INSTALL / BUILD
+An isolated copy of tracked Tower sources, with no node_modules, installed from
+the lockfile and built successfully: npm ci --offline; npm run build;
+npm run test:contract. Node 24.11.1. This tests package independence using cached npm
+packages, not an online clean-machine download. Vercel independently installed and
+built the preview. All 27 renderer source locks passed. See qa/shared-ui/clean-build.txt.
+
+HOSTED BROWSER QA
+Chrome: 43 checks passed, zero console errors, zero missing assets.
+Playwright WebKit: 41 checks passed, zero console errors, zero missing assets.
+Existing shared-package reference suite: 24 checks passed, zero errors; unchanged.
+WebKit is Safari-compatible engine coverage, not a claim of a physical iPhone test.
+
+Verified entry at 1440 x 900 and 1920 x 1080, keyboard activation, visible focus,
+single activation/instance, Leave and Escape, Back/Forward, direct /passage, refresh,
+resize, look input, canvas hit testing, metadata and fonts. Only two self-hosted Latin
+WOFF2 resources load. Observed entry layout shift is zero in both engines.
+
+Fallback at 390 x 844, 844 x 390, rotation between them, 700 px fine-pointer desktop,
+and reduced-motion desktop: plate and 30-second muted inline film load and play.
+Every case has ZERO renderer module requests, ZERO WebGL contexts and ZERO created
+or live canvas elements. No horizontal overflow. Physical-phone testing is open.
+
+The strict WebKit console run omits screenshot capture: Playwright 1.62.1's WebKit
+screenshot synchronization inserts an inline "body {}" style, which the existing
+CSP correctly rejects. This was reproduced independently. No console assertion is
+suppressed and no CSP rule is relaxed. Separate Chrome captures provide the requested
+review images; WebKit captures are retained separately as diagnostic evidence.
+
+Vercel's optional toolbar also injected scripts conflicting with the CSP. Tower's
+preview-only toolbar is now disabled; production retains its inherited toolbar
+setting and deployment protection is unchanged. The final deployed HTML exactly
+matches the local build without toolbar injection. Vercel documents these controls:
+https://vercel.com/docs/vercel-toolbar/managing-toolbar
+
+ARTWORK / MOTION / ADAPTATION
+39 protected artwork, media and interaction files: zero changed hashes.
+11 non-entry renderer JavaScript bundles: byte-identical to the baseline build.
+27 hosted files, including HTML, all bundles, fonts and static artwork/media:
+all match the tested local build byte-for-byte.
+
+Ten route positions match the canonical locked renderer pixel-for-pixel, including
+t=0 and T=518.4411725213754. All 241 frames from T-5 through T+5 at 24 fps also match;
+no repeated consecutive frames. State(T)=State(0) and the loop duration are unchanged.
+Controlled visibility events stop the RAF queue, preserve the hidden frame, resume
+at the same frame and then continue. No time/debug API is shipped in the public UI.
+
+The adaptive implementation is byte-identical. A clearly synthetic 18 ms completion
+probe verifies downward tiers and a 1344 x 756 buffer within a 1920 x 1080 presentation,
+with no upward pumping. This is a controller test, not lower-GPU qualification.
+The UI adds no animation loop, repeated measurement, observer, interval or per-frame
+component work to the live experience. It remains static between visitor actions.
+
+The existing production M5 Pro reference report is retained: mean 9.27 ms,
+p95 13.50 ms, p99 15.70 ms; GPU 5.85 / 9.34 / 10.66 ms; tier 1.00 throughout.
+No lower-performance physical machine was available. No new performance claim is
+made from synthetic tests. The separate P1.5 study's performance is a different report.
+
+REVIEW / COMMIT STRUCTURE
+dfbdc9c — pinned shared-package distribution and dependency.
+3b43d29 — shared furniture, canvas isolation, build and direct-route handling.
+1e47f16 — reproducible shell, fallback and artwork comparison tests.
+The following evidence commit records hosted results and final test refinements.
+All changes are local to this review branch; public promotion awaits approval.
+
+Native desktop, Leave, mobile, landscape and keyboard-focus screenshots are in the
+accompanying review page. NEMI-UI.md explains maintenance and package updates.
+qa/shared-ui contains machine-readable reports and exact hashes. FILES.txt lists
+every changed Tower file relative to the production baseline.

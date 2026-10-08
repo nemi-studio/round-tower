@@ -1,0 +1,29 @@
+Isolated tracked-source copy; no node_modules, sibling checkout or external package path.
+
+$ npm ci --offline
+
+added 6 packages, and audited 7 packages in 3s
+
+found 0 vulnerabilities
+
+exit=0
+
+$ npm run build
+
+> round-tower@1.0.0 build
+> node tools/build.mjs
+
+Verified 27 locked source files.
+Static public build ready. Studio and export entry points excluded.
+
+exit=0
+
+$ npm run test:contract
+
+> round-tower@1.0.0 test:contract
+> node tools/ui-contract.mjs
+
+Verified 27 locked source files.
+Shared package exports, pinned install, lazy renderer boundary and CSS isolation pass.
+
+exit=0

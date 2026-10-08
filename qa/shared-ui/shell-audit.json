@@ -1,0 +1,24 @@
+{
+  "existingShellBehaviorExact": true,
+  "newPerFrameUIWork": false,
+  "entryJSBytes": 5819,
+  "stylesheetBytes": 15616,
+  "fontAssets": [
+    {
+      "file": "dist/assets/fonts/jetbrains-mono-latin-KWGKDJVK.woff2",
+      "bytes": 31340
+    },
+    {
+      "file": "dist/assets/fonts/jetbrains-mono-latin-ext-NWBRWGFO.woff2",
+      "bytes": 11596
+    },
+    {
+      "file": "dist/assets/fonts/hanken-grotesk-latin-GE2RBYTR.woff2",
+      "bytes": 34664
+    },
+    {
+      "file": "dist/assets/fonts/hanken-grotesk-latin-ext-VCUN24TX.woff2",
+      "bytes": 19572
+    }
+  ]
+}

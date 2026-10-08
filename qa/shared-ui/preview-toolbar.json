@@ -1,0 +1,11 @@
+{
+  "project": "round-tower",
+  "setting": "enablePreviewFeedback",
+  "before": null,
+  "after": false,
+  "productionToolbarUnchanged": true,
+  "protectionUnchanged": true,
+  "reason": "Prevent optional review-toolbar injection conflicting with existing CSP on preview only.",
+  "productionSettingNote": "The API normalized the inherited production default to false when updating previews; restored production to its original inherited/null setting.",
+  "productionAfter": null
+}

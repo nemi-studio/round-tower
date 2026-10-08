@@ -1,0 +1,93 @@
+{
+  "version": "0.1.0",
+  "archive": "production/vendor/nemi-ui-0.1.0.tgz",
+  "archiveSHA256": "c49c47da9bd343da81d55728ec9e42ac907b310ac59c0b42f3161c45bbabf3df",
+  "canonicalSourceMatch": true,
+  "differences": [],
+  "files": [
+    {
+      "file": "src/base.css",
+      "sha256": "2d983acfb7965973921a7fe82d95b93c32a2ec36974a1df342283f4babe8b2ae"
+    },
+    {
+      "file": "src/button.css",
+      "sha256": "c78161242ad099de85680061d6e975e1568186189982cdcd55b1d9cc0572b1c9"
+    },
+    {
+      "file": "src/fonts.css",
+      "sha256": "85bf8b7b2206802648691150bf5e9b1902181cf277d65163ee4c1ce174578938"
+    },
+    {
+      "file": "src/identity.css",
+      "sha256": "5a4c3cbaa4290e35fcc5c1ed361d2494870f1331ca15f37c537bdc6c0b10a4eb"
+    },
+    {
+      "file": "src/panel.css",
+      "sha256": "142aec47360d3a2bd84e9f710adb2e6fbaf519ee0aac09dce16a42120b3d3551"
+    },
+    {
+      "file": "src/styles.css",
+      "sha256": "c68d6194dd3ea07179d787e76dc347b466948eeafc943c1108034f724ed6caee"
+    },
+    {
+      "file": "src/tokens.css",
+      "sha256": "c511b63223d732339801d5083cd720cd57fdaab03d28e3b6b9b398a953532a56"
+    },
+    {
+      "file": "package.json",
+      "sha256": "c9eb8ec91ab3beefe5900bb0a48c3978326cc7e1e80865791c61a5f3a89c3b40"
+    },
+    {
+      "file": "README.md",
+      "sha256": "9bca1cfe3a733f61fa88e9d4fd6829c8b4296a10af1ebe2cc8e112f9bf53b18a"
+    },
+    {
+      "file": "src/button.ts",
+      "sha256": "0421715f7834786dfd1580ce4dba6aca20a4ef7baf1f84ed062f695e88edcac0"
+    },
+    {
+      "file": "src/icons.ts",
+      "sha256": "01525b9f8e5fcd3de4ed8c259cbd93c33c4b9f432078399e6bcf13506d78ad4e"
+    },
+    {
+      "file": "src/index.ts",
+      "sha256": "a07be93ad7afdceebf242df1b520ce28aaa4a7ca7b9193fe86b79356b9ccfc67"
+    },
+    {
+      "file": "src/panel.ts",
+      "sha256": "e4d8ea9fe45b4cf8103d7cff7dc9527290d181a30ccafcce2134e136bcb71385"
+    },
+    {
+      "file": "src/primitives.ts",
+      "sha256": "7ea77c03ba708d364c5a3db490cc4dad9ec1499533e38da1226cfe9ba34bbc09"
+    },
+    {
+      "file": "licenses/HANKEN-OFL.txt",
+      "sha256": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d"
+    },
+    {
+      "file": "licenses/JETBRAINS-OFL.txt",
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+    },
+    {
+      "file": "licenses/LUCIDE.txt",
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+    },
+    {
+      "file": "src/fonts/hanken-grotesk-latin-ext.woff2",
+      "sha256": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2"
+    },
+    {
+      "file": "src/fonts/hanken-grotesk-latin.woff2",
+      "sha256": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59"
+    },
+    {
+      "file": "src/fonts/jetbrains-mono-latin-ext.woff2",
+      "sha256": "9c38cb2d0d2d93c1ee6e21fa78db76f13ea7e15e15cc64214c7ca89b6aaa35c4"
+    },
+    {
+      "file": "src/fonts/jetbrains-mono-latin.woff2",
+      "sha256": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4"
+    }
+  ]
+}

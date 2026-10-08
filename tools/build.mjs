@@ -42,9 +42,15 @@ edit('public/runtime.js',s=>{
  return s;
 });
 fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');fs.cpSync('static','dist',{recursive:true});
-const result=await build({entryPoints:['src/boot.js'],bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
+const result=await build({entryPoints:['src/boot.js'],bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,loader:{'.woff2':'file'},assetNames:'fonts/[name]-[hash]',alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
 const entry=Object.keys(result.metafile.outputs).find(k=>result.metafile.outputs[k].entryPoint==='src/boot.js');
-fs.writeFileSync('dist/index.html',fs.readFileSync('src/index.html','utf8').replace('__BOOT__','/'+entry.replace(/^dist\//,'')));
-fs.copyFileSync('src/shell.css','dist/shell.css');
+const publicPath=p=>'/'+p.replace(/^dist\//,'');
+const css=result.metafile.outputs[entry].cssBundle;
+if(!css)throw Error('UI stylesheet missing from shell build');
+const fonts=Object.keys(result.metafile.outputs).filter(p=>/fonts\/(hanken-grotesk|jetbrains-mono)-latin-[A-Z0-9]+\.woff2$/.test(p));
+if(fonts.length!==2)throw Error('Expected two Latin font preloads');
+const preloads=fonts.map(p=>`<link rel="preload" href="${publicPath(p)}" as="font" type="font/woff2" crossorigin>`).join('\n');
+fs.writeFileSync('dist/index.html',fs.readFileSync('src/index.html','utf8')
+ .replace('__BOOT__',publicPath(entry)).replace('__STYLES__',publicPath(css)).replace('__FONT_PRELOADS__',preloads));
 fs.writeFileSync('.generated/build-meta.json',JSON.stringify(result.metafile,null,2));
 console.log('Static public build ready. Studio and export entry points excluded.');
