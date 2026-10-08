@@ -1,0 +1,1 @@
+These are the exact scripts used for this study. Execute the review scripts from the workspace root; work/tower-integration is their evidence folder. The bake preparation also reuses work/p15-motion/bake.py from the preceding approved real-time study. The asset manifest is the authoritative result, and no rebake is necessary to view the candidate.

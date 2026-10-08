@@ -1,0 +1,15 @@
+{
+  "status": "Private review study; technical continuity passed; visual lighting-map qualification remains open",
+  "productionReady": false,
+  "duration": 518.4411725213754,
+  "exactBoundary": true,
+  "repeatability": true,
+  "nearPlaneClearance": true,
+  "protectedArtworkUnchanged": true,
+  "publicModified": false,
+  "visualLimitations": [
+    "Local fixed-light-map unevenness on segmented landing faces and curved recesses",
+    "Fine rail/chain raster aliasing, especially at quality 0.70"
+  ],
+  "review": "../../../outputs/tower-integration/index.html"
+}

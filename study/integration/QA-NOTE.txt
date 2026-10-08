@@ -1,0 +1,34 @@
+ROUND TOWER — ROUND 2 / P1.5 INTEGRATION REVIEW
+Private study; production unchanged. 8 October 2026.
+
+Approved Round 2 positions and normals are exact. The only full-loop geometry differences are the canonical Tower, its exit copy, and its shared stair/underside overlap subset. Hall and Return geometry, route, speed, seam mapping and adaptive policy are unchanged. All 171 existing artwork/adaptive hashes and the 72-file pre-work snapshot passed before the UI phase.
+
+SEAM / DETERMINISM
+State(T) = State(0) passes exactly at T=518.441172521375 s. Position, quaternion, projection, clipping and deterministic material state match. Finite-difference velocity mismatch is 1.21e-06 units/s at a 0.0001 s step; angular-velocity mismatch is 2.22e-12 rad/s. Both sides use the same analytic motion law; the residual is finite-difference error.
+
+The two render paths at the overlap retirement are pixel-identical. The terminal T image equals t=0 at both qualities. All 31 selected 1080p positions repeat exactly at qualities 1.00 and 0.70 after reverse-order seeks. All 519 whole-second positions repeat exactly at 400 × 225. These are sampled full-loop checks, not an assertion that every possible time was exhaustively tested.
+
+CLEARANCE
+Exact point-to-triangle tests at 120 Hz, with a conservative bound between samples. Tower 0–60 minimum: 1.593 units; exit Tower: 1.549. The approved Round 2 stairs, rails, landings and thresholds remain outside the near camera region.
+
+The narrowest unchanged overlap threshold reaches 0.357 units from the camera. Its conservative continuous bound is 0.354. At FOV 61°, near 0.14 and 16:9, every near-plane corner fits inside a 0.219-unit sphere. The near plane therefore clears all tested geometry for any look rotation. A separate optional 0.65-unit body envelope does NOT fit through parts of the pre-existing threshold/collar. This is reported as an existing narrow passage, not hidden or repaired by changing the locked seam.
+
+MOTION / LIGHTING
+Four actual wall-clock live captures at each tier; no offline time stepping, held frames, constant-rate duplication or interpolation was added. The final capture crosses the loop naturally. Native capture metadata and timestamps are retained. No lighting state, shadow cache, temporal accumulator or animated noise is used: the physical lighting is fixed to the surfaces. The threshold retirement comparison contains no tone or geometry pop.
+
+P1.5 is the existing real-time adaptation using fixed physical illumination, not live path-traced GI. A bake-side correction samples the exterior of 1,436 inward-wound double-sided sector faces. Approved live positions, normals and triangle order were not edited. All Tower copies use one source-corner light-map correspondence.
+
+Visual qualification: fine chains, rail edges and distant stair edges still have ordinary raster aliasing, more visible at 0.70. The dense periodic engraving field is absent. Some local lighting-map unevenness remains on segmented landing faces and curved recesses; it is surface-anchored, but it is not as clean as the approved offline plate. This remains a review limitation. The study is NOT declared production-ready or promoted.
+
+PERFORMANCE
+Apple M5 Pro / 48 GB / Chrome 154 / ANGLE Metal. A single Chrome GPU workload was measured after bake/capture work finished. Each table row excludes 180 warm-up frames and measures 600 moving frames. Completed-render cost includes synchronous one-pixel readback; GPU values use EXT_disjoint_timer_query_webgl2. RAF interval is recorded separately. No disjoint GPU measurements were reported. Times are milliseconds.
+
+The table lists each section, rather than averaging percentile values. Current production B is measured in the same harness, at the same route positions and output resolutions. Original reference results remain retained separately.
+
+The unchanged live controller monitored t=0–70 and the final 35 seconds through t=5 at both resolutions. All four runs remained at 1.00; no automatic tier changes occurred. Policy: 3 s AND 180-frame warm-up, five completed probes/s, 8 s windows with at least 30 samples; p95 ≥14 ms and ≥20% samples ≥14 ms for two consecutive windows causes a downward step. Settling after a step: 1 s and 60 frames. No automatic upward step. This run does not substitute for lower-GPU qualification. No lower-performance physical machine was available or simulated as equivalent.
+
+PUBLIC / OTHER SPACES
+The public production build remains untouched. The retained P1.5 Long Hall light maps were reused without editing. Stepped Hall and Return Range retain their existing study treatment. No claim is made that this Tower-only integration converts the entire building to P1.5.
+
+REVIEW
+Use the three native plates and eight paired motion files on index.html. Review quality 0.70 at its intended presentation size. Architectural revision is integrated; technical continuity passes. Final visual acceptance, including the remaining local light-map quality, is still open.
