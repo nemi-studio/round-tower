@@ -1,0 +1,6 @@
+{
+  "atlasSize": 2048,
+  "charts": 16,
+  "padding": 32,
+  "method": "Exact pixel copies and UV translations from the approved rail atlas; original sampling footprint retained"
+}

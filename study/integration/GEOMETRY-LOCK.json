@@ -1,0 +1,9 @@
+{
+  "approval": "a3c9a3d (Round 2 architecture); e415bb5 (integration correspondence)",
+  "sha256": {
+    "study/architecture.js": "2eae0970a676e7b76cdd8983157172a24c9ebfe0ed8cd855a3fe7841e2eb2820",
+    "study/proposal.js": "c22cf0c9906cd1494ecd04bdecacef4d7a2f53134de515bdbd86833e3be09590",
+    "study/circulation.js": "3bf65ec0543a6b444ef28afaaac7415de55bf9b07402a213de20805c97ea2036",
+    "study/integration/tower.js": "984d3705f13ab18227eecf2a65a963bd21b4e5b362b6f3261d2b01f806f3d2b4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "atlasSize": 4096,
+  "samples": 256,
+  "corners": 17604,
+  "method": "Exact stair surfaces; uniform chart texel scale; isolated receiver; same lights, material, bounce and exposure as Tower",
+  "paddingPixels": 6,
+  "lightTransport": "Exact Boolean union of tread/body solids in bake copy only; removes coincident/internal shadow casters. Live geometry positions and normals unchanged.",
+  "raster": "Fixed 2e-7 NDC depth priority on the four continuous body side faces, applied at every quality; silhouettes unchanged."
+}

@@ -7,7 +7,9 @@
     "build": "node tools/build.mjs",
     "verify": "node tools/verify.mjs",
     "test:ui": "node tools/ui-qa.cjs",
-    "test:contract": "node tools/ui-contract.mjs"
+    "test:contract": "node tools/ui-contract.mjs",
+    "build:candidate": "node tools/build.mjs --candidate",
+    "test:candidate-ui": "node tools/candidate-ui-qa.cjs"
   },
   "devDependencies": {
     "esbuild": "0.25.12",

@@ -1,0 +1,31 @@
+{
+  "scene": "hall",
+  "treatment": "P1.5",
+  "atlasSize": 8192,
+  "samples": 64,
+  "bounces": 6,
+  "lightSetup": "same as approved offline P1",
+  "valueFinish": "same approved world-space value field applied live",
+  "geometry": "source triangle corners verified exact after temporary UV preparation",
+  "targets": [
+    {
+      "meshIndex": 3,
+      "uvFile": "hall-3-uv.f32",
+      "vertices": 635280
+    },
+    {
+      "meshIndex": 4,
+      "uvFile": "hall-4-uv.f32",
+      "vertices": 393816
+    }
+  ],
+  "material": {
+    "base": 0.72,
+    "roughness": 0.88,
+    "noise": false,
+    "shadingBevel": 0,
+    "outline": false,
+    "hatch": false
+  },
+  "limitation": "Fixed baked illumination; live P1 is an adaptation of the offline reference, without view-dependent specular tracing."
+}

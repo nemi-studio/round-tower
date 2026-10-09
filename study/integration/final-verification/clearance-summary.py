@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,math
+W=Path(__file__).resolve().parent;r=json.load(open(W/'clearance.json'));radius=.14*math.sqrt(1+math.tan(math.radians(61/2))**2*(1+(16/9)**2))
+summary={'nearPlane':{'near':.14,'fov':61,'aspect':16/9,'cornerSphereRadius':radius,'method':'The complete near rectangle fits inside this camera-centred sphere for every look rotation. Continuous minimum distance bounds therefore rule out near-plane intersections at the tested aspect.'},'groups':r['groups'],'cameraNearPlanePass':all(x['continuousLowerBound']>radius for g in r['groups'].values() for x in g['owners'].values()),'optionalBodyEnvelope':{'radius':.65,'pass':r['pass'],'note':'The revised Tower and exit exceed this envelope. The pre-existing locked overlap threshold and return collar are narrower. No camera trajectory or threshold geometry was changed.'},'sampleHz':120}
+(W/'clearance-summary.json').write_text(json.dumps(summary,indent=2));print('NEAR PLANE',summary['cameraNearPlanePass'],'sphere',radius)

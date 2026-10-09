@@ -1,0 +1,35 @@
+{
+  "atlasSize": 4096,
+  "samples": 96,
+  "targets": [
+    {
+      "id": "exit",
+      "uvFile": "exit-uv.f32",
+      "vertices": 144
+    },
+    {
+      "id": "approach",
+      "uvFile": "approach-uv.f32",
+      "vertices": 1764
+    },
+    {
+      "id": "threshold",
+      "uvFile": "threshold-uv.f32",
+      "vertices": 1860
+    }
+  ],
+  "material": {
+    "base": 0.72,
+    "roughness": 0.88,
+    "specular": 0.15,
+    "noise": false,
+    "bump": false,
+    "hatch": false,
+    "outline": false
+  },
+  "lights": "locked P1.5 three-source setup",
+  "diffuseBounces": 6,
+  "exposure": -0.55,
+  "geometry": "exact source corners; only temporary UV welding",
+  "method": "Fixed physical illumination in surface UVs, not view-dependent GI"
+}

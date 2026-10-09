@@ -1,0 +1,53 @@
+{
+  "atlasSize": 8192,
+  "samples": 256,
+  "targets": [
+    {
+      "id": "canonical-tower",
+      "uvFile": "tower-uv.f32",
+      "vertices": 686064
+    }
+  ],
+  "material": {
+    "base": 0.72,
+    "roughness": 0.88,
+    "specular": 0.15,
+    "noise": false,
+    "bump": false,
+    "hatch": false,
+    "outline": false
+  },
+  "lights": "locked P1.5 three-source setup",
+  "diffuseBounces": 6,
+  "exposure": -0.55,
+  "geometry": "exact source corners; only temporary UV welding",
+  "method": "Fixed physical illumination in surface UVs, not view-dependent GI",
+  "transfer": {
+    "method": "selected-to-active from exact approved source; receiver excluded from bounce and shadow rays",
+    "cageExtrusion": 0.025,
+    "maximumRayDistance": 0.1,
+    "atlasGutterPixels": 2,
+    "bakeMarginPixels": 2
+  },
+  "filtering": {
+    "generateMipmaps": false,
+    "sampling": "linear at fixed surface UV",
+    "padding": "nearest actual bake-covered texel; calibration mask; no max-brightness dilation",
+    "offlineDenoise": "OpenImageDenoise high-quality spatial bake cleanup; no runtime history",
+    "minimumChartShortAxis": 4
+  },
+  "detail": {
+    "image": "stairs-light.png",
+    "uv": "stairs-uv.f32",
+    "atlasSize": 4096,
+    "source": "same exact flights and guards",
+    "reason": "resolve soft contact-shadow gradients on long narrow faces",
+    "samePhysicalLighting": true
+  },
+  "retainedRail": {
+    "image": "retained-rail-light.png",
+    "uv": "retained-rail-uv.f32",
+    "atlasSize": 2048,
+    "method": "Exact original approved rail lighting, compacted with pixel-preserving UV translations; original mipmap and anisotropic sampling retained."
+  }
+}
