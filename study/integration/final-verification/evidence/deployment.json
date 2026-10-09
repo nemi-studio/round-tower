@@ -1,0 +1,11 @@
+{
+  "url": "https://round-tower-iyfeqytk4-nemi2.vercel.app",
+  "id": "dpl_FKfW7q8se9z3MbWEG3Ugb7HjnKe6",
+  "target": "preview",
+  "readyState": "READY",
+  "commit": "950503c2df065ffebdfb505eb9c4fb40f381d5a7",
+  "productionPromoted": false,
+  "buildEnvironment": {
+    "NEMI_CANDIDATE": "1"
+  }
+}

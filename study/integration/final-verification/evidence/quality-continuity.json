@@ -1,0 +1,11 @@
+{
+  "scales": [
+    1,
+    0.85,
+    0.8,
+    0.7,
+    1
+  ],
+  "sameState": true,
+  "restoredPixels": true
+}

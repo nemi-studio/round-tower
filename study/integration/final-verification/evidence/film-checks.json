@@ -1,0 +1,149 @@
+{
+  "method": "Decoded native recordings; no frame interpolation. Low-resolution luma continuity is a diagnostic, not a substitute for native edge review.",
+  "clips": [
+    {
+      "file": "01-dense-crossing-q1.00.mp4",
+      "frames": 481,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 8.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.5438243222334749,
+        "p99": 1.681387924382716,
+        "max": 1.8351538387345678
+      },
+      "maximumWholeImageBrightnessStep": 0.1593002507715937
+    },
+    {
+      "file": "02-principal-stair-q1.00.mp4",
+      "frames": 481,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 8.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.6450138798466436,
+        "p99": 1.789811680169753,
+        "max": 1.8989679783950617
+      },
+      "maximumWholeImageBrightnessStep": 0.16998215663579685
+    },
+    {
+      "file": "03-lower-crossing-q1.00.mp4",
+      "frames": 481,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 8.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.7169797041779193,
+        "p99": 1.8471223958333334,
+        "max": 1.9337263695987654
+      },
+      "maximumWholeImageBrightnessStep": 0.18490788966050786
+    },
+    {
+      "file": "04-loop-boundary-q1.00.mp4",
+      "frames": 601,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 10.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.4881497556584362,
+        "p99": 1.6483199508101851,
+        "max": 1.7306737075617284
+      },
+      "maximumWholeImageBrightnessStep": 0.25514805169751753
+    },
+    {
+      "file": "01-dense-crossing-q0.80.mp4",
+      "frames": 449,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 8.016667,
+      "maximumTimestampGapMs": 33.333999999999975,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.6448756895788552,
+        "p99": 2.944665436921296,
+        "max": 3.00903018904321
+      },
+      "maximumWholeImageBrightnessStep": 0.18841628086420315
+    },
+    {
+      "file": "02-principal-stair-q0.80.mp4",
+      "frames": 481,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 8.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.6475904174302343,
+        "p99": 1.7531805796682094,
+        "max": 1.9148099922839505
+      },
+      "maximumWholeImageBrightnessStep": 0.1729721257715937
+    },
+    {
+      "file": "03-lower-crossing-q0.80.mp4",
+      "frames": 481,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 8.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.7145186812789353,
+        "p99": 1.8237492766203702,
+        "max": 1.9402247299382716
+      },
+      "maximumWholeImageBrightnessStep": 0.1715012538580254
+    },
+    {
+      "file": "04-loop-boundary-q0.80.mp4",
+      "frames": 601,
+      "size": [
+        1920,
+        1080
+      ],
+      "lastTimestamp": 10.016667,
+      "maximumTimestampGapMs": 33.333,
+      "strictlyIncreasingTimestamps": true,
+      "identicalConsecutiveDownsampledFrames": 0,
+      "adjacentLumaDifference": {
+        "mean": 1.493133057645319,
+        "p99": 1.6423832947530863,
+        "max": 1.7459008487654322
+      },
+      "maximumWholeImageBrightnessStep": 0.24228395061729202
+    }
+  ]
+}

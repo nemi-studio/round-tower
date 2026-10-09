@@ -1,0 +1,149 @@
+{
+  "nearPlane": {
+    "near": 0.14,
+    "fov": 61,
+    "aspect": 1.7777777777777777,
+    "cornerSphereRadius": 0.21884751080994364,
+    "method": "The complete near rectangle fits inside this camera-centred sphere for every look rotation. Continuous minimum distance bounds therefore rule out near-plane intersections at the tested aspect."
+  },
+  "groups": {
+    "tower": {
+      "samples": 7201,
+      "range": [
+        0,
+        60
+      ],
+      "owners": {
+        "canonical-tower": {
+          "distance": 1.5933785905921596,
+          "time": 2.15,
+          "triangle": 92525,
+          "continuousLowerBound": 1.590500886552848,
+          "maxSampleDisplacement": 0.005755408078622858,
+          "part": "spiral"
+        }
+      }
+    },
+    "exit": {
+      "samples": 5780,
+      "range": [
+        60,
+        108.15806215300583
+      ],
+      "owners": {
+        "tower": {
+          "distance": 1.5488651703416239,
+          "time": 65.23330386435156,
+          "triangle": 95480,
+          "continuousLowerBound": 1.5458715709713016,
+          "maxSampleDisplacement": 0.00598719874064458,
+          "part": "spiral"
+        },
+        "exit": {
+          "distance": 1.8999969482421877,
+          "time": 97.01645822523825,
+          "triangle": 28,
+          "continuousLowerBound": 1.8970033488718654,
+          "maxSampleDisplacement": 0.00598719874064458,
+          "part": null
+        },
+        "approach": {
+          "distance": 1.4826799257679661,
+          "time": 68.88328331114452,
+          "triangle": 130,
+          "continuousLowerBound": 1.4796863263976456,
+          "maxSampleDisplacement": 0.00598719874064102,
+          "part": null
+        }
+      }
+    },
+    "recognition": {
+      "samples": 3961,
+      "range": [
+        473.4411725213754,
+        506.4411725213754
+      ],
+      "owners": {
+        "threshold": {
+          "distance": 0.3568500021709676,
+          "time": 505.7661725213754,
+          "triangle": 273,
+          "continuousLowerBound": 0.35397215895558154,
+          "maxSampleDisplacement": 0.005755686430772054,
+          "part": null
+        },
+        "shared-stair": {
+          "distance": 1.5456180837295685,
+          "time": 487.2911725213754,
+          "triangle": 2032,
+          "continuousLowerBound": 1.5427402405141872,
+          "maxSampleDisplacement": 0.005755686430762801,
+          "part": null
+        },
+        "return": {
+          "distance": 1.2320005544157784,
+          "time": 493.6661725213754,
+          "triangle": 8,
+          "continuousLowerBound": 1.2291227112003813,
+          "maxSampleDisplacement": 0.005755686430794235,
+          "part": null
+        },
+        "walk": {
+          "distance": 1.6425768026327205,
+          "time": 491.5411725213754,
+          "triangle": 2120,
+          "continuousLowerBound": 1.6396989594173235,
+          "maxSampleDisplacement": 0.005755686430794235,
+          "part": null
+        },
+        "early": {
+          "distance": 4.0,
+          "time": null,
+          "triangle": null,
+          "continuousLowerBound": 3.9971221567846027,
+          "maxSampleDisplacement": 0.005755686430794235
+        },
+        "collar": {
+          "distance": 0.5273723532388033,
+          "time": 494.17450585470874,
+          "triangle": 92,
+          "continuousLowerBound": 0.5244945100234062,
+          "maxSampleDisplacement": 0.005755686430794235,
+          "part": null
+        }
+      }
+    },
+    "overlap": {
+      "samples": 1441,
+      "range": [
+        506.4411725213754,
+        518.4411725213754
+      ],
+      "owners": {
+        "canonical-tower": {
+          "distance": 1.593378234326621,
+          "time": 508.8911725213754,
+          "triangle": 91973,
+          "continuousLowerBound": 1.5905005302872768,
+          "maxSampleDisplacement": 0.005755408078688289,
+          "part": "spiral"
+        },
+        "threshold": {
+          "distance": 0.3733198974112513,
+          "time": 512.357839188042,
+          "triangle": 565,
+          "continuousLowerBound": 0.3704421933719026,
+          "maxSampleDisplacement": 0.0057554080786974245,
+          "part": null
+        }
+      }
+    }
+  },
+  "cameraNearPlanePass": true,
+  "optionalBodyEnvelope": {
+    "radius": 0.65,
+    "pass": false,
+    "note": "The revised Tower and exit exceed this envelope. The pre-existing locked overlap threshold and return collar are narrower. No camera trajectory or threshold geometry was changed."
+  },
+  "sampleHz": 120
+}

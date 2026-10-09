@@ -1,0 +1,9 @@
+{
+  "overlapRetirementPixelEqual": true,
+  "method": "Both renderer paths at the exact overlap retirement, same presentation and materials",
+  "quality": 1,
+  "resolution": [
+    1920,
+    1080
+  ]
+}

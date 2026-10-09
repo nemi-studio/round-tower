@@ -1,0 +1,54 @@
+{
+  "study/architecture.js": {
+    "sha256": "2eae0970a676e7b76cdd8983157172a24c9ebfe0ed8cd855a3fe7841e2eb2820",
+    "matchesApprovedRound2": true
+  },
+  "study/proposal.js": {
+    "sha256": "c22cf0c9906cd1494ecd04bdecacef4d7a2f53134de515bdbd86833e3be09590",
+    "matchesApprovedRound2": true
+  },
+  "study/circulation.js": {
+    "sha256": "3bf65ec0543a6b444ef28afaaac7415de55bf9b07402a213de20805c97ea2036",
+    "matchesApprovedRound2": true
+  },
+  "assets/hall-reference.json": {
+    "sha256": "db605009e821464a29dc1742ca2bc417fb73ab2f95225297fb4554e02e735534",
+    "unchanged": true
+  },
+  "assets/tower/threshold-uv.f32": {
+    "sha256": "271cd593c2d1bdaff92929b86f93d9972597dc751a40268edff77ff96bbee0ab",
+    "unchanged": true
+  },
+  "assets/tower/exit-uv.f32": {
+    "sha256": "faddb029ae79c4dd5df8651fc43c4f585f079e741e24add960c92d8552cb876b",
+    "unchanged": true
+  },
+  "assets/tower/approach-uv.f32": {
+    "sha256": "a4e8373fe8a5f004aae5dc1e5a6c77c15b6be5229364fd78a6676a2afc462386",
+    "unchanged": true
+  },
+  "assets/tower/connectors-light.json": {
+    "sha256": "c65cf4b578213ba62f60989d90d69ad2b49e8c4164b2abef7d32a07071834689",
+    "unchanged": true
+  },
+  "assets/tower/connectors-filtered.png": {
+    "sha256": "51280a01b4b3c7e59b52ec72b53e7b2f775e59444d77e52dde42f66cc023cf8e",
+    "unchanged": true
+  },
+  "assets/hall/hall-P1.5-light.json": {
+    "sha256": "492c069086615bc7b23df227a7f99a9b3d4d82893768b94e31e5cb247ada4b86",
+    "unchanged": true
+  },
+  "assets/hall/hall-3-uv.f32": {
+    "sha256": "ee3d22aa882a5c1f392de5ce9fd886bd0594b1514fde89ad423b5b3533066576",
+    "unchanged": true
+  },
+  "assets/hall/hall-4-uv.f32": {
+    "sha256": "04ecac4cea974f17a5093d585fee6eba633eb6ea60f02b231587c095afa20172",
+    "unchanged": true
+  },
+  "assets/hall/hall-P1.5-filtered.png": {
+    "sha256": "ee4ed6745cec7fa3a1bbedb84d9b1d53e8436abb3f3b2d5cff6b40e042eba197",
+    "unchanged": true
+  }
+}

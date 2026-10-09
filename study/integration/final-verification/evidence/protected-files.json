@@ -1,0 +1,13 @@
+{
+  "checked": 72,
+  "approvedUIChanges": [
+    "production/NEMI-UI.md",
+    "production/package-lock.json",
+    "production/package.json",
+    "production/src/index.html",
+    "production/src/shell.css",
+    "production/vercel.json"
+  ],
+  "unexpectedChanges": [],
+  "pass": true
+}

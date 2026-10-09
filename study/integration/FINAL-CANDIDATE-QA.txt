@@ -1,0 +1,76 @@
+NEMI RESEARCH 003 — FINAL ROUND 2 / P1.5 CANDIDATE
+9 October 2026. Private visual review; revised renderer not promoted.
+
+TWO SEPARATE TRACKS
+The approved shared @nemi/ui is live at https://tower.nemi.studio with the unchanged production engraving artwork, original adaptive policy and fallback. UI promotion commit ed1296737b942e6cde616083dcccf7b781a175e9. Preview and public Chrome/WebKit each passed 41 checks. A production rollback deployment is retained; see ../ui-promotion/UI-PROMOTION.txt.
+
+P1.5 candidate: https://round-tower-iyfeqytk4-nemi2.vercel.app
+Candidate implementation commit: 950503c (separate study branch).
+The preview uses the exact approved UI source and package. The existing static fallback media are retained. The browser build has no author, time-jump, export or diagnostic API.
+
+WHAT CHANGED
+Only the two authorized renderer-integration issues were addressed.
+
+Fixed physical lighting: consistent chart allocation, coverage-based padding, 256-sample baking and offline denoising reduce landing stripes and uneven stair/reveal lighting. A separate fine stair/guard map resolves long narrow faces. Internal/coincident shadow casters are united only in the temporary bake copy; the approved live geometry is unchanged. Original helical-rail illumination is retained through exact atlas pixel copies and translated UVs. Deep chambers, dark undersides and the connected lower mass remain.
+
+Edges: spatial SMAA follows the existing MSAA resolve. It has no temporal history, jitter, sharpening, ghosting mechanism or material variation by tier. A fixed, tiny depth-order priority resolves the coincident stair-body side faces. It does not move silhouettes, change live positions/normals or alter camera clearance.
+
+P1.5 remains fixed, surface-anchored physical illumination using the approved pale matte material, lights, exposure and bounce. This is the established real-time P1.5 adaptation, not live path-traced GI. The Tower has no engraving hatch or outline pass. The previous P1.5 Long Hall is unchanged. Stepped Hall and Return Range retain their prior treatment; this is not a new full-building material conversion.
+
+LOCKS
+Approved Round 2 architecture, proposal, circulation and integration correspondence are hash-locked. All 27 original artwork source files remain exact. Runtime position/normal hashes differ from production only for the canonical Tower, its exit copy and matching shared-stair overlap subset. The route is still 518.4411725213754 seconds, with physical pace 0.6906489701722577 units/s and FOV 61 degrees. Hall, return, camera, timing and seam sources are unchanged. Nineteen illumination assets are pinned by SHA-256; connector and Long Hall assets match the previous study byte-for-byte.
+
+QUALITY RECOMMENDATION
+Candidate tiers: 1.00 -> 0.85 -> 0.80, downward only during a session.
+At a 1920 x 1080 presentation, these are 1920 x 1080, 1632 x 918 and 1536 x 864 drawing buffers. At 2560 x 1440 the floor is 2048 x 1152.
+
+All requested 1.00, 0.85 and forced 0.70 excerpts were captured, plus 0.80. The 0.70 buffer loses too much definition in fine rails, chains and tread edges at native presentation size. The 0.80 floor retains these more convincingly while reducing pixel work by 36 percent. Some ordinary subpixel edge softness remains at any reduced resolution; this is not a claim of perfect antialiasing. The proposed floor is a visual safeguard, not proof of performance on every GPU.
+
+Trigger policy unchanged: ignore the first 3 seconds AND 180 frames; sample completed rendering at most five times per second. Evaluate 8-second windows with at least 30 samples. Two consecutive windows with p95 >=14 ms AND at least 20 percent of samples >=14 ms trigger one downward step. After a step, settle for 1 second AND 60 frames. Never automatically step up. Performance state remains outside deterministic scene state.
+
+The live monitor ran t=0–70 and the last 35 seconds through t=5 at both desktop resolutions. Every run started and remained at 1.00, with no automatic changes or disjoint GPU queries. Separate synthetic controller checks confirm 1.00 -> 0.85 -> 0.80, isolated-spike rejection, no upward pumping, and warm-up exclusion. These synthetic checks are explicitly not lower-GPU qualification.
+
+MOTION / LIGHTING REVIEW
+Four paired native-presentation excerpts: dense crossing t=12–20; principal stair t=24–32; lower crossing t=40–48; final 5 seconds followed naturally by the first 5 seconds. These are real wall-clock RAF recordings, not offline time-stepped renders. MP4 conversion adds no interpolation or constant-rate duplication. Capture metadata and original WebM files are retained.
+
+Lighting remains attached to the surfaces. Native plate/crop review and sampled motion frames show coherent stair/landing planes, preserved recessed depth and no new broad lighting transition. Spatial AA calms diagonal and thin-edge presentation without temporal smearing. Decoded required clips have strictly increasing timestamps and no identical consecutive downsampled frames. Whole-image brightness steps remain below 0.26/255. This diagnostic supports continuity; it does not substitute for the final visual selection.
+
+The overlap retirement renders pixel-identically through either route. All 241 packaged boundary frames progress without a repeated adjacent frame and match the private renderer exactly. The terminal image equals t=0. No held frame, second join, camera reset or positional correction was added.
+
+SEAM / DETERMINISM
+State(T) = State(0) is exact. Canonical position, quaternion, projection/FOV, clipping, analytic velocity and angular velocity match. Finite-difference residual at a 0.0001-second step: 1.2071e-6 units/s velocity and 2.2218e-12 rad/s angular velocity; these are numerical differencing residuals, not a seam correction.
+
+31 selected 1920 x 1080 positions repeat exactly after reverse-order seeks at 1.00, 0.85, 0.80 and 0.70. All 519 whole-second full-loop samples repeat exactly at 400 x 225. At a fixed scene time, changing 1.00 -> 0.85 -> 0.80 -> 0.70 -> 1.00 leaves scene state exact and restores the initial pixels. These are sampled repeatability checks, not an exhaustive check of every possible time.
+
+CLEARANCE
+Complete Tower 0–60, Tower exit, final recognition and overlap: exact point-to-triangle clearance at 120 Hz with a conservative bound between samples. Tower minimum 1.593 units; exit Tower 1.549. The narrowest unchanged threshold has a continuous lower bound of 0.354 units. At the tested 16:9/FOV61/near0.14, the near rectangle fits inside a 0.219-unit sphere for any look rotation, so the near plane clears all tested geometry.
+
+A separate optional 0.65-unit body envelope still does not fit portions of the existing narrow threshold/collar. No locked geometry or seam was altered to hide that existing condition. The actual rendering near-plane test passes.
+
+DESKTOP PERFORMANCE — milliseconds, mean / p95 / p99
+Apple M5 Pro, 48 GB; Chrome 154; ANGLE Metal. Quality 1.00, CSS viewport and drawing buffer equal to the listed resolution. Four moving sections, 600 measured frames each after 180 excluded warm-up frames per section. Percentiles below pool the 2,400 raw samples per build/resolution; they do not average percentiles.
+
+production 1920 x 1080: completed 7.00 / 8.80 / 9.10; GPU 5.06 / 6.64 / 6.85
+production 2560 x 1440: completed 8.83 / 10.50 / 11.10; GPU 6.68 / 8.18 / 8.66
+revised    1920 x 1080: completed 6.40 / 6.90 / 7.00; GPU 4.29 / 4.52 / 4.66
+revised    2560 x 1440: completed 7.74 / 9.00 / 9.30; GPU 5.38 / 6.28 / 6.49
+
+Completed-render cost includes CPU/browser submission and GPU completion using a synchronous one-pixel readback. Independent EXT_disjoint_timer_query_webgl2 measures GPU work; zero disjoint queries. RAF cadence is diagnostic only. The production comparator is the current unchanged engraving renderer, tested with the same harness, positions and resolutions. The earlier full-loop M5 reference report is retained separately.
+
+No lower-performance physical desktop/laptop GPU was available. None is simulated or represented as equivalent. That qualification remains open; it does not block this candidate review.
+
+REVIEW CONTENTS
+index.html: plates, paired films, lowest retained tier, 1:1 lighting crops, quality comparison and performance table.
+NEMI-003-P15-final-t00.png / t15.png / t43.png: native 1920 x 1080 plates.
+01–04 * q1.00.mp4: four final motion excerpts.
+02-principal-stair-q0.80.mp4: same critical excerpt at the retained floor.
+lighting-crop-*.png: identical framing and scale, AA disabled on both sides to isolate lighting.
+JSON evidence: numerical, determinism, clearance, overlap, quality continuity, controller, adaptive monitoring, performance, package parity and film diagnostics.
+
+The candidate is prepared for final visual approval on the tested reference machine. tower.nemi.studio must remain on the current artwork until the user approves the revised renderer.
+
+HOSTED PREVIEW QA
+Chrome: 43 checks; WebKit: 41 checks; no errors or missing assets in the final runs. Entry, Enter, look, Leave/focus, back/forward, direct /passage and refresh, resize, fonts and metadata passed. Portrait 390 x 844, landscape, small fine-pointer and reduced-motion fallbacks made zero renderer-module requests, zero WebGL contexts and zero canvas creations. Film playback remained muted/inline. Hosted rendering matched 10 route plates and 241 seam frames exactly; tab hide/show retained and resumed the correct image. The synthetic hosted probe changed only the drawing buffer and stayed at 0.80 afterward.
+
+Loading limitation: Chrome first entry 26.92 seconds; revisit 15.32 seconds in this connection/run. These measure Enter to visible canvas, including download, setup and compilation. Fixed illumination assets total 74.4 MiB. GPU frame headroom does not imply a quick initial load. No asset-delivery optimization was added outside the two authorized renderer fixes.
+An earlier hosted attempt suffered a network change, and another exceeded the test’s 30-second revisit limit without a browser error. Their reports are retained. The final run used a 120-second download/setup timeout; the live build was unchanged. Production still returns HTTP 200 without authentication and matches the UI-only deployment exactly.

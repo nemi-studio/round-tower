@@ -1,15 +1,33 @@
 {
-  "status": "Private review study; technical continuity passed; visual lighting-map qualification remains open",
+  "status": "Final Round 2 / P1.5 visual-review candidate; reference-machine technical checks passed",
   "productionReady": false,
+  "awaiting": "Final user visual approval; no revised-renderer promotion authorized",
   "duration": 518.4411725213754,
   "exactBoundary": true,
   "repeatability": true,
   "nearPlaneClearance": true,
-  "protectedArtworkUnchanged": true,
-  "publicModified": false,
-  "visualLimitations": [
-    "Local fixed-light-map unevenness on segmented landing faces and curved recesses",
-    "Fine rail/chain raster aliasing, especially at quality 0.70"
+  "approvedRound2GeometryUnchanged": true,
+  "approvedUIUnchanged": true,
+  "publicArtworkModified": false,
+  "sharedUIPromotedSeparately": true,
+  "candidateImplementationCommit": "950503c2df065ffebdfb505eb9c4fb40f381d5a7",
+  "candidatePreview": "https://round-tower-iyfeqytk4-nemi2.vercel.app",
+  "tiers": [
+    1,
+    0.85,
+    0.8
   ],
-  "review": "../../../outputs/tower-integration/index.html"
+  "hostedChecks": {
+    "chrome": 43,
+    "webkit": 41,
+    "errors": 0,
+    "missingAssets": 0,
+    "exactSeamFrames": 241
+  },
+  "limitations": [
+    "Lower-performance physical desktop/laptop GPU not available for qualification",
+    "Chrome hosted startup 26.92 seconds; revisit 15.32 seconds in this run; 74.4 MiB of fixed illumination assets",
+    "Ordinary subpixel edge softness remains at reduced internal resolution; 0.70 rejected as production floor"
+  ],
+  "review": "../../../outputs/p15-final/index.html"
 }

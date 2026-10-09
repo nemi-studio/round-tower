@@ -1,0 +1,29 @@
+{
+  "preview": "https://round-tower-iyfeqytk4-nemi2.vercel.app",
+  "chrome": {
+    "checks": 43,
+    "errors": [],
+    "missing": [],
+    "startupMs": 26919,
+    "revisitStartupMs": 15319,
+    "syntheticAdaptiveProbe": "18 ms completion probe injected in browser test only; not a physical-device performance qualification."
+  },
+  "webkit": {
+    "checks": 41,
+    "errors": [],
+    "missing": []
+  },
+  "hostedArtworkParity": {
+    "routePlates": 10,
+    "seamFrames": 241,
+    "exact": true,
+    "noRepeatedFrames": true,
+    "visibilityResume": true
+  },
+  "lightingAssetBytes": 78044854,
+  "networkNotes": [
+    "First Chrome run encountered ERR_NETWORK_CHANGED while loading an asset; retained in work/p15-final/hosted-chrome-network-interrupted.",
+    "Second run hit the test\u2019s default 30-second revisit timeout with no browser error; retained in work/p15-final/hosted-chrome-short-timeout.",
+    "Final unmodified hosted build passed with a 120-second test timeout; startup durations above include network, asset setup and compilation."
+  ]
+}

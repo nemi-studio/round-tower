@@ -1,0 +1,49 @@
+{
+  "pass": true,
+  "policy": {
+    "tiers": [
+      1,
+      0.85,
+      0.8
+    ],
+    "warmupMs": 3000,
+    "warmupFrames": 180,
+    "settleMs": 1000,
+    "settleFrames": 60,
+    "sampleEveryMs": 200,
+    "windowMs": 8000,
+    "minSamples": 30,
+    "p95LimitMs": 14,
+    "minimumSlowFraction": 0.2,
+    "consecutiveWindows": 2
+  },
+  "checks": [
+    "Only tier floor differs from approved controller",
+    "Normal sustained cost retains 1.00",
+    "Isolated slow frames do not step down",
+    "Sustained high cost steps 1.00 -> 0.85 -> 0.80",
+    "Recovery never raises tier",
+    "Initial compilation/warm-up ignored"
+  ],
+  "changes": [
+    {
+      "at": 19000,
+      "sceneTime": 19,
+      "from": 1,
+      "to": 0.85,
+      "p95": 18,
+      "slowFraction": 1,
+      "reason": "two sustained high-cost windows"
+    },
+    {
+      "at": 36033.333333333336,
+      "sceneTime": 36.03333333333333,
+      "from": 0.85,
+      "to": 0.8,
+      "p95": 18,
+      "slowFraction": 1,
+      "reason": "two sustained high-cost windows"
+    }
+  ],
+  "physicalDeviceQualification": false
+}

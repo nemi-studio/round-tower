@@ -1,0 +1,150 @@
+{
+  "url": "https://round-tower-iyfeqytk4-nemi2.vercel.app",
+  "browser": "webkit",
+  "keyboardTraversal": "Alt+Tab",
+  "checks": [
+    "Entry only Enter 1440",
+    "No renderer before Enter 1440",
+    "Enter focus 1440",
+    "Title 1440",
+    "Description 1440",
+    "Two self-hosted Latin fonts 1440",
+    "Entry only Enter 1920",
+    "No renderer before Enter 1920",
+    "Enter focus 1920",
+    "Title 1920",
+    "Description 1920",
+    "Two self-hosted Latin fonts 1920",
+    "One WebGL canvas",
+    "Live only Leave",
+    "Look changes view",
+    "Canvas remains hit target away from Leave",
+    "Shared root excludes canvas",
+    "Leave focus visible",
+    "Leave restores Enter focus",
+    "Double activation does not create a second renderer",
+    "Back and forward preserve shell navigation",
+    "Escape leaves",
+    "Direct passage serves the same intentional entry gate",
+    "Passage refresh",
+    "Resize keeps full canvas presentation",
+    "mobile-390x844 film inline/muted",
+    "mobile-390x844 zero renderer/WebGL/canvas",
+    "mobile-390x844 no horizontal overflow",
+    "mobile-390x844 after rotation zero renderer/WebGL/canvas",
+    "mobile-390x844 after rotation no horizontal overflow",
+    "mobile-844x390 film inline/muted",
+    "mobile-844x390 zero renderer/WebGL/canvas",
+    "mobile-844x390 no horizontal overflow",
+    "fine-pointer-700 film inline/muted",
+    "fine-pointer-700 zero renderer/WebGL/canvas",
+    "fine-pointer-700 no horizontal overflow",
+    "reduced-motion film inline/muted",
+    "reduced-motion zero renderer/WebGL/canvas",
+    "reduced-motion no horizontal overflow",
+    "No browser exceptions",
+    "No missing assets"
+  ],
+  "cases": [
+    {
+      "type": "entry",
+      "viewport": [
+        1440,
+        900
+      ],
+      "fonts": [
+        "/assets/fonts/jetbrains-mono-latin-KWGKDJVK.woff2",
+        "/assets/fonts/hanken-grotesk-latin-GE2RBYTR.woff2"
+      ],
+      "layoutShift": 0
+    },
+    {
+      "type": "entry",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "fonts": [
+        "/assets/fonts/jetbrains-mono-latin-KWGKDJVK.woff2",
+        "/assets/fonts/hanken-grotesk-latin-GE2RBYTR.woff2"
+      ],
+      "layoutShift": 0
+    },
+    {
+      "type": "mobile-390x844",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "canvases": 0,
+      "webgl": 0,
+      "live": 0,
+      "width": 390,
+      "rendererRequests": []
+    },
+    {
+      "type": "mobile-390x844 after rotation",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "canvases": 0,
+      "webgl": 0,
+      "live": 0,
+      "width": 844,
+      "rendererRequests": []
+    },
+    {
+      "type": "mobile-844x390",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "canvases": 0,
+      "webgl": 0,
+      "live": 0,
+      "width": 844,
+      "rendererRequests": []
+    },
+    {
+      "type": "fine-pointer-700",
+      "viewport": {
+        "width": 700,
+        "height": 900
+      },
+      "canvases": 0,
+      "webgl": 0,
+      "live": 0,
+      "width": 700,
+      "rendererRequests": []
+    },
+    {
+      "type": "reduced-motion",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "canvases": 0,
+      "webgl": 0,
+      "live": 0,
+      "width": 1440,
+      "rendererRequests": []
+    }
+  ],
+  "errors": [],
+  "consoleErrorDetails": [],
+  "missing": [],
+  "rendererFiles": [
+    "/assets/halls-SMXERAJD.js",
+    "/assets/return-SAAHEQJF.js",
+    "/assets/chunk-YKGNRJP3.js",
+    "/assets/craft-DVJF7P6M.js",
+    "/assets/material-JOGN77GC.js",
+    "/assets/renderer-7SHKYV7F.js",
+    "/assets/chunk-ZAO5QT62.js",
+    "/assets/chunk-ER7ERACB.js",
+    "/assets/chunk-HHYSBU7M.js",
+    "/assets/live-ADFF5VGG.js",
+    "/assets/chunk-7QB3TASC.js"
+  ]
+}

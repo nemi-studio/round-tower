@@ -1,0 +1,12 @@
+{
+  "approvedUICommit": "ed1296737b942e6cde616083dcccf7b781a175e9",
+  "unchanged": {
+    "src/boot.js": true,
+    "src/index.html": true,
+    "src/shell.css": true,
+    "src/live.js": true,
+    "src/look.js": true,
+    "vendor/nemi-ui-0.1.0.tgz": true
+  },
+  "pass": true
+}

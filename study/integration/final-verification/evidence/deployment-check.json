@@ -1,0 +1,16 @@
+{
+  "candidate": {
+    "id": "dpl_FKfW7q8se9z3MbWEG3Ugb7HjnKe6",
+    "url": "https://round-tower-iyfeqytk4-nemi2.vercel.app",
+    "readyState": "READY",
+    "target": null,
+    "commit": "950503c2df065ffebdfb505eb9c4fb40f381d5a7",
+    "aliases": []
+  },
+  "production": {
+    "url": "https://tower.nemi.studio/",
+    "status": 200,
+    "matchesApprovedUIPromotion": true,
+    "sha256": "a9996c2de9c16da17adf3de2baeb613a0ea277b5a1139621cae04b1a0251054c"
+  }
+}

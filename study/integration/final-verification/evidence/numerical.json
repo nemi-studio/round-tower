@@ -1,0 +1,398 @@
+{
+  "exactStateEqual": true,
+  "initial": {
+    "phase": 0,
+    "position": [
+      13.8401106406498,
+      16,
+      30.177662889206186
+    ],
+    "quaternion": [
+      -0.015345327968204444,
+      0.282247656158734,
+      0.0045153729923503305,
+      0.9592082114479573
+    ],
+    "world": [
+      0.8406317439992821,
+      -1.734723475976807e-18,
+      -0.5416071186577273,
+      0,
+      -0.01732473140805109,
+      0.9994882646325763,
+      -0.026889822301380747,
+      0,
+      0.5413299591398618,
+      0.03198763607647406,
+      0.8402015630048987,
+      0,
+      13.8401106406498,
+      16,
+      30.177662889206186,
+      1
+    ],
+    "projection": [
+      0.9549355046209254,
+      0,
+      0,
+      0,
+      0,
+      1.6976631193260894,
+      0,
+      0,
+      0,
+      0,
+      -1.0010375750389089,
+      -1,
+      0,
+      0,
+      -0.2801452605054473,
+      0
+    ],
+    "fov": 61,
+    "near": 0.14,
+    "far": 270,
+    "geometry": "approved-round2",
+    "material": "P1.5-fixed-tower-light",
+    "deterministic": {
+      "temporalHistory": null,
+      "materialTime": null,
+      "randomSeed": null
+    },
+    "boundary": {
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  },
+  "final": {
+    "phase": 0,
+    "position": [
+      13.8401106406498,
+      16,
+      30.177662889206186
+    ],
+    "quaternion": [
+      -0.015345327968204444,
+      0.282247656158734,
+      0.0045153729923503305,
+      0.9592082114479573
+    ],
+    "world": [
+      0.8406317439992821,
+      -1.734723475976807e-18,
+      -0.5416071186577273,
+      0,
+      -0.01732473140805109,
+      0.9994882646325763,
+      -0.026889822301380747,
+      0,
+      0.5413299591398618,
+      0.03198763607647406,
+      0.8402015630048987,
+      0,
+      13.8401106406498,
+      16,
+      30.177662889206186,
+      1
+    ],
+    "projection": [
+      0.9549355046209254,
+      0,
+      0,
+      0,
+      0,
+      1.6976631193260894,
+      0,
+      0,
+      0,
+      0,
+      -1.0010375750389089,
+      -1,
+      0,
+      0,
+      -0.2801452605054473,
+      0
+    ],
+    "fov": 61,
+    "near": 0.14,
+    "far": 270,
+    "geometry": "approved-round2",
+    "material": "P1.5-fixed-tower-light",
+    "deterministic": {
+      "temporalHistory": null,
+      "materialTime": null,
+      "randomSeed": null
+    },
+    "boundary": {
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  },
+  "incomingFiniteVelocity": [
+    0.6035535344395271,
+    -0.18999999994662176,
+    -0.2768016092247194
+  ],
+  "outgoingFiniteVelocity": [
+    0.6035529809800266,
+    -0.18999999999991246,
+    -0.27680281633024606
+  ],
+  "velocityMaximumError": 0.0000012071055266460462,
+  "incomingAngularVelocity": [
+    -1.0408340855862577e-13,
+    0.0199999999977129,
+    3.469446951954192e-14
+  ],
+  "outgoingAngularVelocity": [
+    7.37257477290266e-14,
+    0.019999999999934702,
+    -1.7347234759770958e-14
+  ],
+  "angularVelocityMaximumError": 2.221802603008527e-12,
+  "analytic": {
+    "incomingCanonical": {
+      "phase": 0,
+      "position": [
+        13.8401106406498,
+        16,
+        30.177662889206186
+      ],
+      "quaternion": [
+        -0.015345327968204444,
+        0.282247656158734,
+        0.0045153729923503305,
+        0.9592082114479573
+      ],
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ],
+      "fov": 61,
+      "near": 0.14,
+      "far": 270,
+      "aspect": 1.7777777777777777,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "markCoordinates": "canonical object/world coordinates",
+      "marks": {
+        "markDensity": 1,
+        "strokeWeight": 1,
+        "maxInkDensity": 0.82,
+        "distanceRetention": 1.55
+      },
+      "randomSeed": null,
+      "temporalHistory": null,
+      "materialTime": null,
+      "visibleArchitecture": "frozen tower; source returns outside the boundary frustum",
+      "renderer": {
+        "pixelRatio": 1,
+        "antialias": true,
+        "toneMapping": "NoToneMapping",
+        "output": "srgb"
+      }
+    },
+    "outgoingCanonical": {
+      "phase": 0,
+      "position": [
+        13.8401106406498,
+        16,
+        30.177662889206186
+      ],
+      "quaternion": [
+        -0.015345327968204444,
+        0.282247656158734,
+        0.0045153729923503305,
+        0.9592082114479573
+      ],
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ],
+      "fov": 61,
+      "near": 0.14,
+      "far": 270,
+      "aspect": 1.7777777777777777,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "markCoordinates": "canonical object/world coordinates",
+      "marks": {
+        "markDensity": 1,
+        "strokeWeight": 1,
+        "maxInkDensity": 0.82,
+        "distanceRetention": 1.55
+      },
+      "randomSeed": null,
+      "temporalHistory": null,
+      "materialTime": null,
+      "visibleArchitecture": "frozen tower; source returns outside the boundary frustum",
+      "renderer": {
+        "pixelRatio": 1,
+        "antialias": true,
+        "toneMapping": "NoToneMapping",
+        "output": "srgb"
+      }
+    },
+    "incomingSource": {
+      "position": [
+        -103.99999999999999,
+        33.9,
+        70
+      ],
+      "quaternion": [
+        -0.001137526566116989,
+        -0.9973405912994283,
+        -0.015955366402034845,
+        0.07110469226988356
+      ],
+      "velocity": [
+        -0.6639999999999998,
+        -0.19,
+        0
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    },
+    "rawTransport": {
+      "position": [
+        13.840110640649797,
+        16,
+        30.177662889206204
+      ],
+      "quaternion": [
+        -0.015345327968204443,
+        0.282247656158734,
+        0.00451537299235033,
+        0.9592082114479573
+      ],
+      "velocity": [
+        0.6035532577841233,
+        -0.19,
+        -0.27680221281299583
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  },
+  "geometry": {
+    "canonical-tower": {
+      "position": "d9d4c63eeb15edb5794f20e2f810fd72ab51ce84268d22ab76eec9132deb76b7",
+      "normal": "0a7e4dfde85d074b0e37be813d23a7c19d4927f7b85a35f68dd1cd8ec0d2d34a",
+      "vertices": 686064
+    },
+    "tower": {
+      "position": "30731e89305890ceb76f1c9a8ac476bd9a0a2fd1c0b15507d9036dc9a70aa21b",
+      "normal": "7abc9b9dd3e5a63e524ea55eb1f0ce03847c4377d0ae4a774d240cbf847f9543",
+      "vertices": 686028
+    },
+    "exit": {
+      "position": "21c503a53003dd961f4e2eec7a07f5cad3f1d9ab8f1db055be8102912ac17817",
+      "normal": "7381d45e64b6958273e18be22b3f7c9092b51a91c53a52d25241e68067966bc5",
+      "vertices": 144
+    },
+    "approach": {
+      "position": "bc48c3276991caf6fce8f533f73723b76d7ae07493930e4d82bdd5228da75432",
+      "normal": "ac3866df8649a04fd5a9dcba06708d206910ab5f28067ea71ff91896c2ccb145",
+      "vertices": 1764
+    },
+    "2A": {
+      "position": "ce5ff1e3cc1fac30ec60268e930ada26072a579e23d88bddced97ad965a27434",
+      "normal": "066a91a7c4ba4018335f450edeab4ec9e6c3bc3b6b51af88d8d770c592423b19",
+      "vertices": 635280
+    },
+    "entry2": {
+      "position": "092bfc8ae87cfd849e001567fd15a845feaef38dd88456755455584702f0991e",
+      "normal": "a5ba908d6de8d5881187d5bbf6f9b0a4c4fe21d6a891763536dc71e27488cb00",
+      "vertices": 360
+    },
+    "join": {
+      "position": "14969d80c3d6bebb5eb84e0d9c835ac2e02cf0eeb6b01ab88da9305a6597eb27",
+      "normal": "acea272b0ae753c8a98aaecd615fba92907a437dbeed9b71b8350e9e4c7f4929",
+      "vertices": 468
+    },
+    "3B": {
+      "position": "cd60290ef8827236144fd0f2f62dd756c513ed14405e12db9691f355e2612074",
+      "normal": "1f83bbad801da2f2890fc07a0ffd462b4630fa2d65a29c0df4ccd63ffd066bff",
+      "vertices": 515112
+    },
+    "entry3": {
+      "position": "2589b0012e2c26c1931fbf351917f0676ede21f907fedd3133de0a81c0673944",
+      "normal": "02595eb5db43cfacc7d3e691778af84fd90d1a722b148a87145be6c4a8b53192",
+      "vertices": 144
+    },
+    "opened3B": {
+      "position": "c9a6cd0460608511aeed2f130b2ef149fd5ee4a4fb3c223c76b9a73062b6df37",
+      "normal": "53d341e25ceae954362a2a2a82209c604f99faa7142330162111858bfe8ce727",
+      "vertices": 515076
+    },
+    "range": {
+      "position": "8085246721fa68fda89bb6af348a8212c124535d39d15d79696d116145a7368f",
+      "normal": "97d5028b1771b824694f8cc98c576b48fe4a4e8a1792cec738d4c879fff66db0",
+      "vertices": 17496
+    },
+    "walk": {
+      "position": "73e73d6514b2c3f9be65166c3621a1374252083a4ac59d5b40858e272a8cb620",
+      "normal": "532ab0e7a899f6e6636d7627f0647b3103e012359f6a0973942af0ce58418476",
+      "vertices": 9432
+    },
+    "early": {
+      "position": "41e94ae14e5358bd73bbdc46f31d3073520c1bed83ed8bef685c1c5d4768f43a",
+      "normal": "547643a5aab5123b7942a0702235b6be08774c4eba3c40625ba81429d3b353af",
+      "vertices": 3600
+    },
+    "collar": {
+      "position": "021fa6a0fa3a5316d8d00fb50290baf986f8f9c94e066dd51c9e5bc6699157c4",
+      "normal": "1ccf4b4952dcfb52d627db4f3b7a08e51640890db0e7fb25e0bfe8f26eeaf25d",
+      "vertices": 840
+    },
+    "threshold": {
+      "position": "7c9ced205ffd2d14ce04754e385f17aa32e3995f4968f8fd5798507372c3ca12",
+      "normal": "085ce0c8b119aec477bc60294098e910375ece0d9d1b91021159a0467f9e592f",
+      "vertices": 1860
+    },
+    "sharedStair": {
+      "position": "da49aa3e01bc77fee6a1d3393de8248dd7d8b647b858064826708b14469521b6",
+      "normal": "8e2beddf849b927251cd827d5f93216ea84849de5d5cab8ab0a3cbde372d4658",
+      "vertices": 8070
+    }
+  },
+  "duration": 518.4411725213754
+}
