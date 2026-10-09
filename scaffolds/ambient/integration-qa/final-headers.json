@@ -1,0 +1,35 @@
+{
+  "url": "https://round-tower-pwsvn7rks-nemi2.vercel.app",
+  "entries": [
+    {
+      "path": "/",
+      "status": 200,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+      "xFrameOptions": null
+    },
+    {
+      "path": "/ambient",
+      "status": 200,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self' https://nemi.studio https://www.nemi.studio",
+      "xFrameOptions": null
+    },
+    {
+      "path": "/ambient/",
+      "status": 200,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self' https://nemi.studio https://www.nemi.studio",
+      "xFrameOptions": null
+    },
+    {
+      "path": "/ambient/index.html",
+      "status": 200,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self' https://nemi.studio https://www.nemi.studio",
+      "xFrameOptions": null
+    },
+    {
+      "path": "/ambient-review.html",
+      "status": 200,
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+      "xFrameOptions": null
+    }
+  ]
+}

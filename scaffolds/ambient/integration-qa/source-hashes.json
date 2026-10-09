@@ -1,0 +1,15 @@
+{
+  "src/artwork/locked.js": "cebfde53854a3bc797c25337438e8199d8ba1af56c01a943ea1ef2daacc59aa1",
+  "src/ambient/adapter.js": "beb47be38449c91d290c7b9a6e557638124a5c12c3b034236032260f01770280",
+  "src/ambient/entry.js": "1bc6895c9c9d83226c5883258fca437bcee8bf84b2bf84813af1787d3d998b49",
+  "src/ambient/config.json": "33b0e67b0ad59670d3aa1c098281b94ecc1e3684a5b16153c6f411a04eab5d87",
+  "src/ambient/index.html": "fb7d5bf801b11502f6916d88f328db5a32f552d2268a5dd5c595b772b399e0ac",
+  "src/ambient/webflow-embed.template.html": "64858792eba2aba22d92b452e66765be1d606bfa396631de89ff07f7f8d539b9",
+  "scaffolds/ambient/shell.mjs": "d3ba1da68dd7c2e4d004e8ca77e874f932f646c447ccb0490c27390acab305e4",
+  "scaffolds/ambient/clock.mjs": "03adc1bd43990731adef21b41732f657607e7ec526176604663ca73e2290e412",
+  "study/integration/materials.js": "62c81558ece14b88546047f4330a22487ae1d9b9c02ee68ff1db691ecef41813",
+  "study/integration/antialias.js": "004174797eee3d9cfc39df328bd3fcd1277537412e1d0f14504be9ba4edc9dbd",
+  "study/integration/quality.js": "be602bbcccd0df054a39cd250effa47ecabb550b2a66364153c8b69bd9f1e24e",
+  "tools/build.mjs": "cfa7679f73c568387c06a0e01dadc6bf6172feee958df3fbdec1d502e8b84a72",
+  "vercel.json": "18f9bd4eeee8cd0a15a12dda98438f6460c48b1c4efe9f8dd3e7608aad99682f"
+}

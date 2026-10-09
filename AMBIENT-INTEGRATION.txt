@@ -1,0 +1,73 @@
+NEMI RESEARCH 003 — AMBIENT INTEGRATION
+9 October 2026
+
+STATUS
+Renderer integration is implemented. Actual Webflow staging installation and approval remain open. No Webflow page has been edited or published. The public Tower page remains byte-for-byte unchanged.
+
+OWNER REVIEW
+https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient-review.html
+Actual frame route: https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient
+Vercel deployment: dpl_43VCEx5Qn2kz5rEWGkccxDQgLHi9
+Existing project: round-tower / nemi2. Preview target; no production alias or DNS change.
+This preview currently requires Vercel authentication. It is not an anonymous Webflow staging endpoint.
+
+ARTWORK IDENTITY
+The standalone P1.5 candidate and ambient adapter import one shared artwork factory, one route implementation, the same materials/lighting assets, SMAA pass and quality controller. The approved artwork/ and study/ sources are unchanged from 014d27b. All 27 original source locks, 4 geometry locks and 19 fixed-lighting asset locks pass.
+Start offset: t=15, internal only. Zero visitor look offset. No look module or input handlers in ambient mode.
+Complete route: 518.4411725213754 seconds. Canonical normalization and the impossible seam are unchanged.
+Poster: final P1.5 t=15 plate, 1920 x 1080 WebP; no new visual treatment.
+Framing: 16:9 contain. Adaptive drawing-buffer size never changes CSS size or camera aspect.
+
+READINESS / FAILURE
+The actual WebGL context is created inside the iframe. All locked lighting assets and antialiasing resources load before its first draw. Shader/context health and an opaque, non-uniform full-frame GPU readback must pass before tower-ambient:ready.
+The parent has no WebGL probe or canvas. The context-free constructor check only screens out unsupported browsers.
+The poster stays beneath an invisible iframe until ready. Initialization errors, invalid/blank frames, context loss and timeout send tower-ambient:error and remove the iframe. An unresponsive child is also removed by the parent's watchdog; the parent emits the equivalent host error event if no child code can run. No automatic retry loop.
+Startup budget: 75 seconds of active visible time. Hidden/offscreen time does not consume it. This is the only change to the scaffold loading policy: real protected cold loading measured 19.3 seconds in one run and 58.5 seconds in another; the earlier 30-second scaffold guard correctly fell back but was too short for this locked payload. Artwork loading bytes/materials are unchanged. A 100 ms watchdog grace lets a responsive child acknowledge abort before forced removal.
+
+CLOCK / QUALITY
+The existing active-route clock is the only scheduler. Offscreen, tab-hidden and page-suspension events stop scheduling. Resume starts at the exact last presented route state with no hidden-time catch-up.
+The final candidate's existing quality controller is reused unchanged: 1.00 -> 0.85 -> 0.80, down only. Its 0.80 floor was already selected in the final P1.5 candidate; this integration did not change it. Warm-up, completed-frame readback, GPU queries and sustained-window thresholds are unchanged. No visitor quality controls.
+
+VERIFICATION
+- Chrome and WebKit: 40 local real-renderer lifecycle checks each passed.
+- Final deployed owner-review host: native-clock readiness received at 58.992 seconds, one actual WebGL context, no errors. The direct network trace identifies asset delivery as the delay: the unchanged 31.7 MB Long Hall atlas alone took 30.7 seconds. Other protected cold trials exceeded the 75-second budget and safely retained the poster. Public Webflow cold-load reliability is not yet qualified.
+- Authenticated deployed cross-origin fixture: 41 checks passed. This fixture uses real deployed renderer/assets, but is NOT a Webflow page.
+- 5 clock contract tests passed.
+- 20 representative full-resolution frames match the locked P1.5 study pixel-for-pixel; reverse-order repeat also passes.
+- All 241 frames across final 5 seconds -> first 5 seconds match the locked renderer. No adjacent duplicated frame. Exact State(T) = State(0), including the boundary image.
+- Native real-time ambient run: 520.217 seconds, one iframe, no runtime errors, 1280 x 720 buffer throughout.
+- Exact held/resumed pixels and stopped animation scheduling tested for offscreen and tab visibility events. Browser visibility events in these checks are controlled test events; actual Webflow/browser navigation remains unverified.
+- Phone-sized, landscape touch, small desktop, reduced-motion and Save-Data cases: poster only; zero renderer-module requests, zero WebGL contexts, zero live canvases. Viewports/preferences are browser test configurations, not physical-phone testing.
+- Context creation failure, renderer-module failure, blank GPU frame, stalled initialization and non-responsive child retain the poster. Repeated observer/pageshow events do not create another iframe or scheduler.
+- No ambient pointer/keyboard handlers. Parent context/canvas count is zero; child/frame are inert, aria-hidden, tabindex=-1 and pointer-transparent.
+- Synthetic 18 ms sustained completion delay exercises the existing quality controller: buffer 1920x1080 -> 1632x918 -> 1536x864; CSS remains 1920x1080, one canvas, no upward pumping. This is a controller test, not a lower-GPU qualification.
+- Framing policy verified on /ambient, /ambient/ and /ambient/index.html; standalone Tower remains frame-ancestors 'none'. No conflicting X-Frame-Options.
+- Public Tower HTML SHA-256 remains a9996c2de9c16da17adf3de2baeb613a0ea277b5a1139621cae04b1a0251054c.
+
+CURRENT LIMITS / NEXT EXTERNAL STEP
+The exact Webflow staging URL/origin has not been supplied. Browser access to Webflow is not granted. No actual Webflow staging result is claimed.
+Only self, https://nemi.studio and https://www.nemi.studio are presently allowed frame ancestors and trusted message parents. Add the exact staging origin to BOTH src/ambient/config.json and vercel.json; the build rejects mismatched lists. No wildcard Webflow permission.
+Anonymous preview requests redirect to Vercel sign-in. The account is on Hobby and lacks a single-preview protection exception. Pending user choice: a dedicated staging subdomain on this same project, or explicit approval to make the project's previews public. No authentication bypass secret is included in any snippet.
+After that access is resolved: regenerate the staging snippet with the accessible origin; install on the supplied Webflow staging page; run the requested scroll, tab, focus, resize, fallback, full-loop and navigation checks there. Do not publish Webflow until that staging embed is approved.
+The M5 Pro standalone reference report is retained. No lower-performance physical GPU, physical phone or real surrounding-Webflow workload qualification is claimed in this pass.
+
+FILES / BUILD
+src/artwork/locked.js              shared canonical renderer + finish factory
+src/ambient/adapter.js             visibility-owned renderer adapter; no own RAF
+src/ambient/entry.js               lazy frame entry and internal start offset
+src/ambient/config.json            exact parent origins / start offset
+src/ambient/index.html             UI-free frame document
+src/ambient/webflow-embed.template.html  poster-first parent contract
+scaffolds/ambient/clock.mjs        approved active clock, unchanged
+scaffolds/ambient/shell.mjs        shared readiness / visibility / error shell
+static/assets/ambient-poster-c3f2725a360a.webp
+vercel.json                       route-specific framing policy
+scaffolds/ambient/integration-qa/  recorded evidence
+
+Build: npm run build:candidate
+Owner-review host only: NEMI_AMBIENT_REVIEW=1 npm run build:candidate
+The review host is omitted from production builds. The default engraving build is not promoted or changed on the public site.
+Generate snippet: node tools/ambient-embed.mjs <approved-origin> <output.html>
+
+webflow-embed-preview.html targets this authenticated preview; public staging access is still required.
+webflow-embed-production.html targets https://tower.nemi.studio/ambient and is prepared for the approved release. That route has NOT been promoted to production. Do not paste/publish it as a working public integration yet.

@@ -4,6 +4,16 @@ import {createHash} from 'node:crypto';
 import {build} from 'esbuild';
 import './verify.mjs';
 const candidate=process.argv.includes('--candidate')||process.env.NEMI_CANDIDATE==='1';
+const ambientConfig=JSON.parse(fs.readFileSync('src/ambient/config.json','utf8'));
+const parentOrigins=ambientConfig.parentOrigins;
+for(const origin of parentOrigins)if(new URL(origin).origin!==origin||!origin.startsWith('https://'))throw Error('Ambient parents must be exact HTTPS origins');
+if(candidate){
+ const config=JSON.parse(fs.readFileSync('vercel.json','utf8'));
+ for(const source of ['/ambient','/ambient/(.*)']){
+  const policy=config.headers.find(rule=>rule.source===source)?.headers.find(h=>h.key==='Content-Security-Policy')?.value;
+  if(policy?.split('frame-ancestors ')[1]!=="'self' "+parentOrigins.join(' '))throw Error('Ambient framing policy and parent-origin allowlist differ');
+ }
+}
 if(candidate)await import('./verify-candidate.mjs');
 const lightSource='study/integration/assets';
 function filesAt(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?filesAt(path.join(dir,e.name)):[path.join(dir,e.name)]).sort();}
@@ -51,15 +61,14 @@ edit('public/runtime.js',s=>{
   dispose(){pause();meter.clear();look.dispose();renderer.setSize=originalSize;renderer.dispose();canvas.remove();}
  };\n`+s.slice(d);
  if(candidate){
-  s="import {finishScene} from '../../study/integration/materials.js';\nimport {installAntialias} from '../../study/integration/antialias.js';\n"+s;
-  s=replace(s," const renderer=scene.renderer,canvas=renderer.domElement;",` await finishScene(scene,{assetsBase:new URL('/assets/light-${lightKey}/',location.origin)});\n const antialias=await installAntialias(scene);\n const renderer=scene.renderer,canvas=renderer.domElement;`);
-  s=replace(s,'look.dispose();renderer.setSize','look.dispose();antialias.dispose();renderer.setSize');
+  s=replace(s," const {loop:scene}=await import('../stage2-final/renderer.js');"," const {createLockedArtwork}=await import('../../src/artwork/locked.js');\n const artwork=await createLockedArtwork(),scene=artwork.scene;");
+  s=replace(s,'renderer.dispose();canvas.remove();','artwork.dispose();');
  }
  return s;
 });
 fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');fs.cpSync('static','dist',{recursive:true});
 if(candidate)fs.cpSync(lightSource,'dist/assets/light-'+lightKey,{recursive:true});
-const result=await build({entryPoints:['src/boot.js'],bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,loader:{'.woff2':'file'},assetNames:'fonts/[name]-[hash]',alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
+const result=await build({entryPoints:['src/boot.js',...(candidate?['src/ambient/entry.js']:[])],define:{__TOWER_LIGHT_BASE__:JSON.stringify('/assets/light-'+lightKey+'/'),__TOWER_PARENT_ORIGINS__:JSON.stringify(parentOrigins),__TOWER_AMBIENT_START__:JSON.stringify(ambientConfig.startSeconds)},bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,loader:{'.woff2':'file'},assetNames:'fonts/[name]-[hash]',alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
 const entry=Object.keys(result.metafile.outputs).find(k=>result.metafile.outputs[k].entryPoint==='src/boot.js');
 const publicPath=p=>'/'+p.replace(/^dist\//,'');
 const css=result.metafile.outputs[entry].cssBundle;
@@ -69,5 +78,25 @@ if(fonts.length!==2)throw Error('Expected two Latin font preloads');
 const preloads=fonts.map(p=>`<link rel="preload" href="${publicPath(p)}" as="font" type="font/woff2" crossorigin>`).join('\n');
 fs.writeFileSync('dist/index.html',fs.readFileSync('src/index.html','utf8')
  .replace('__BOOT__',publicPath(entry)).replace('__STYLES__',publicPath(css)).replace('__FONT_PRELOADS__',preloads));
+if(candidate){
+ const ambient=Object.keys(result.metafile.outputs).find(k=>result.metafile.outputs[k].entryPoint==='src/ambient/entry.js');
+ fs.mkdirSync('dist/ambient',{recursive:true});
+ fs.writeFileSync('dist/ambient/index.html',fs.readFileSync('src/ambient/index.html','utf8').replace('__BOOT__',publicPath(ambient)).replace('__STYLES__',publicPath(result.metafile.outputs[ambient].cssBundle)));
+ if(process.env.NEMI_AMBIENT_REVIEW==='1'&&process.env.VERCEL_ENV!=='production'){
+  // A preview-only host for review while the actual Webflow staging origin is
+  // pending. It uses the shipped embed contract, without relaxing the site CSP.
+  const poster=fs.readdirSync('static/assets').find(n=>n.startsWith('ambient-poster-')&&n.endsWith('.webp'));
+  let embed=fs.readFileSync('src/ambient/webflow-embed.template.html','utf8').replace('__POSTER_URL__','/assets/'+poster)
+   .replace("const AMBIENT_URL = '__AMBIENT_URL__';","const AMBIENT_URL = new URL('/ambient', location.href).href;");
+  const script=embed.match(/<script>([\s\S]+)<\/script>/)[1];
+  embed=embed.replace(/<script>[\s\S]+<\/script>/,'<script src="/ambient-review/host.js"></script>');
+  const rules=[];
+  embed=embed.replace(/style="([^"]+)"/g,(_,css)=>{const name='review-style-'+rules.length;rules.push('.'+name+'{'+css+'}');return 'class="'+name+'"';});
+  fs.mkdirSync('dist/ambient-review',{recursive:true});
+  fs.writeFileSync('dist/ambient-review/host.js',script);
+  fs.writeFileSync('dist/ambient-review/style.css',`body{margin:0;background:#f7f5ef;color:#272520;font-family:Arial,sans-serif}header,footer{padding:32px}h1{font-size:28px;font-weight:400}p{font-size:14px;line-height:1.5}.spacer{height:110vh}`+rules.join('\n'));
+  fs.writeFileSync('dist/ambient-review.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Round Tower — ambient review</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/ambient-review/style.css"></head><body><header><p>NEMI · RESEARCH 003</p><h1>Round Tower</h1><p>Ambient integration preview. Scroll past the artwork to test pause and resume.</p></header>'+embed+'<footer><p>Webflow staging approval remains pending.</p></footer><div class="spacer"></div></body></html>');
+ }
+}
 fs.writeFileSync('.generated/build-meta.json',JSON.stringify(result.metafile,null,2));
 console.log(candidate?'Private Round 2 / P1.5 candidate ready; shared UI unchanged.':'Static public build ready. Studio and export entry points excluded.');

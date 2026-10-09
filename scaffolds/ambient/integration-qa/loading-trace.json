@@ -1,0 +1,2609 @@
+{
+  "requests": [
+    {
+      "path": "/ambient-review.html",
+      "start": 5,
+      "finished": 1715,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 850,
+        "responseBodySize": 1564,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/ambient-review/style.css",
+      "start": 1714,
+      "finished": 2466,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 770,
+        "responseBodySize": 584,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/ambient-poster-c3f2725a360a.webp",
+      "start": 1714,
+      "finished": 2464,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 849,
+        "responseBodySize": 273046,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/ambient-review/host.js",
+      "start": 1714,
+      "finished": 2473,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 752,
+        "responseBodySize": 2238,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/ambient",
+      "start": 2490,
+      "finished": 2652,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 888,
+        "responseBodySize": 877,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/entry-SOJEBNV3.css",
+      "start": 2652,
+      "finished": 2801,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 760,
+        "responseBodySize": 410,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/entry-7D72U35D.js",
+      "start": 2652,
+      "finished": 2808,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 797,
+        "responseBodySize": 1818,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-E37QBQJ4.js",
+      "start": 2809,
+      "finished": 2955,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 814,
+        "responseBodySize": 213,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/adapter-YCVWBXAZ.js",
+      "start": 2957,
+      "finished": 3103,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 818,
+        "responseBodySize": 1273,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-SCAU37P6.js",
+      "start": 3103,
+      "finished": 3248,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 816,
+        "responseBodySize": 2006,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-UHMQMGCS.js",
+      "start": 3103,
+      "finished": 3271,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 816,
+        "responseBodySize": 42698,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-7NQPHGQX.js",
+      "start": 3103,
+      "finished": 3319,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 816,
+        "responseBodySize": 135622,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/renderer-KVJ4VGIA.js",
+      "start": 3323,
+      "finished": 3485,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 820,
+        "responseBodySize": 1000,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-MF6KLMXX.js",
+      "start": 3485,
+      "finished": 3646,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 817,
+        "responseBodySize": 7227,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-EZB5DVIR.js",
+      "start": 3485,
+      "finished": 3639,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 817,
+        "responseBodySize": 18735,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-3FBAIAWR.js",
+      "start": 3485,
+      "finished": 3645,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 817,
+        "responseBodySize": 14179,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/craft-DFGONFYW.js",
+      "start": 5494,
+      "finished": 5709,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 817,
+        "responseBodySize": 830,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/halls-T6PVZNBM.js",
+      "start": 5710,
+      "finished": 5857,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 814,
+        "responseBodySize": 1796,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/chunk-VMIARGUL.js",
+      "start": 5858,
+      "finished": 6014,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 814,
+        "responseBodySize": 2575,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/return-N6JN2662.js",
+      "start": 6014,
+      "finished": 6281,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 816,
+        "responseBodySize": 891,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/material-JNPJSF7C.js",
+      "start": 6734,
+      "finished": 6876,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 823,
+        "responseBodySize": 1490,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+      "start": 6878,
+      "finished": 7021,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 799,
+        "responseBodySize": 1034,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+      "start": 7022,
+      "finished": 15816,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 915,
+        "responseBodySize": 23182603,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+      "start": 16106,
+      "finished": 17386,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 791,
+        "responseBodySize": 2056230,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+      "start": 17387,
+      "finished": 20883,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 911,
+        "responseBodySize": 5301118,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+      "start": 20963,
+      "finished": 21180,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 793,
+        "responseBodySize": 91607,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+      "start": 21183,
+      "finished": 21490,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 925,
+        "responseBodySize": 415927,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+      "start": 21515,
+      "finished": 21717,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 807,
+        "responseBodySize": 116468,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+      "start": 21827,
+      "finished": 21973,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 809,
+        "responseBodySize": 1238,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+      "start": 21973,
+      "finished": 24249,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 925,
+        "responseBodySize": 3216176,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+      "start": 24365,
+      "finished": 24593,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 789,
+        "responseBodySize": 818,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+      "start": 24594,
+      "finished": 24792,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 797,
+        "responseBodySize": 5775,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+      "start": 24793,
+      "finished": 24963,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 799,
+        "responseBodySize": 5126,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+      "start": 24964,
+      "finished": 25116,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 805,
+        "responseBodySize": 957,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-filtered.png",
+      "start": 25117,
+      "finished": 55828,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 921,
+        "responseBodySize": 31694074,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/hall-reference.json",
+      "start": 56259,
+      "finished": 56455,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 793,
+        "responseBodySize": 2322,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/hall/hall-3-uv.f32",
+      "start": 56456,
+      "finished": 57814,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 791,
+        "responseBodySize": 1324365,
+        "responseHeadersSize": 0
+      }
+    },
+    {
+      "path": "/assets/light-99003d72b140b72b/hall/hall-4-uv.f32",
+      "start": 57822,
+      "finished": 58897,
+      "sizes": {
+        "requestBodySize": 0,
+        "requestHeadersSize": 791,
+        "responseBodySize": 892564,
+        "responseHeadersSize": 0
+      }
+    }
+  ],
+  "states": [
+    {
+      "at": 4994.600000023842,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        }
+      ]
+    },
+    {
+      "at": 10015.399999976158,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        }
+      ]
+    },
+    {
+      "at": 15023.100000023842,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        }
+      ]
+    },
+    {
+      "at": 20038,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        }
+      ]
+    },
+    {
+      "at": 25045.399999976158,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        }
+      ]
+    },
+    {
+      "at": 30053.80000001192,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        }
+      ]
+    },
+    {
+      "at": 35061.5,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        }
+      ]
+    },
+    {
+      "at": 40070.39999997616,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        }
+      ]
+    },
+    {
+      "at": 45078.69999998808,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        }
+      ]
+    },
+    {
+      "at": 50086.39999997616,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        }
+      ]
+    },
+    {
+      "at": 55095.10000002384,
+      "requested": 0,
+      "fired": 0,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-filtered.png",
+          "start": 22627.5,
+          "duration": 30707.80000001192,
+          "bytes": 31676686
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall-reference.json",
+          "start": 53770.39999997616,
+          "duration": 194.20000004768372,
+          "bytes": 2436
+        }
+      ]
+    },
+    {
+      "at": 60103.69999998808,
+      "requested": 219,
+      "fired": 218,
+      "contexts": 1,
+      "messages": [
+        {
+          "at": 467.30000001192093,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        },
+        {
+          "at": 467.60000002384186,
+          "type": "tower-ambient:visibility",
+          "version": 1,
+          "visible": true
+        }
+      ],
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 810,
+        "top": 0,
+        "right": 1440,
+        "bottom": 810,
+        "left": 0
+      },
+      "resources": [
+        {
+          "path": "/assets/entry-SOJEBNV3.css",
+          "start": 161.60000002384186,
+          "duration": 149,
+          "bytes": 550
+        },
+        {
+          "path": "/assets/entry-7D72U35D.js",
+          "start": 161.80000001192093,
+          "duration": 156.19999998807907,
+          "bytes": 1985
+        },
+        {
+          "path": "/assets/chunk-E37QBQJ4.js",
+          "start": 319,
+          "duration": 145.39999997615814,
+          "bytes": 372
+        },
+        {
+          "path": "/assets/adapter-YCVWBXAZ.js",
+          "start": 467.5,
+          "duration": 143,
+          "bytes": 1433
+        },
+        {
+          "path": "/assets/chunk-SCAU37P6.js",
+          "start": 611.8000000119209,
+          "duration": 146.30000001192093,
+          "bytes": 1837
+        },
+        {
+          "path": "/assets/chunk-UHMQMGCS.js",
+          "start": 611.8999999761581,
+          "duration": 168.70000004768372,
+          "bytes": 42837
+        },
+        {
+          "path": "/assets/chunk-7NQPHGQX.js",
+          "start": 612,
+          "duration": 212.80000001192093,
+          "bytes": 135619
+        },
+        {
+          "path": "/assets/renderer-KVJ4VGIA.js",
+          "start": 833,
+          "duration": 161.30000001192093,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/chunk-MF6KLMXX.js",
+          "start": 995.3000000119209,
+          "duration": 160.69999998807907,
+          "bytes": 7393
+        },
+        {
+          "path": "/assets/chunk-EZB5DVIR.js",
+          "start": 995.3999999761581,
+          "duration": 153.10000002384186,
+          "bytes": 18862
+        },
+        {
+          "path": "/assets/chunk-3FBAIAWR.js",
+          "start": 995.3999999761581,
+          "duration": 158.80000001192093,
+          "bytes": 14346
+        },
+        {
+          "path": "/assets/craft-DFGONFYW.js",
+          "start": 3002.399999976158,
+          "duration": 215.20000004768372,
+          "bytes": 948
+        },
+        {
+          "path": "/assets/halls-T6PVZNBM.js",
+          "start": 3219.600000023842,
+          "duration": 146.29999995231628,
+          "bytes": 1962
+        },
+        {
+          "path": "/assets/chunk-VMIARGUL.js",
+          "start": 3367.100000023842,
+          "duration": 156.0999999642372,
+          "bytes": 2712
+        },
+        {
+          "path": "/assets/return-N6JN2662.js",
+          "start": 3524.399999976158,
+          "duration": 265.5,
+          "bytes": 1056
+        },
+        {
+          "path": "/assets/material-JNPJSF7C.js",
+          "start": 4245,
+          "duration": 141.69999998807907,
+          "bytes": 1293
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-light.json",
+          "start": 4388.899999976158,
+          "duration": 141.9000000357628,
+          "bytes": 1157
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-filtered.png",
+          "start": 4532.199999988079,
+          "duration": 8791.300000011921,
+          "bytes": 23169892
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/tower-uv.f32",
+          "start": 13616.5,
+          "duration": 1272.300000011921,
+          "bytes": 2054967
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-light.png",
+          "start": 14897.300000011921,
+          "duration": 3495.699999988079,
+          "bytes": 5298231
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/stairs-uv.f32",
+          "start": 18473.399999976158,
+          "duration": 217.10000002384186,
+          "bytes": 91672
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-light.png",
+          "start": 18693.600000023842,
+          "duration": 307.19999998807907,
+          "bytes": 415803
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/retained-rail-uv.f32",
+          "start": 19026,
+          "duration": 201.10000002384186,
+          "bytes": 116547
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-light.json",
+          "start": 19337.899999976158,
+          "duration": 144.9000000357628,
+          "bytes": 1037
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/connectors-filtered.png",
+          "start": 19483.899999976158,
+          "duration": 2275.300000011921,
+          "bytes": 3214481
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/exit-uv.f32",
+          "start": 21876,
+          "duration": 226.69999998807907,
+          "bytes": 941
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/approach-uv.f32",
+          "start": 22104,
+          "duration": 199,
+          "bytes": 5917
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/tower/threshold-uv.f32",
+          "start": 22303.80000001192,
+          "duration": 169.69999998807907,
+          "bytes": 5254
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-light.json",
+          "start": 22474.30000001192,
+          "duration": 151.89999997615814,
+          "bytes": 1091
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-P1.5-filtered.png",
+          "start": 22627.5,
+          "duration": 30707.80000001192,
+          "bytes": 31676686
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall-reference.json",
+          "start": 53770.39999997616,
+          "duration": 194.20000004768372,
+          "bytes": 2436
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-3-uv.f32",
+          "start": 53965.80000001192,
+          "duration": 1353,
+          "bytes": 1323437
+        },
+        {
+          "path": "/assets/light-99003d72b140b72b/hall/hall-4-uv.f32",
+          "start": 55333.30000001192,
+          "duration": 1069.5999999642372,
+          "bytes": 891436
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "at": 2952.300000011921,
+      "type": "tower-ambient:request-visibility",
+      "version": 1
+    },
+    {
+      "at": 2952.5,
+      "type": "tower-ambient:request-visibility",
+      "version": 1
+    },
+    {
+      "at": 58992.09999996424,
+      "type": "tower-ambient:ready",
+      "version": 1
+    }
+  ],
+  "errors": [],
+  "method": "Direct authenticated requests; no Playwright request interception",
+  "readyMs": 62597,
+  "pass": true
+}

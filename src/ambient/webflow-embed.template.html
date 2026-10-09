@@ -1,0 +1,93 @@
+<!-- Nemi Round Tower ambient. Staging review required before publishing. -->
+<div data-tower-ambient style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;isolation:isolate;background:#f7f5ef">
+  <img src="__POSTER_URL__" width="1920" height="1080" alt=""
+    fetchpriority="high" loading="eager" decoding="async"
+    style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;z-index:1">
+</div>
+<script>
+(() => {
+  const AMBIENT_URL = '__AMBIENT_URL__';
+  const host = document.currentScript.previousElementSibling;
+  if (!host || !window.IntersectionObserver || !window.ResizeObserver || !window.matchMedia || host.__towerAmbientMounted) return;
+  host.__towerAmbientMounted = true;
+  const wide = matchMedia('(min-width: 768px)'); // Existing Garden/Webflow breakpoint.
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const coarse = matchMedia('(pointer: coarse)'), fine = matchMedia('(any-pointer: fine)');
+  const compact = matchMedia('(max-width: 1100px)'); // Retain Tower's touch-device safeguard.
+  const connection = navigator.connection;
+  const eligible = () => wide.matches && !reduced.matches && connection?.saveData !== true &&
+    !(coarse.matches && !fine.matches) && !(compact.matches && (coarse.matches || navigator.maxTouchPoints > 0)) &&
+    typeof WebGL2RenderingContext === 'function';
+  // Context-free capability check only. Real GPU health cannot be known without a context.
+  // No temporary probe canvas/context is created here. Final health is an adapter gate.
+  if (!eligible()) return; // Garden policy: a refused visit stays poster-only until reload.
+  let url;
+  try { url = new URL(AMBIENT_URL); if (!/^https?:$/.test(url.protocol)) return; } catch { return; }
+  let frame, visible = false, suspended = false, ended = false, connected = false, ready = false, expired = false, expiry = null;
+  // Real cold-load measurement: 58.5 s. Keep the poster during a bounded 75 s
+  // of active initialization; time offscreen or in a hidden tab is excluded.
+  let timeout = null, timerStarted = null, remaining = 75000;
+  const events = new AbortController(), signal = events.signal;
+  const pauseTimeout = () => {
+    if (timeout !== null) clearTimeout(timeout);
+    if (timerStarted !== null) remaining -= performance.now() - timerStarted;
+    timeout = null; timerStarted = null;
+  };
+  const stop = () => {
+    if (ended) return;
+    ended = true; pauseTimeout(); clearTimeout(expiry); observer.disconnect(); events.abort();
+    frame?.remove(); frame = null;
+  };
+  const fail = () => {
+    if (ended || expired) return;
+    expired = true; pauseTimeout();
+    host.dispatchEvent(new CustomEvent('tower-ambient:error'));
+    // Ask the actual child to report failure, then remove it even if its shell
+    // never loaded. No parent-side canvas or GPU probe is involved.
+    frame?.contentWindow.postMessage({type: 'tower-ambient:abort', version: 1}, url.origin);
+    if (frame) frame.style.opacity = '0';
+    expiry = setTimeout(stop, 100);
+  };
+  const sync = () => {
+    if (ended || expired) return;
+    if (!host.isConnected || !eligible()) { stop(); return; }
+    const active = visible && !document.hidden && !suspended;
+    if (!frame && active) {
+      frame = document.createElement('iframe');
+      frame.title = 'Round Tower ambient';
+      frame.tabIndex = -1;
+      frame.setAttribute('aria-hidden', 'true'); frame.setAttribute('inert', '');
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.style.cssText = 'position:absolute;inset:0;display:block;width:100%;height:100%;border:0;pointer-events:none;background:transparent;z-index:2;opacity:0;transition:opacity 160ms linear';
+      frame.addEventListener('error', fail, {signal});
+      frame.src = url.href; host.append(frame);
+    }
+    if (connected) frame.contentWindow.postMessage({type: 'tower-ambient:visibility', version: 1, visible: active}, url.origin);
+    if (active && frame && !ready && timeout === null) {
+      timerStarted = performance.now(); timeout = setTimeout(fail, Math.max(0, remaining));
+    } else if (!active || ready) pauseTimeout();
+  };
+  const observer = new IntersectionObserver(entries => {
+    visible = entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= .1);
+    sync();
+  }, {threshold: [0, .1]});
+  window.addEventListener('message', event => {
+    if (!frame || event.source !== frame.contentWindow || event.origin !== url.origin || event.data?.version !== 1) return;
+    if (event.data.type === 'tower-ambient:request-visibility') { connected = true; sync(); }
+    if (event.data.type === 'tower-ambient:ready' && connected && !expired) {
+      ready = true; frame.style.opacity = '1'; pauseTimeout();
+    }
+    if (event.data.type === 'tower-ambient:error') { if (!expired) host.dispatchEvent(new CustomEvent('tower-ambient:error')); stop(); }
+  }, {signal});
+  document.addEventListener('visibilitychange', sync, {signal});
+  window.addEventListener('pagehide', event => {
+    suspended = true; sync(); if (!event.persisted) stop();
+  }, {signal});
+  window.addEventListener('pageshow', () => { suspended = false; sync(); }, {signal});
+  for (const query of [wide, reduced, coarse, fine, compact]) query.addEventListener('change', sync, {signal});
+  connection?.addEventListener('change', sync, {signal});
+  // For a host removed by a future page transition: dispatch this before removal.
+  host.addEventListener('tower-ambient:dispose', stop, {signal});
+  observer.observe(host);
+})();
+</script>

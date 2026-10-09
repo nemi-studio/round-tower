@@ -1,0 +1,17 @@
+{
+  "shellStaticFiles": [
+    "dist/assets/entry-LQJNLPFE.js",
+    "dist/assets/chunk-E37QBQJ4.js"
+  ],
+  "shellInputs": [
+    "scaffolds/ambient/frame.css",
+    "scaffolds/ambient/clock.mjs",
+    "scaffolds/ambient/shell.mjs",
+    "src/ambient/entry.js",
+    "<define:__TOWER_PARENT_ORIGINS__>"
+  ],
+  "singleSharedFactory": true,
+  "singleCanonicalRoute": true,
+  "singleQualityController": true,
+  "qualityExact": true
+}

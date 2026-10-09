@@ -10,6 +10,9 @@ export function mountAmbientShell({mount, allowedParentOrigins, loadAdapter, sta
   let loading = false, adapterModule = null, mounting = false, adapter = null;
   let clock = null, firstSubmitted = false, ready = false, adapterActive = null;
   let size = null, sizeDirty = true;
+  // The locked lighting payload measured 58.5 s on a protected cold preview.
+  // Bound active loading to 75 s; hidden/offscreen time does not spend this budget.
+  let deadline = null, timerStarted = null, remaining = 75000;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const connection = navigator.connection;
   const post = type => parent.postMessage({type: 'tower-ambient:' + type, version: 1}, parentOrigin);
@@ -20,7 +23,7 @@ export function mountAmbientShell({mount, allowedParentOrigins, loadAdapter, sta
   };
   const dispose = () => {
     if (ended) return;
-    ended = true; clock?.stop(); events.abort();
+    ended = true; clock?.stop(); events.abort(); clearTimeout(deadline);
     observer.disconnect(); sizes.disconnect(); adapter?.dispose(); adapter = null;
   };
   const fail = () => { if (!ended) post('error'); dispose(); };
@@ -28,6 +31,13 @@ export function mountAmbientShell({mount, allowedParentOrigins, loadAdapter, sta
     if (ended) return;
     if (motion.matches || connection?.saveData === true) { fail(); return; }
     const running = active();
+    if (running && !ready && deadline === null) {
+      timerStarted = performance.now(); deadline = setTimeout(fail, Math.max(0, remaining));
+    } else if (!running || ready) {
+      clearTimeout(deadline); deadline = null;
+      if (timerStarted !== null) remaining -= performance.now() - timerStarted;
+      timerStarted = null;
+    }
     if (adapter) {
       applySize();
       if (adapterActive !== running) { adapterActive = running; adapter.setActive(running); }
@@ -54,7 +64,7 @@ export function mountAmbientShell({mount, allowedParentOrigins, loadAdapter, sta
             if (!firstSubmitted) {
               firstSubmitted = true;
               Promise.resolve(adapter.completeFirstFrame()).then(() => {
-                if (!ended && !ready) { ready = true; post('ready'); }
+                if (!ended && !ready) { ready = true; clearTimeout(deadline); deadline = null; post('ready'); }
               }, fail);
             }
           } catch { fail(); }
@@ -77,6 +87,7 @@ export function mountAmbientShell({mount, allowedParentOrigins, loadAdapter, sta
   const signal = events.signal;
   addEventListener('message', event => {
     if (event.source !== parent || event.origin !== parentOrigin || event.data?.version !== 1) return;
+    if (event.data.type === 'tower-ambient:abort') { fail(); return; }
     if (event.data.type === 'tower-ambient:visibility' && typeof event.data.visible === 'boolean') {
       parentVisible = event.data.visible; sync();
     }

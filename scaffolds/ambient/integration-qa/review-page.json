@@ -1,0 +1,45 @@
+{
+  "url": "https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient-review.html",
+  "errors": [],
+  "failure": "page.waitForFunction: Timeout 85000ms exceeded.",
+  "messages": [
+    {
+      "at": 3094.399999976158,
+      "type": "tower-ambient:request-visibility",
+      "version": 1
+    },
+    {
+      "at": 3094.5,
+      "type": "tower-ambient:request-visibility",
+      "version": 1
+    },
+    {
+      "at": 77147.89999997616,
+      "type": "tower-ambient:error",
+      "version": 1
+    }
+  ],
+  "parent": {
+    "mounted": true,
+    "source": "https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient-review/host.js",
+    "contextAPI": "function",
+    "resources": [
+      {
+        "name": "https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient-review/style.css",
+        "duration": 239.89999997615814
+      },
+      {
+        "name": "https://round-tower-pwsvn7rks-nemi2.vercel.app/assets/ambient-poster-c3f2725a360a.webp",
+        "duration": 789.8000000119209
+      },
+      {
+        "name": "https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient-review/host.js",
+        "duration": 219
+      },
+      {
+        "name": "https://round-tower-pwsvn7rks-nemi2.vercel.app/ambient",
+        "duration": 544.3000000119209
+      }
+    ]
+  }
+}

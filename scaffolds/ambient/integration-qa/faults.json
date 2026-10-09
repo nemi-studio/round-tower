@@ -1,0 +1,14 @@
+[
+  {
+    "type": "blank first frame",
+    "postedError": true,
+    "neverReady": true,
+    "posterRetained": true
+  },
+  {
+    "type": "stalled renderer import",
+    "postedError": true,
+    "neverReady": true,
+    "posterRetained": true
+  }
+]
