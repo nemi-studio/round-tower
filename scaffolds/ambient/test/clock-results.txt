@@ -1,0 +1,13 @@
+✔ pause cancels scheduling; resume retains the exact route point without hidden-time catch-up (0.35925ms)
+✔ repeated visibility events retain one scheduler and normal physical pace (0.068583ms)
+✔ the presentation clock does not fork, shorten, clamp or normalize the canonical route (0.047875ms)
+✔ invalid internal start offsets are rejected (0.093125ms)
+✔ a draw that stops the clock does not schedule another frame (0.338833ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31.066625

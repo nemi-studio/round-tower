@@ -1,0 +1,50 @@
+ROUND TOWER AMBIENT — SCAFFOLD VERIFICATION
+8 October 2026. Non-artwork implementation only.
+
+PASS: 5 clock tests.
+PASS: 54 Chrome browser checks; zero uncaught/console errors.
+PASS: 54 Playwright WebKit checks; zero uncaught/console errors.
+PASS: 27 original renderer source locks.
+PASS: all 27 production-build output files match the preceding shared-UI preview.
+PASS: no scaffold file enters the public bundle graph.
+
+Cross-origin tests use the generated self-contained snippet and actual scaffold
+modules, served through local Playwright interception on reserved .invalid origins.
+The tests exercise both instrumented scheduling and the browser's native RAF.
+The local demo was also opened with unmodified browser scheduling and visually checked.
+
+Verified:
+- Poster-first layout and exact 16:9 containment.
+- No iframe / child request on initial small/touch viewport, reduced motion,
+  Save-Data, missing WebGL2 API or missing IntersectionObserver.
+- Initial refusal stays poster-only through a later resize.
+- No canvas or WebGL context is created in any scaffold path, including eligible ones.
+- Trusted cross-origin handshake; forged-source/origin messages rejected.
+- One iframe and one scheduler; no public pointer, wheel, touch or keyboard handlers.
+- Zero pending RAF and unchanged time/draw count while offscreen or hidden.
+- Same-instance resume without a wall-time jump; controlled BFCache pause/resume.
+- Parent and child independently respect document visibility.
+- Late module completion while hidden does not initialize the adapter or start RAF.
+- Resize reaches the adapter without changing the canonical aspect ratio.
+- Width, motion/data preference and explicit-disposal changes remove the iframe.
+- Initialization failure or a missing handshake retains the poster; no retry loop.
+- Direct frame navigation does not initialize the adapter without a trusted parent.
+- Self-contained block: 5,581 characters, one ambient URL constant, inline placeholder,
+  no external JavaScript dependency and no localhost address.
+
+Limits:
+These are shell/lifecycle tests. The adapter is a time-only test double. No final
+artwork, real GPU health check, canonical seam, motion quality, adaptive-quality
+performance or Webflow staging composition has been validated here. Visibility and
+BFCache coverage includes controlled browser events; it is not physical-device or
+full deployed-browser qualification. No final poster was generated.
+
+Detailed evidence:
+  clock-results.txt
+  chrome-results.json
+  webkit-results.json
+  build-isolation.json
+  garden-audit-sources.json
+  demo.png
+
+No Vercel deployment, security-header change, Webflow update or renderer integration.

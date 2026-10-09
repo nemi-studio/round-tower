@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Round Tower ambient scaffold</title>
+<link rel="icon" href="data:,"><style>body{margin:0;background:#f7f5ef;color:#202b38;font:16px/1.6 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:48px 24px}h1{font-size:28px}p{max-width:75ch}a{color:inherit}section{padding:24px 0}pre{white-space:pre-wrap}small{color:#626762}</style>
+<main><small>NEMI / RESEARCH 003 / PLAN AND SCAFFOLD ONLY</small><h1>Round Tower ambient embed</h1>
+<p>This is a non-rendering test. The labelled placeholder remains visible. Scroll the block out of view and back to exercise the visibility contract. No architecture, renderer, canvas or WebGL context is loaded.</p>
+<p><a href="PLAN.txt">Plan and Garden audit</a> · <a href="webflow-embed.html">Provisional self-contained snippet</a> · <a href="adapter.d.ts">Renderer adapter interface</a> · <a href="test/RESULTS.txt">Scaffold test results</a></p>
+<section><!-- PROVISIONAL SCAFFOLD. Do not paste into the live Webflow site. -->
+<div data-tower-ambient style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;isolation:isolate;background:#f7f5ef">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjEwODAiIHZpZXdCb3g9IjAgMCAxOTIwIDEwODAiPgo8cmVjdCB3aWR0aD0iMTkyMCIgaGVpZ2h0PSIxMDgwIiBmaWxsPSIjZjdmNWVmIi8+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIxOTE4IiBoZWlnaHQ9IjEwNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I5YjhiMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxnIGZpbGw9IiM2MjY3NjIiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIHRleHQtYW5jaG9yPSJtaWRkbGUiPgo8dGV4dCB4PSI5NjAiIHk9IjUxMCIgZm9udC1zaXplPSIzMCIgbGV0dGVyLXNwYWNpbmc9IjMiPlJPVU5EIFRPV0VSIC8gVEVNUE9SQVJZIFBMQUNFSE9MREVSPC90ZXh0Pgo8dGV4dCB4PSI5NjAiIHk9IjU2NSIgZm9udC1zaXplPSIyNCI+Tm8gYXJ0d29yayBpbnRlZ3JhdGVkLiBGaW5hbCBwb3N0ZXIgYXdhaXRzIGFwcHJvdmFsLjwvdGV4dD4KPC9nPjwvc3ZnPgo=" width="1920" height="1080" alt=""
+    fetchpriority="high" loading="eager" decoding="async"
+    style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;z-index:1">
+</div>
+<script>
+(() => {
+  // The ONLY configurable ambient route. Reserved, deliberately non-published URL.
+  const AMBIENT_URL = new URL('./frame.html', location.href).href;
+  const host = document.currentScript.previousElementSibling;
+  if (!host || !window.IntersectionObserver || !window.ResizeObserver || !window.matchMedia || host.__towerAmbientMounted) return;
+  host.__towerAmbientMounted = true;
+  const wide = matchMedia('(min-width: 768px)'); // Existing Garden/Webflow breakpoint.
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const coarse = matchMedia('(pointer: coarse)'), fine = matchMedia('(any-pointer: fine)');
+  const compact = matchMedia('(max-width: 1100px)'); // Retain Tower's touch-device safeguard.
+  const connection = navigator.connection;
+  const eligible = () => wide.matches && !reduced.matches && connection?.saveData !== true &&
+    !(coarse.matches && !fine.matches) && !(compact.matches && (coarse.matches || navigator.maxTouchPoints > 0)) &&
+    typeof WebGL2RenderingContext === 'function';
+  // Context-free capability check only. Real GPU health cannot be known without a context.
+  // No temporary probe canvas/context is created here. Final health is an adapter gate.
+  if (!eligible()) return; // Garden policy: a refused visit stays poster-only until reload.
+  let url;
+  try { url = new URL(AMBIENT_URL); if (!/^https?:$/.test(url.protocol)) return; } catch { return; }
+  let frame, visible = false, suspended = false, ended = false, connected = false, ready = false;
+  let timeout = null, timerStarted = null, remaining = 30000;
+  const events = new AbortController(), signal = events.signal;
+  const pauseTimeout = () => {
+    if (timeout !== null) clearTimeout(timeout);
+    if (timerStarted !== null) remaining -= performance.now() - timerStarted;
+    timeout = null; timerStarted = null;
+  };
+  const stop = () => {
+    if (ended) return;
+    ended = true; pauseTimeout(); observer.disconnect(); events.abort();
+    frame?.remove(); frame = null;
+  };
+  const sync = () => {
+    if (ended) return;
+    if (!host.isConnected || !eligible()) { stop(); return; }
+    const active = visible && !document.hidden && !suspended;
+    if (!frame && active) {
+      frame = document.createElement('iframe');
+      frame.title = 'Round Tower ambient';
+      frame.tabIndex = -1;
+      frame.setAttribute('aria-hidden', 'true'); frame.setAttribute('inert', '');
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.style.cssText = 'position:absolute;inset:0;display:block;width:100%;height:100%;border:0;pointer-events:none;background:transparent;z-index:2;opacity:0;transition:opacity 160ms linear';
+      frame.addEventListener('error', stop, {signal});
+      frame.src = url.href; host.append(frame);
+    }
+    if (connected) frame.contentWindow.postMessage({type: 'tower-ambient:visibility', version: 1, visible: active}, url.origin);
+    if (active && frame && !ready && timeout === null) {
+      timerStarted = performance.now(); timeout = setTimeout(stop, Math.max(0, remaining));
+    } else if (!active || ready) pauseTimeout();
+  };
+  const observer = new IntersectionObserver(entries => {
+    visible = entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= .1);
+    sync();
+  }, {threshold: [0, .1]});
+  window.addEventListener('message', event => {
+    if (!frame || event.source !== frame.contentWindow || event.origin !== url.origin || event.data?.version !== 1) return;
+    if (event.data.type === 'tower-ambient:request-visibility') { connected = true; sync(); }
+    if (event.data.type === 'tower-ambient:ready' && connected) {
+      ready = true; frame.style.opacity = '1'; pauseTimeout();
+    }
+    if (event.data.type === 'tower-ambient:error') stop();
+  }, {signal});
+  document.addEventListener('visibilitychange', sync, {signal});
+  window.addEventListener('pagehide', event => {
+    suspended = true; sync(); if (!event.persisted) stop();
+  }, {signal});
+  window.addEventListener('pageshow', () => { suspended = false; sync(); }, {signal});
+  for (const query of [wide, reduced, coarse, fine, compact]) query.addEventListener('change', sync, {signal});
+  connection?.addEventListener('change', sync, {signal});
+  // For a host removed by a future page transition: dispatch this before removal.
+  host.addEventListener('tower-ambient:dispose', stop, {signal});
+  observer.observe(host);
+})();
+</script>
+</section><p>The future iframe contains artwork only. This explanatory furniture belongs to the local review page.</p><div style="height:110vh"></div>
+<p>Offscreen pause test area. <a href="#">Return to placeholder</a></p></main></html>
