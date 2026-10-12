@@ -25,15 +25,24 @@ outline or derivative-based tonal code. The Tower's approved broad value
 calibration and existing physical maps are retained exactly.
 
 Visibility corrections discovered by full-loop QA
-1. The departure Tower chart previously remained active inside the later halls,
-   exposing the backs of its deeper chambers as dark slabs. It now stops at the
-   existing 2A threshold (108.15806215300583 s), after it is fully concealed.
-   The threshold frame is pixel-identical with and without that departure draw.
+1. The departure Tower's deeper chamber backs intersected the later halls.
+   Its chart is clipped at the existing Long Hall front enclosure and the
+   Stepped Hall side enclosure. These fixed planes replace a timed chart
+   retirement: the Tower remains visible when looking back through the doorway.
+   The canonical Tower is untouched. No new portal or join is introduced.
 2. The existing destination aperture now clips destination geometry to the far
    side of its existing plane during the stencil draw. This prevents near-side
    Tower geometry intruding through the opening during the Return Range.
    No new aperture, transform, teleport, timing or camera clipping distance is
    introduced. Canonical Tower and the final matched approach remain unchanged.
+
+Coplanar landing integration
+The approach deck, covered neck floor and doorway sill overlap at the same
+height; the lintel and covered neck also share an underside plane. Fixed
+raster depth priority resolves their competition, using the same technique
+as the approved Tower stair fix. The approach uses 1e-6 clip-depth priority,
+with 2e-6 for its wider landing top. No positions, normals, UVs or camera
+coordinates change. All other non-Tower geometry has zero added priority.
 
 Lighting
 The pale matte material uses base .72, roughness .88 and specular .15, with no

@@ -37,7 +37,13 @@ export async function finishScene(loop,{enabled=true,correctGeometry=enabled,ass
    if(g.attributes.position.count!==target.vertices||await digest(g.attributes.position.array)!==target.positionHash)throw Error('Physical bake/geometry mismatch: '+b.id);
    const [t,buffer]=await Promise.all([texture(new URL(target.image,assetsBase)),fetch(new URL(target.uv,assetsBase)).then(r=>{if(!r.ok)throw Error('Missing UV: '+b.id);return r.arrayBuffer();})]);
    if(buffer.byteLength!==target.vertices*8)throw Error('Physical UV size mismatch: '+b.id);
-   g.setAttribute('aLightUV',new THREE.BufferAttribute(new Float32Array(buffer),2));b.object.material=physicalMaterial(b.original,t);b.physical=target.group;physical.push(b);
+   g.setAttribute('aLightUV',new THREE.BufferAttribute(new Float32Array(buffer),2));
+   const priority=new Float32Array(target.vertices);
+   // Existing neck floor overlaps the approach deck and the doorway sill.
+   // Fixed raster depth priority resolves their coplanar surfaces only;
+   // all vertex positions, normals, UVs and camera geometry remain exact.
+   if(b.id==='owner3-mesh0'){priority.fill(5);for(let i=544*3;i<546*3;i++)priority[i]=10;}
+   g.setAttribute('aDepthPriority',new THREE.BufferAttribute(priority,1));b.object.material=physicalMaterial(b.original,t);b.physical=target.group;physical.push(b);
   }
   // Legacy contour draws are detached, not merely muted. Inert references only
   // satisfy the locked route's viewport/stencil bookkeeping; they never render.

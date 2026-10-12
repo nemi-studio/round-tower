@@ -117,5 +117,5 @@ float surfaceValue=clamp(shade,0.,1.);
  }
 if(vRevised>.5)surfaceValue=0.; vec3 physical=texture2D(uPhysicalLight,vLightUV).rgb;if(vFineLight.z>1.5)physical=texture2D(uRetainedRail,vFineLight.xy).rgb;else if(vFineLight.z>.5)physical=texture2D(uFineLight,vFineLight.xy).rgb;float constraint=1.-.88*pow(clamp((surfaceValue-.10)/.90,0.,1.),1.55);gl_FragColor=vec4(vec3(dot(physical,vec3(.2126,.7152,.0722))*constraint),1.);
  }`;
-export const surfaceVertex = `attribute vec2 aLightUV; varying vec2 vLightUV; void main(){vLightUV=aLightUV;gl_Position=projectionMatrix*viewMatrix*modelMatrix*vec4(position,1.);}`;
+export const surfaceVertex = `attribute float aDepthPriority; attribute vec2 aLightUV; varying vec2 vLightUV; void main(){vLightUV=aLightUV;gl_Position=projectionMatrix*viewMatrix*modelMatrix*vec4(position,1.);gl_Position.z-=aDepthPriority*2e-7*gl_Position.w;}`;
 export const surfaceFragment = `uniform sampler2D uPhysicalLight; varying vec2 vLightUV;void main(){vec3 physical=texture2D(uPhysicalLight,vLightUV).rgb;gl_FragColor=vec4(vec3(dot(physical,vec3(.2126,.7152,.0722))),1.);}`;

@@ -23,8 +23,8 @@
     "study/integration/assets/unified/return-radiance.webp": "c8e572fa6ce1ada696ee18fdffe5c2bcf90ed183840091e31c6e063210a6fa53",
     "study/integration/assets/unified/stepped-radiance.webp": "a83c48bae666b70218fb757c92a4c43b199d729f8d85a77e7b8122b8c7df857d",
     "study/integration/corridor.js": "aaeda096c4bc2ef78a42285a82d4c66c778f5a143547670bb26b4cf0a1d89715",
-    "study/integration/physical-shaders.js": "d67067775968283b6da7d47239d9f3420ec586bed964a3fbd483c409e7d79bad",
-    "study/integration/visibility.js": "3cf5433bf8122d9e0f306dcd4b0ce529cfc36680768baa2f02b22e5be5a3134b",
-    "study/integration/materials.js": "741f3de713072cc681f710b03ea1c74e0a61f147b4a2dcfccb8be3e176277b6c"
+    "study/integration/physical-shaders.js": "46f3cb9ea84afaec6d3f7760177a928e5df69567aaf98c03c767b947897a931c",
+    "study/integration/visibility.js": "ac46a5a7d005ad95bfdbfd3a906ad3a1166752a073591a5a40c36da627d584d5",
+    "study/integration/materials.js": "874eefd5f366667869b3af3789db6b427468fe6af7a641cbe6472740d512d94d"
   }
 }
