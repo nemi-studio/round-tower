@@ -313,14 +313,26 @@
     }
   },
   "visibility": {
-    "departureEnds": 108.15806215300583,
+    "departureSidePlane": [
+      0.17364817766693022,
+      0,
+      0.9848077530122082,
+      56.4
+    ],
+    "departureClipPlane": [
+      -0.984807753012208,
+      0,
+      0.1736481776669303,
+      60.95000000000001
+    ],
     "aperturePlane": [
       -0.4168708026409149,
       0,
       -0.9089657664299011,
       29.199997513563176
     ],
-    "joinCount": 1
+    "joinCount": 1,
+    "timeDependentVisibility": false
   },
   "columns": {
     "columns": [

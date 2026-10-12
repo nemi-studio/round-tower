@@ -1,0 +1,54 @@
+{
+  "preview": "https://round-tower-dfwz40uz7-nemi2.vercel.app",
+  "deployment": "dpl_626toKRfroLi6N2UnvucKbXvKC5B",
+  "target": null,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "a97a2bfa906a37e710fb31bb6b38ad82e807e1d339d83a81ab3139eada25afd6",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ambient",
+      "status": 200,
+      "sha256": "656119e04cd27b058481f19b8646e96b0c71518646e594bb3f4af2a0b6aa36f8",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ambient-review.html",
+      "status": 200,
+      "sha256": "3801487cce37db158d3e42dc927d745a94699c15ae3c9d3f26092af945258987",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/adapter-SBKPDS2G.js",
+      "status": 200,
+      "sha256": "4e160ed32abd79cdbaedda68a594cbdd23ff1275f2d5acd197b409b4dee24112",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/entry-YCOTMMGW.js",
+      "status": 200,
+      "sha256": "07a266c916ed57d3504738b5001aaa2b40a0a90142ef3af437ebe12bf2c4ff4e",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/chunk-IT2HFNHD.js",
+      "status": 200,
+      "sha256": "58fcef6927ad8b08638d309812e0c4ec68be6ac1373895dd9c4865ecb6dcf7bc",
+      "matchesLocal": true
+    }
+  ],
+  "headers": {
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self' https://nemi.studio https://www.nemi.studio",
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff"
+  },
+  "production": {
+    "status": 200,
+    "sha256": "a9996c2de9c16da17adf3de2baeb613a0ea277b5a1139621cae04b1a0251054c",
+    "unchanged": true
+  }
+}

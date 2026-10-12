@@ -1,0 +1,308 @@
+[
+  {
+    "file": "01-tower-exit-q100.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 1.0,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "shots": [
+      {
+        "start": 58,
+        "seconds": 58,
+        "frames": 3481,
+        "forward": true,
+        "frameIntervalMeanMs": 16.665977011494252,
+        "frameIntervalP95Ms": 16.700000000007265,
+        "frameIntervalP99Ms": 16.80000000000348
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "01-tower-exit-q80.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 0.8,
+    "drawingBuffer": [
+      1536,
+      864
+    ],
+    "shots": [
+      {
+        "start": 58,
+        "seconds": 58,
+        "frames": 3481,
+        "forward": true,
+        "frameIntervalMeanMs": 16.666005747126434,
+        "frameIntervalP95Ms": 16.70000000001437,
+        "frameIntervalP99Ms": 16.80000000000348
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "02-column-corridor-q100.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 1.0,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "shots": [
+      {
+        "start": 128,
+        "seconds": 9,
+        "frames": 541,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66611111111108,
+        "frameIntervalP95Ms": 16.799999999987534,
+        "frameIntervalP99Ms": 16.80000000001747
+      },
+      {
+        "start": 189,
+        "seconds": 9,
+        "frames": 541,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66592592592594,
+        "frameIntervalP95Ms": 16.700000000012594,
+        "frameIntervalP99Ms": 16.80000000001734
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "02-column-corridor-q80.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 0.8,
+    "drawingBuffer": [
+      1536,
+      864
+    ],
+    "shots": [
+      {
+        "start": 128,
+        "seconds": 9,
+        "frames": 541,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66592592592594,
+        "frameIntervalP95Ms": 16.799999999987538,
+        "frameIntervalP99Ms": 16.80000000001738
+      },
+      {
+        "start": 189,
+        "seconds": 9,
+        "frames": 541,
+        "forward": true,
+        "frameIntervalMeanMs": 16.665740740740738,
+        "frameIntervalP95Ms": 16.79999999998749,
+        "frameIntervalP99Ms": 16.80000000001769
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "03-onward-threshold-q100.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 1.0,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "shots": [
+      {
+        "start": 246,
+        "seconds": 20,
+        "frames": 1201,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66591666666665,
+        "frameIntervalP95Ms": 16.799999999985715,
+        "frameIntervalP99Ms": 16.80000000001769
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "03-onward-threshold-q80.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 0.8,
+    "drawingBuffer": [
+      1536,
+      864
+    ],
+    "shots": [
+      {
+        "start": 246,
+        "seconds": 20,
+        "frames": 1201,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66600000000001,
+        "frameIntervalP95Ms": 16.70000000001437,
+        "frameIntervalP99Ms": 16.80000000001769
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "04-stepped-hall-q100.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 1.0,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "shots": [
+      {
+        "start": 307,
+        "seconds": 12,
+        "frames": 721,
+        "forward": true,
+        "frameIntervalMeanMs": 16.665833333333325,
+        "frameIntervalP95Ms": 16.700000000012594,
+        "frameIntervalP99Ms": 16.80000000001663
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "04-stepped-hall-q80.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 0.8,
+    "drawingBuffer": [
+      1536,
+      864
+    ],
+    "shots": [
+      {
+        "start": 307,
+        "seconds": 12,
+        "frames": 721,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66597222222222,
+        "frameIntervalP95Ms": 16.79999999998749,
+        "frameIntervalP99Ms": 16.800000000017246
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "05-return-q100.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 1.0,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "shots": [
+      {
+        "start": 449,
+        "seconds": 32,
+        "frames": 1921,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66604166666666,
+        "frameIntervalP95Ms": 16.70000000001437,
+        "frameIntervalP99Ms": 16.800000000017647
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "05-return-q80.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 0.8,
+    "drawingBuffer": [
+      1536,
+      864
+    ],
+    "shots": [
+      {
+        "start": 449,
+        "seconds": 32,
+        "frames": 1921,
+        "forward": true,
+        "frameIntervalMeanMs": 16.66598958333334,
+        "frameIntervalP95Ms": 16.799999999985715,
+        "frameIntervalP99Ms": 16.799999999989268
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "06-overlap-seam-q100.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 1.0,
+    "drawingBuffer": [
+      1920,
+      1080
+    ],
+    "shots": [
+      {
+        "start": 503.4411725213754,
+        "seconds": 19,
+        "frames": 1141,
+        "forward": true,
+        "frameIntervalMeanMs": 16.666052631578935,
+        "frameIntervalP95Ms": 16.700000000012594,
+        "frameIntervalP99Ms": 16.799999999989268
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  },
+  {
+    "file": "06-overlap-seam-q80.mp4",
+    "display": [
+      1920,
+      1080
+    ],
+    "quality": 0.8,
+    "drawingBuffer": [
+      1536,
+      864
+    ],
+    "shots": [
+      {
+        "start": 503.4411725213754,
+        "seconds": 19,
+        "frames": 1141,
+        "forward": true,
+        "frameIntervalMeanMs": 16.666052631578935,
+        "frameIntervalP95Ms": 16.79999999998749,
+        "frameIntervalP99Ms": 16.800000000023942
+      }
+    ],
+    "method": "Live wall-clock camera passage; VP9 capture converted to H.264 with original variable timestamps; no interpolation or duplicate frames inserted."
+  }
+]

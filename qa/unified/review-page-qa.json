@@ -1,0 +1,109 @@
+{
+  "pass": true,
+  "images": [
+    {
+      "src": "contact-reduced.jpg",
+      "width": 960,
+      "height": 2634
+    },
+    {
+      "src": "columns-before-after.jpg",
+      "width": 1920,
+      "height": 1194
+    },
+    {
+      "src": "seam-before-after.jpg",
+      "width": 1920,
+      "height": 1194
+    },
+    {
+      "src": "later-room-before-after.jpg",
+      "width": 1920,
+      "height": 631
+    }
+  ],
+  "videos": [
+    {
+      "src": "01-tower-exit-q100.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 58.033333
+    },
+    {
+      "src": "01-tower-exit-q80.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 58.033333
+    },
+    {
+      "src": "02-column-corridor-q100.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 18.066667
+    },
+    {
+      "src": "02-column-corridor-q80.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 18.066667
+    },
+    {
+      "src": "03-onward-threshold-q100.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 20.033333
+    },
+    {
+      "src": "03-onward-threshold-q80.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 20.033333
+    },
+    {
+      "src": "04-stepped-hall-q100.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 12.033333
+    },
+    {
+      "src": "04-stepped-hall-q80.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 12.033333
+    },
+    {
+      "src": "05-return-q100.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 32.033333
+    },
+    {
+      "src": "05-return-q80.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 32.033333
+    },
+    {
+      "src": "06-overlap-seam-q100.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 19.033333
+    },
+    {
+      "src": "06-overlap-seam-q80.mp4",
+      "width": 1920,
+      "height": 1080,
+      "duration": 19.033333
+    }
+  ],
+  "localLinks": [
+    "QA-NOTE.txt",
+    "NEMI-003-unified-full-loop-contact.png",
+    "columns-before-after.png",
+    "seam-before-after.png",
+    "later-room-before-after.png",
+    "performance-comparison.json",
+    "material-inventory.json"
+  ],
+  "errors": []
+}

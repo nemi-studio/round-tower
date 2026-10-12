@@ -1,0 +1,22 @@
+{
+  "minimum": 1.548865217838535,
+  "time": 65.23333333333333,
+  "samples": 53572,
+  "planes": [
+    [
+      -0.984807753012208,
+      0.0,
+      0.1736481776669303,
+      60.95
+    ],
+    [
+      0.1736481776669303,
+      0.0,
+      0.984807753012208,
+      56.4
+    ]
+  ],
+  "method": "Exact clipped departure-chart triangles against all 120 Hz outbound/return positions. No time-based Tower omission.",
+  "triangle": 95213,
+  "pass": true
+}

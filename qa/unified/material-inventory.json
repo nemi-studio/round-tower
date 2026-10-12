@@ -1,0 +1,224 @@
+{
+  "architecturalFamily": "P1.5 physical radiance",
+  "architecturalAssignments": [
+    {
+      "id": "owner0-mesh0",
+      "owner": "canonical-tower",
+      "vertices": 686064,
+      "lighting": "revised-tower"
+    },
+    {
+      "id": "owner1-mesh0",
+      "owner": "tower",
+      "vertices": 686028,
+      "lighting": "revised-tower"
+    },
+    {
+      "id": "owner15-mesh0",
+      "owner": "shared-stair",
+      "vertices": 8070,
+      "lighting": "revised-tower"
+    },
+    {
+      "id": "owner2-mesh0",
+      "owner": "exit",
+      "vertices": 144,
+      "lighting": "connections physical P1.5"
+    },
+    {
+      "id": "owner3-mesh0",
+      "owner": "approach",
+      "vertices": 1764,
+      "lighting": "connections physical P1.5"
+    },
+    {
+      "id": "owner4-mesh0",
+      "owner": "2A",
+      "vertices": 634512,
+      "lighting": "hall physical P1.5"
+    },
+    {
+      "id": "owner4-mesh2",
+      "owner": "2A",
+      "vertices": 389376,
+      "lighting": "hall physical P1.5"
+    },
+    {
+      "id": "owner5-mesh0",
+      "owner": "entry2",
+      "vertices": 360,
+      "lighting": "connections physical P1.5"
+    },
+    {
+      "id": "owner6-mesh0",
+      "owner": "join",
+      "vertices": 468,
+      "lighting": "connections physical P1.5"
+    },
+    {
+      "id": "owner7-mesh0",
+      "owner": "3B",
+      "vertices": 515112,
+      "lighting": "stepped physical P1.5"
+    },
+    {
+      "id": "owner7-mesh2",
+      "owner": "3B",
+      "vertices": 183540,
+      "lighting": "stepped physical P1.5"
+    },
+    {
+      "id": "owner8-mesh0",
+      "owner": "entry3",
+      "vertices": 144,
+      "lighting": "connections physical P1.5"
+    },
+    {
+      "id": "owner9-mesh0",
+      "owner": "opened-3B",
+      "vertices": 515076,
+      "lighting": "stepped physical P1.5"
+    },
+    {
+      "id": "owner9-mesh2",
+      "owner": "opened-3B",
+      "vertices": 144,
+      "lighting": "return physical P1.5"
+    },
+    {
+      "id": "owner9-mesh4",
+      "owner": "opened-3B",
+      "vertices": 183540,
+      "lighting": "stepped physical P1.5"
+    },
+    {
+      "id": "owner10-mesh0",
+      "owner": "return",
+      "vertices": 17496,
+      "lighting": "return physical P1.5"
+    },
+    {
+      "id": "owner10-mesh2",
+      "owner": "return",
+      "vertices": 8352,
+      "lighting": "return physical P1.5"
+    },
+    {
+      "id": "owner11-mesh0",
+      "owner": "walk",
+      "vertices": 9432,
+      "lighting": "return physical P1.5"
+    },
+    {
+      "id": "owner12-mesh0",
+      "owner": "early",
+      "vertices": 3600,
+      "lighting": "return physical P1.5"
+    },
+    {
+      "id": "owner13-mesh0",
+      "owner": "collar",
+      "vertices": 840,
+      "lighting": "return physical P1.5"
+    },
+    {
+      "id": "owner14-mesh0",
+      "owner": "threshold",
+      "vertices": 1860,
+      "lighting": "locked Tower-side physical threshold"
+    }
+  ],
+  "legacyEngravingAssignments": 0,
+  "totalMaterialAssignmentsObserved": 26,
+  "shaderSourceVariants": 7,
+  "shaderVariants": [
+    {
+      "name": "P1.5 / locked Tower radiance",
+      "assignments": 2
+    },
+    {
+      "name": "ShaderMaterial",
+      "assignments": 1
+    },
+    {
+      "name": "ShaderMaterial",
+      "assignments": 1
+    },
+    {
+      "name": "ShaderMaterial",
+      "assignments": 1
+    },
+    {
+      "name": "P1.5 / architectural radiance",
+      "assignments": 18
+    },
+    {
+      "name": "P1.5 / locked Tower radiance",
+      "assignments": 1
+    },
+    {
+      "name": "MeshBasicMaterial",
+      "assignments": 2
+    }
+  ],
+  "architectureShaderVariants": [
+    "approved Tower physical shader",
+    "same Tower shader with fixed chart-boundary clipping",
+    "UV physical radiance shader"
+  ],
+  "intentionalExceptions": [
+    {
+      "assignment": "Portal stencil",
+      "reason": "Existing aperture mask; colorWrite=false. It shades no architecture."
+    },
+    {
+      "assignment": "Portal background/depth clear",
+      "reason": "Existing overlap background/depth composition. Same scene clear colour; not a stone surface."
+    },
+    {
+      "assignment": "SMAA edge detection, weights and resolve",
+      "reason": "Three unchanged spatial antialiasing passes. No temporal accumulation or decorative marks."
+    }
+  ],
+  "legacySurfaceAssignmentsReplaced": [
+    "entry2/0",
+    "join/0",
+    "3B/0",
+    "3B/2",
+    "entry3/0",
+    "3B connection/0",
+    "3B connection/2",
+    "3B connection/4",
+    "return/0",
+    "return/2",
+    "walk/0",
+    "gallery crossover/0",
+    "collar/0"
+  ],
+  "contourAssignmentsDetached": [
+    "canonical-tower/1",
+    "tower/1",
+    "exit/1",
+    "approach/1",
+    "2A/1",
+    "2A/3",
+    "entry2/1",
+    "join/1",
+    "3B/1",
+    "3B/3",
+    "entry3/1",
+    "3B connection/1",
+    "3B connection/3",
+    "3B connection/5",
+    "return/1",
+    "return/3",
+    "walk/1",
+    "gallery crossover/1",
+    "collar/1",
+    "threshold/1",
+    "shared-stair/1"
+  ],
+  "formerPhysicalWrappersCleaned": 8,
+  "unreachableLegacyShaderCodeRemoved": true,
+  "textures": "No engraving texture is bound. Old unneeded Long Hall maps are excluded from the candidate build; approved Tower maps remain exact."
+}

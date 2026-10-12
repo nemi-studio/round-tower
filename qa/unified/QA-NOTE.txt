@@ -1,0 +1,97 @@
+NEMI / RESEARCH 003 — UNIFIED P1.5 REVIEW CANDIDATE
+12 October 2026 — preview only; production promotion awaits approval
+Runtime commit: 2bd574b. Vercel deployment: dpl_626toKRfroLi6N2UnvucKbXvKC5B.
+
+MAIN PREVIEW: https://round-tower-dfwz40uz7-nemi2.vercel.app
+AMBIENT PREVIEW: https://round-tower-dfwz40uz7-nemi2.vercel.app/ambient-review.html
+AMBIENT FRAME: https://round-tower-dfwz40uz7-nemi2.vercel.app/ambient
+
+RESULT
+One P1.5 architectural material family across all 21 batches. Zero legacy engraving assignments. Tower reference PNGs at t=0, 15, 43 and 60 remain byte-identical. The two Long Hall crossing columns and their own base/capital members are removed. Every remaining geometry corner and normal matches the locked source.
+Camera, pace, FOV, clipping distances and 518.4411725213754-second loop remain unchanged. 17 protected source files, including UI, adaptive controller, ambient scaffold and route, remain byte-identical.
+
+VISIBILITY AND LANDING INTEGRATION
+1. The departure Tower chamber backs intersected later rooms. Its scene is clipped at the existing Long Hall front enclosure and Stepped Hall side enclosure. These fixed spatial boundaries retain the backward view through the doorway; there is no timed Tower disappearance. The canonical Tower remains untouched.
+2. During the existing portal stencil draw, destination Tower geometry is clipped to the far side of the existing aperture plane. This removes wrong-side Tower intrusions during the Return Range. The canonical Tower, final matched approach, join transform, camera near/far planes and single-join topology are unchanged.
+3. The approach deck, covered neck floor and doorway sill share coplanar surfaces. Fixed raster depth priority resolves the overlap (approach 1e-6 clip depth; wider landing top 2e-6). Geometry positions, normals, light UVs and camera state remain exact. All other non-Tower surfaces have zero added depth priority.
+
+MATERIAL INVENTORY
+26 observed material assignments: 21 architectural P1.5 assignments; two portal utility assignments; three existing SMAA passes.
+7 shader-source variants: three physical architecture permutations (Tower, Tower with fixed chart-boundary clipping, UV radiance), three SMAA kernels, one MeshBasic kernel used by both portal utilities.
+Exceptions: stencil-only aperture writes no colour; portal background/depth clear is a compositing utility, not stone; SMAA is unchanged spatial antialiasing.
+13 active legacy surface assignments replaced: entry2/0, join/0, 3B/0, 3B/2, entry3/0, 3B connection/0, 3B connection/2, 3B connection/4, return/0, return/2, walk/0, gallery crossover/0, collar/0.
+21 contour batches detached and disposed (13 previously visible, eight already hidden). Eight former physical wrappers rebuilt without unreachable engraving code. Explicit hash-checked material bindings; no fallback material.
+No old engraving texture is bound. Existing Tower lightmaps are unchanged; old unused hall maps are excluded from candidate output.
+
+PHYSICAL LIGHTING
+New monochrome lighting bakes for halls, connectors and Return use pale matte base .72, roughness .88, specular .15, six diffuse bounces and deterministic seed 3003. No albedo texture, bump, noise, hatch or outline. Fixed world/geometry UVs, per-surface-island denoising that retains average illumination, and padded lossless atlases. Residual Monte Carlo mottling is removed without cross-island blur; this is baked light processing, not screen-space texture. Inactive overlapping Tower geometry is excluded from hall lighting. Opened and closed Stepped Hall share identical corner lighting samples.
+
+CAMERA CLEARANCE
+Route sampled at 120 Hz (62,214 unique times). Exact triangle distances, near-frustum enclosing radius 0.21884751 scene units, conservative half-sample travel bound 0.00287771.
+Tower minimum 1.593379; independently clipped departure chart 1.548865 across 53,572 samples; outbound/halls 0.617481; Return 0.527372; unmasked approach 0.356848; final matched range 0.373320 units. All exceed the conservative near-frustum envelope.
+The destination chart contains geometry outside its visible portal half-space; those raw point-envelope hits are not visible collisions. The actual stencil/occlusion diagnostic, with original near-plane intersections highlighted, passes 418 targeted frames with zero visible intrusion.
+Only two hall shafts at local (-21,0,14) and (21,0,14), plus their own ten base/capital members, are removed. Existing floor, crossing fascia and ceiling were continuous; no replacement structures were needed.
+
+SEAM AND DETERMINISM
+Exact State(T) = State(0): PASS. Position, quaternion, matrix, projection, FOV 61°, near .14 / far 270, canonical velocity and angular velocity match exactly.
+Analytic boundary velocity [0.6035532577841237, -0.19, -0.27680221281299594]; angular velocity [0, .02, 0]. Independent finite-difference velocity disagreement 0.0000012071 units/s; angular disagreement about 2.22e-12 rad/s.
+40 critical times × three tiers (1.00/.85/.80), repeated in reverse order: zero differences. 519 one-second full-loop samples, repeated in reverse order: zero differences. Actual scene draw inventory throughout: zero legacy assignments.
+601 consecutive seam frames at 60 Hz, final 5 s → first 5 s: zero adjacent duplicates. No hold, duplicate or inserted transition. Tier changes alter only the buffer; state is identical and returning to 1.00 restores exact pixels.
+Look-control handoff sweep: 80 yaw/pitch directions at 960×540. The large backward-view disappearance is removed. Fixed-time repeatability has zero failures. Maximum adjacent-view mean difference is .1463/255; at most 4,423 of 518,400 pixels change by more than 2/255. The visual-pop limits are .25/255 mean difference and 1% changed pixels. This is not a claim of identical adjacent frames.
+
+MOTION DELIVERABLES
+Six review sections at both retained quality endpoints: 1.00 (1920×1080 buffer) and .80 (1536×864 buffer displayed at 1920×1080). Live wall-clock playback, native-size capture; original variable timestamps retained, no frame interpolation.
+Tower exit 58–116 s; column corridor 128–137 and 189–198 s (two explicitly separated shots in one clip); onward threshold 246–266 s; Stepped Hall 307–319 s; Return 449–481 s; overlap 503.441–522.441 s, including the loop boundary.
+Motion review: no engraving/material switches or large lighting pops found in the sampled excerpts. The physical light fields stay anchored to the architecture. At .80, thin rails and tread edges have less definition; residual geometric edge aliasing is still visible. No claim is made that all fine-edge aliasing is eliminated.
+
+PERFORMANCE — COMPLETED RENDER / GPU, milliseconds
+Measurements: Apple M5 Pro, Chrome 154 headless test window, ANGLE Metal, scale 1.00, DPR 1. Each of seven moving sections gets 180 warm-up frames, then 360 samples. CPU render submission through synchronous 1-pixel GPU readback measures completed-render cost. Independent GPU timer queries; zero disjoint samples. RAF interval is not used as rendering headroom.
+Aggregate means and percentiles below combine equally sampled sections; these are not duration-weighted complete-loop figures. Columns are mean / p95 / p99.
+previous 1920×1080: completed 6.40 / 11.00 / 12.40; GPU 4.94 / 9.27 / 10.83.
+previous 2560×1440: completed 7.59 / 12.30 / 13.80; GPU 5.83 / 10.08 / 11.31.
+unified 1920×1080: completed 6.16 / 7.50 / 8.70; GPU 4.04 / 5.28 / 5.97.
+unified 2560×1440: completed 6.52 / 9.30 / 10.50; GPU 4.30 / 6.65 / 7.93.
+
+SECTION COMPARISON — completed-render mean / p95 / p99; GPU mean / p95 / p99
+previous 1920×1080 tower: 5.06 / 10.70 / 12.10; GPU 3.20 / 8.42 / 10.95
+previous 1920×1080 tower-exit: 6.47 / 11.00 / 11.90; GPU 4.69 / 9.00 / 10.19
+previous 1920×1080 long-hall: 5.90 / 9.70 / 11.40; GPU 4.48 / 8.31 / 9.90
+previous 1920×1080 onward: 6.78 / 11.00 / 12.30; GPU 5.66 / 9.52 / 10.69
+previous 1920×1080 stepped-hall: 6.66 / 10.60 / 12.80; GPU 5.34 / 9.23 / 10.87
+previous 1920×1080 return: 7.59 / 11.90 / 13.70; GPU 6.00 / 9.99 / 11.40
+previous 1920×1080 seam: 6.34 / 9.30 / 13.90; GPU 5.18 / 8.40 / 12.16
+previous 2560×1440 tower: 5.82 / 11.20 / 14.50; GPU 4.26 / 7.19 / 13.42
+previous 2560×1440 tower-exit: 7.44 / 11.80 / 12.70; GPU 5.87 / 10.39 / 11.70
+previous 2560×1440 long-hall: 7.45 / 10.00 / 12.30; GPU 5.92 / 7.96 / 10.08
+previous 2560×1440 onward: 9.55 / 12.80 / 13.90; GPU 7.61 / 10.48 / 11.63
+previous 2560×1440 stepped-hall: 8.23 / 10.80 / 12.10; GPU 6.23 / 8.40 / 10.31
+previous 2560×1440 return: 9.02 / 13.70 / 14.30; GPU 6.90 / 10.86 / 11.47
+previous 2560×1440 seam: 5.61 / 8.70 / 9.10; GPU 4.01 / 6.08 / 8.04
+unified 1920×1080 tower: 6.41 / 7.00 / 7.30; GPU 4.28 / 4.53 / 4.68
+unified 1920×1080 tower-exit: 6.09 / 6.70 / 7.10; GPU 4.05 / 4.41 / 4.50
+unified 1920×1080 long-hall: 6.27 / 6.90 / 7.60; GPU 4.05 / 4.66 / 5.15
+unified 1920×1080 onward: 5.50 / 8.20 / 9.30; GPU 3.40 / 5.57 / 6.73
+unified 1920×1080 stepped-hall: 6.28 / 7.20 / 8.30; GPU 4.27 / 5.58 / 6.01
+unified 1920×1080 return: 6.43 / 7.90 / 9.00; GPU 4.30 / 5.38 / 6.47
+unified 1920×1080 seam: 6.11 / 7.20 / 8.70; GPU 3.92 / 4.68 / 5.86
+unified 2560×1440 tower: 6.16 / 9.00 / 9.90; GPU 3.98 / 6.33 / 7.80
+unified 2560×1440 tower-exit: 6.65 / 8.80 / 9.90; GPU 4.36 / 6.09 / 7.05
+unified 2560×1440 long-hall: 6.36 / 8.90 / 9.80; GPU 4.08 / 6.07 / 7.14
+unified 2560×1440 onward: 6.64 / 9.30 / 9.80; GPU 4.43 / 6.65 / 7.93
+unified 2560×1440 stepped-hall: 6.20 / 8.80 / 9.20; GPU 4.15 / 6.13 / 7.16
+unified 2560×1440 return: 7.19 / 10.40 / 11.80; GPU 4.85 / 7.46 / 9.33
+unified 2560×1440 seam: 6.41 / 9.10 / 10.50; GPU 4.27 / 6.49 / 8.14
+
+ADAPTIVE AND AMBIENT
+Approved controller unchanged: tiers 1.00 → .85 → .80. Warm-up ≥3 seconds and 180 frames; settling ≥1 second and 60 frames; 5 Hz completion probes; 8-second windows with ≥30 samples; two consecutive windows with p95 ≥14 ms and ≥20% slow samples trigger a downward step. No automatic upward step.
+Both shells import the same src/artwork/locked.js factory, finishScene materials and antialiasing. Ambient start remains t=15 with zero visitor look offset. Regenerated poster SHA-256 c3f2725a360a2fdf3f581856cdc00ead22bf51c62b7bebab18d5d8b478a8ccf0.
+Ambient canonical pixel parity: 20 representative views and 241 consecutive seam frames. Exact repeat, exact boundary and no adjacent duplicates.
+Native ambient loop: 520.18 seconds; 1 context; 1 iframe; 0 executed legacy shader programs; 0 runtime errors. Buffers: [(1280, 720)]
+Hosted main shell: 41 checks, 0 runtime/console errors, 0 missing assets.
+Hosted ambient fixture: 41 checks, 0 uncaught runtime errors.
+Adaptive controller test: [[1920, 1080], [1632, 918], [1536, 864]], one canvas, fixed CSS size, no upshift. Synthetic completion-delay test only, not a lower-GPU qualification.
+
+REVIEW BOUNDARIES
+Preview only; no production alias, main-branch update, DNS change or Webflow publication. Vercel preview access uses the existing team protection.
+Host integration is tested in the approved cross-origin embed fixture using controlled clocks and visibility events, not an actual Webflow staging page. No staging page is connected. No physical phone or lower-performance desktop/laptop was available; no simulation is presented as physical-device qualification.
+Final visual approval of the unified main and ambient candidate remains with the user.

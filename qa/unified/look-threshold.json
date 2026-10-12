@@ -1,0 +1,572 @@
+{
+  "method": "Public look rotation applied equally to all perspective cameras; compare two sides of the former departure-chart retirement point at ±0.1 microsecond, 80 full-yaw/limited-pitch directions.",
+  "resolution": [
+    960,
+    540
+  ],
+  "samples": [
+    {
+      "yaw": 0,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0.39269908169872414,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0.7853981633974483,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0.00020061728395061727,
+      "max": 1
+    },
+    {
+      "yaw": 1.1780972450961724,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0.00017746913580246913,
+      "max": 1
+    },
+    {
+      "yaw": 1.5707963267948966,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0.00022762345679012345,
+      "max": 1
+    },
+    {
+      "yaw": 1.9634954084936207,
+      "pitch": -1.25,
+      "changed": 12,
+      "meanDelta": 0.0005227623456790124,
+      "max": 17
+    },
+    {
+      "yaw": 2.356194490192345,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0.00016975308641975308,
+      "max": 1
+    },
+    {
+      "yaw": 2.748893571891069,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.141592653589793,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.5342917352885173,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0.00009259259259259259,
+      "max": 1
+    },
+    {
+      "yaw": 3.9269908169872414,
+      "pitch": -1.25,
+      "changed": 1,
+      "meanDelta": 0.0001099537037037037,
+      "max": 9
+    },
+    {
+      "yaw": 4.319689898685965,
+      "pitch": -1.25,
+      "changed": 35,
+      "meanDelta": 0.0010648148148148149,
+      "max": 21
+    },
+    {
+      "yaw": 4.71238898038469,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 5.105088062083414,
+      "pitch": -1.25,
+      "changed": 6,
+      "meanDelta": 0.0005902777777777778,
+      "max": 12
+    },
+    {
+      "yaw": 5.497787143782139,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0.0002642746913580247,
+      "max": 1
+    },
+    {
+      "yaw": 5.890486225480863,
+      "pitch": -1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0,
+      "pitch": -0.6,
+      "changed": 270,
+      "meanDelta": 0.009994212962962963,
+      "max": 45
+    },
+    {
+      "yaw": 0.39269908169872414,
+      "pitch": -0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0.7853981633974483,
+      "pitch": -0.6,
+      "changed": 389,
+      "meanDelta": 0.007939814814814814,
+      "max": 20
+    },
+    {
+      "yaw": 1.1780972450961724,
+      "pitch": -0.6,
+      "changed": 14,
+      "meanDelta": 0.00017939814814814815,
+      "max": 29
+    },
+    {
+      "yaw": 1.5707963267948966,
+      "pitch": -0.6,
+      "changed": 60,
+      "meanDelta": 0.0015104166666666666,
+      "max": 49
+    },
+    {
+      "yaw": 1.9634954084936207,
+      "pitch": -0.6,
+      "changed": 53,
+      "meanDelta": 0.0016647376543209877,
+      "max": 41
+    },
+    {
+      "yaw": 2.356194490192345,
+      "pitch": -0.6,
+      "changed": 12,
+      "meanDelta": 0.0004224537037037037,
+      "max": 58
+    },
+    {
+      "yaw": 2.748893571891069,
+      "pitch": -0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.141592653589793,
+      "pitch": -0.6,
+      "changed": 2,
+      "meanDelta": 0.00009837962962962963,
+      "max": 3
+    },
+    {
+      "yaw": 3.5342917352885173,
+      "pitch": -0.6,
+      "changed": 0,
+      "meanDelta": 0.0000019290123456790124,
+      "max": 1
+    },
+    {
+      "yaw": 3.9269908169872414,
+      "pitch": -0.6,
+      "changed": 3932,
+      "meanDelta": 0.14252314814814815,
+      "max": 54
+    },
+    {
+      "yaw": 4.319689898685965,
+      "pitch": -0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 4.71238898038469,
+      "pitch": -0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 5.105088062083414,
+      "pitch": -0.6,
+      "changed": 113,
+      "meanDelta": 0.00314429012345679,
+      "max": 38
+    },
+    {
+      "yaw": 5.497787143782139,
+      "pitch": -0.6,
+      "changed": 1605,
+      "meanDelta": 0.038441358024691355,
+      "max": 59
+    },
+    {
+      "yaw": 5.890486225480863,
+      "pitch": -0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0.39269908169872414,
+      "pitch": 0,
+      "changed": 4423,
+      "meanDelta": 0.1462596450617284,
+      "max": 77
+    },
+    {
+      "yaw": 0.7853981633974483,
+      "pitch": 0,
+      "changed": 7,
+      "meanDelta": 0.00030092592592592595,
+      "max": 16
+    },
+    {
+      "yaw": 1.1780972450961724,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 1.5707963267948966,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 1.9634954084936207,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0.000023148148148148147,
+      "max": 2
+    },
+    {
+      "yaw": 2.356194490192345,
+      "pitch": 0,
+      "changed": 83,
+      "meanDelta": 0.0016666666666666668,
+      "max": 37
+    },
+    {
+      "yaw": 2.748893571891069,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.141592653589793,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.5342917352885173,
+      "pitch": 0,
+      "changed": 291,
+      "meanDelta": 0.00722608024691358,
+      "max": 53
+    },
+    {
+      "yaw": 3.9269908169872414,
+      "pitch": 0,
+      "changed": 1,
+      "meanDelta": 0.0000154320987654321,
+      "max": 7
+    },
+    {
+      "yaw": 4.319689898685965,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 4.71238898038469,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 5.105088062083414,
+      "pitch": 0,
+      "changed": 409,
+      "meanDelta": 0.01615740740740741,
+      "max": 93
+    },
+    {
+      "yaw": 5.497787143782139,
+      "pitch": 0,
+      "changed": 2126,
+      "meanDelta": 0.08748649691358025,
+      "max": 193
+    },
+    {
+      "yaw": 5.890486225480863,
+      "pitch": 0,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0,
+      "pitch": 0.6,
+      "changed": 2151,
+      "meanDelta": 0.05804591049382716,
+      "max": 83
+    },
+    {
+      "yaw": 0.39269908169872414,
+      "pitch": 0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0.7853981633974483,
+      "pitch": 0.6,
+      "changed": 39,
+      "meanDelta": 0.0009008487654320988,
+      "max": 32
+    },
+    {
+      "yaw": 1.1780972450961724,
+      "pitch": 0.6,
+      "changed": 4,
+      "meanDelta": 0.0002314814814814815,
+      "max": 28
+    },
+    {
+      "yaw": 1.5707963267948966,
+      "pitch": 0.6,
+      "changed": 9,
+      "meanDelta": 0.0004147376543209877,
+      "max": 22
+    },
+    {
+      "yaw": 1.9634954084936207,
+      "pitch": 0.6,
+      "changed": 2,
+      "meanDelta": 0.00013310185185185186,
+      "max": 17
+    },
+    {
+      "yaw": 2.356194490192345,
+      "pitch": 0.6,
+      "changed": 1,
+      "meanDelta": 0.0001234567901234568,
+      "max": 17
+    },
+    {
+      "yaw": 2.748893571891069,
+      "pitch": 0.6,
+      "changed": 0,
+      "meanDelta": 0.000048225308641975306,
+      "max": 1
+    },
+    {
+      "yaw": 3.141592653589793,
+      "pitch": 0.6,
+      "changed": 45,
+      "meanDelta": 0.0011419753086419754,
+      "max": 28
+    },
+    {
+      "yaw": 3.5342917352885173,
+      "pitch": 0.6,
+      "changed": 1,
+      "meanDelta": 0.00005401234567901235,
+      "max": 24
+    },
+    {
+      "yaw": 3.9269908169872414,
+      "pitch": 0.6,
+      "changed": 144,
+      "meanDelta": 0.004533179012345679,
+      "max": 84
+    },
+    {
+      "yaw": 4.319689898685965,
+      "pitch": 0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 4.71238898038469,
+      "pitch": 0.6,
+      "changed": 90,
+      "meanDelta": 0.0021875,
+      "max": 39
+    },
+    {
+      "yaw": 5.105088062083414,
+      "pitch": 0.6,
+      "changed": 3558,
+      "meanDelta": 0.12256751543209876,
+      "max": 137
+    },
+    {
+      "yaw": 5.497787143782139,
+      "pitch": 0.6,
+      "changed": 211,
+      "meanDelta": 0.008587962962962962,
+      "max": 81
+    },
+    {
+      "yaw": 5.890486225480863,
+      "pitch": 0.6,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0,
+      "pitch": 1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 0.39269908169872414,
+      "pitch": 1.25,
+      "changed": 2,
+      "meanDelta": 0.00008680555555555556,
+      "max": 5
+    },
+    {
+      "yaw": 0.7853981633974483,
+      "pitch": 1.25,
+      "changed": 288,
+      "meanDelta": 0.010744598765432099,
+      "max": 80
+    },
+    {
+      "yaw": 1.1780972450961724,
+      "pitch": 1.25,
+      "changed": 580,
+      "meanDelta": 0.02294367283950617,
+      "max": 112
+    },
+    {
+      "yaw": 1.5707963267948966,
+      "pitch": 1.25,
+      "changed": 5,
+      "meanDelta": 0.00016203703703703703,
+      "max": 25
+    },
+    {
+      "yaw": 1.9634954084936207,
+      "pitch": 1.25,
+      "changed": 717,
+      "meanDelta": 0.04636574074074074,
+      "max": 171
+    },
+    {
+      "yaw": 2.356194490192345,
+      "pitch": 1.25,
+      "changed": 0,
+      "meanDelta": 0.00006751543209876543,
+      "max": 1
+    },
+    {
+      "yaw": 2.748893571891069,
+      "pitch": 1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.141592653589793,
+      "pitch": 1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    },
+    {
+      "yaw": 3.5342917352885173,
+      "pitch": 1.25,
+      "changed": 0,
+      "meanDelta": 0.000011574074074074073,
+      "max": 1
+    },
+    {
+      "yaw": 3.9269908169872414,
+      "pitch": 1.25,
+      "changed": 172,
+      "meanDelta": 0.0065451388888888885,
+      "max": 65
+    },
+    {
+      "yaw": 4.319689898685965,
+      "pitch": 1.25,
+      "changed": 253,
+      "meanDelta": 0.010374228395061729,
+      "max": 126
+    },
+    {
+      "yaw": 4.71238898038469,
+      "pitch": 1.25,
+      "changed": 1032,
+      "meanDelta": 0.03326003086419753,
+      "max": 88
+    },
+    {
+      "yaw": 5.105088062083414,
+      "pitch": 1.25,
+      "changed": 1977,
+      "meanDelta": 0.09322916666666667,
+      "max": 135
+    },
+    {
+      "yaw": 5.497787143782139,
+      "pitch": 1.25,
+      "changed": 2105,
+      "meanDelta": 0.10204089506172839,
+      "max": 170
+    },
+    {
+      "yaw": 5.890486225480863,
+      "pitch": 1.25,
+      "changed": 0,
+      "meanDelta": 0,
+      "max": 0
+    }
+  ],
+  "repeatFailures": [],
+  "maxChanged": 4423,
+  "maxMeanDelta": 0.1462596450617284
+}

@@ -1,0 +1,1340 @@
+{
+  "device": {
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+    "antialias": true
+  },
+  "method": "Real Apple M5 Pro, Chrome 154 headless test window, actual Metal GPU. Quality 1.00, DPR 1. 180 warm-up frames excluded per section; 360 measured moving frames per section, seven sections per resolution. Completed render = CPU render submission through synchronous 1-pixel GPU readback; independent EXT_disjoint_timer_query_webgl2 GPU timing. No disjoint samples. Aggregate is an equally sampled seven-section comparison, not a duration-weighted whole-loop average.",
+  "aggregates": [
+    {
+      "build": "previous",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "completed": {
+        "mean": 6.402222221900546,
+        "p95": 11,
+        "p99": 12.399999976158142
+      },
+      "gpu": {
+        "mean": 4.937000936111111,
+        "p95": 9.270124,
+        "p99": 10.8335
+      }
+    },
+    {
+      "build": "previous",
+      "resolution": [
+        2560,
+        1440
+      ],
+      "completed": {
+        "mean": 7.588690476190476,
+        "p95": 12.299999952316284,
+        "p99": 13.800000071525574
+      },
+      "gpu": {
+        "mean": 5.826470269444444,
+        "p95": 10.083958,
+        "p99": 11.305916
+      }
+    },
+    {
+      "build": "unified",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "completed": {
+        "mean": 6.1559126967002475,
+        "p95": 7.5,
+        "p99": 8.700000047683716
+      },
+      "gpu": {
+        "mean": 4.039030605158731,
+        "p95": 5.281958,
+        "p99": 5.971124
+      }
+    },
+    {
+      "build": "unified",
+      "resolution": [
+        2560,
+        1440
+      ],
+      "completed": {
+        "mean": 6.516388888680746,
+        "p95": 9.299999952316284,
+        "p99": 10.5
+      },
+      "gpu": {
+        "mean": 4.304107753174604,
+        "p95": 6.646999,
+        "p99": 7.932958
+      }
+    }
+  ],
+  "sections": [
+    {
+      "build": "previous",
+      "section": "tower",
+      "start": 12,
+      "seconds": 8,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 5.060833332604832,
+        "p95": 10.699999928474426,
+        "p99": 12.100000023841858,
+        "max": 13.700000047683716
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 3.2041844500000005,
+        "p95": 8.41975,
+        "p99": 10.949333,
+        "max": 11.839624
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66611111111111,
+        "p95": 16.700000000000728,
+        "p99": 16.80000000000109,
+        "max": 16.80000000000109
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "tower-exit",
+      "start": 98,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.472777775261137,
+        "p95": 11,
+        "p99": 11.899999976158142,
+        "max": 12.100000023841858
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.693496597222222,
+        "p95": 9.004375,
+        "p99": 10.191916,
+        "max": 10.86375
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66611111111111,
+        "p95": 16.700000000000728,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "long-hall",
+      "start": 128,
+      "seconds": 70,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 5.901388891206848,
+        "p95": 9.700000047683716,
+        "p99": 11.399999976158142,
+        "max": 12.800000071525574
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.476113019444442,
+        "p95": 8.306875,
+        "p99": 9.9025,
+        "max": 11.478083
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66611111111111,
+        "p95": 16.700000000000728,
+        "p99": 16.799999999999272,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "onward",
+      "start": 248,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.783333331015375,
+        "p95": 11,
+        "p99": 12.299999952316284,
+        "max": 12.899999976158142
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 5.658750061111111,
+        "p95": 9.522625,
+        "p99": 10.692833,
+        "max": 12.010416
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.6661111111111,
+        "p95": 16.700000000004366,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "stepped-hall",
+      "start": 306,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.664444444576899,
+        "p95": 10.600000023841858,
+        "p99": 12.799999952316284,
+        "max": 13.5
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 5.34293006666667,
+        "p95": 9.232499,
+        "p99": 10.869625,
+        "max": 12.009666
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.700000000004366,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "return",
+      "start": 449,
+      "seconds": 32,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 7.589722221096356,
+        "p95": 11.899999976158142,
+        "p99": 13.699999928474426,
+        "max": 14.200000047683716
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 5.998803894444444,
+        "p95": 9.992083,
+        "p99": 11.395249,
+        "max": 13.156124
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.6661111111111,
+        "p95": 16.700000000004366,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "seam",
+      "start": 506.4411725213754,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.343055557542377,
+        "p95": 9.300000071525574,
+        "p99": 13.900000095367432,
+        "max": 15.200000047683716
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 5.184728463888889,
+        "p95": 8.400625,
+        "p99": 12.163958,
+        "max": 14.229208
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333346,
+        "p95": 16.799999999995634,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "tower",
+      "start": 12,
+      "seconds": 8,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 5.819722221295039,
+        "p95": 11.200000047683716,
+        "p99": 14.5,
+        "max": 16.700000047683716
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.25589669722222,
+        "p95": 7.193999,
+        "p99": 13.41625,
+        "max": 14.721208
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "tower-exit",
+      "start": 98,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 7.440277782744832,
+        "p95": 11.800000071525574,
+        "p99": 12.700000047683716,
+        "max": 21.699999928474426
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 5.8674990083333345,
+        "p95": 10.393875,
+        "p99": 11.701958,
+        "max": 20.064249
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.79999999998836,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "long-hall",
+      "start": 128,
+      "seconds": 70,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 7.454166665673256,
+        "p95": 10,
+        "p99": 12.299999952316284,
+        "max": 12.799999952316284
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 5.915105630555556,
+        "p95": 7.961499,
+        "p99": 10.082249,
+        "max": 11.068333
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "onward",
+      "start": 248,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 9.552777777777777,
+        "p95": 12.799999952316284,
+        "p99": 13.899999976158142,
+        "max": 14.100000023841858
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 7.608743819444445,
+        "p95": 10.482458,
+        "p99": 11.626083,
+        "max": 12.710374
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.79999999998836,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "stepped-hall",
+      "start": 306,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 8.227222218447261,
+        "p95": 10.799999952316284,
+        "p99": 12.100000023841858,
+        "max": 16.199999928474426
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 6.231625197222221,
+        "p95": 8.40025,
+        "p99": 10.314416,
+        "max": 13.960166
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "return",
+      "start": 449,
+      "seconds": 32,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 9.018611113561525,
+        "p95": 13.700000047683716,
+        "p99": 14.300000071525574,
+        "max": 17.5
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 6.900263511111108,
+        "p95": 10.863291,
+        "p99": 11.466291,
+        "max": 15.065416
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333367,
+        "p95": 16.79999999998836,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "previous",
+      "section": "seam",
+      "start": 506.4411725213754,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 5.608055553833643,
+        "p95": 8.699999928474426,
+        "p99": 9.100000023841858,
+        "max": 11.399999976158142
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.006158022222225,
+        "p95": 6.077875,
+        "p99": 8.043625,
+        "max": 9.010708
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "tower",
+      "start": 12,
+      "seconds": 8,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.408055551515686,
+        "p95": 7,
+        "p99": 7.299999952316284,
+        "max": 8.100000023841858
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.279841158333334,
+        "p95": 4.533916,
+        "p99": 4.677708,
+        "max": 5.646416
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66611111111111,
+        "p95": 16.700000000000728,
+        "p99": 16.800000000000182,
+        "max": 16.80000000000109
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "tower-exit",
+      "start": 98,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.08777777519491,
+        "p95": 6.700000047683716,
+        "p99": 7.100000023841858,
+        "max": 15.399999976158142
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.054125905555555,
+        "p95": 4.41425,
+        "p99": 4.502541,
+        "max": 8.643875
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66583333333333,
+        "p95": 16.700000000000728,
+        "p99": 16.80000000000109,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "long-hall",
+      "start": 128,
+      "seconds": 70,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.268611106938786,
+        "p95": 6.900000095367432,
+        "p99": 7.599999904632568,
+        "max": 10
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.05278030277778,
+        "p95": 4.663958,
+        "p99": 5.152708,
+        "max": 5.194375
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66611111111111,
+        "p95": 16.700000000000728,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "onward",
+      "start": 248,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 5.502500001589457,
+        "p95": 8.199999928474426,
+        "p99": 9.300000071525574,
+        "max": 9.900000095367432
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 3.398822177777779,
+        "p95": 5.565374,
+        "p99": 6.725333,
+        "max": 7.117958
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.799999999995634,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "stepped-hall",
+      "start": 306,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.2788888841867445,
+        "p95": 7.199999928474426,
+        "p99": 8.299999952316284,
+        "max": 11
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.2695821583333355,
+        "p95": 5.578125,
+        "p99": 6.013083,
+        "max": 8.568249
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.799999999995634,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "return",
+      "start": 449,
+      "seconds": 32,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.4324999988079075,
+        "p95": 7.899999976158142,
+        "p99": 9,
+        "max": 9.299999952316284
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.298199008333331,
+        "p95": 5.38125,
+        "p99": 6.467874,
+        "max": 6.786124
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.799999999995634,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "seam",
+      "start": 506.4411725213754,
+      "seconds": 16,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.1130555586682425,
+        "p95": 7.199999928474426,
+        "p99": 8.699999928474426,
+        "max": 10.100000023841858
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 3.9198635250000007,
+        "p95": 4.6815,
+        "p99": 5.859875,
+        "max": 7.387166
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.799999999995634,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "tower",
+      "start": 12,
+      "seconds": 8,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.158611110846201,
+        "p95": 9,
+        "p99": 9.899999976158142,
+        "max": 11
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 3.9826408111111133,
+        "p95": 6.326625,
+        "p99": 7.802875,
+        "max": 8.443249
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "tower-exit",
+      "start": 98,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.654444447159767,
+        "p95": 8.800000071525574,
+        "p99": 9.899999976158142,
+        "max": 12.199999928474426
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.364957441666667,
+        "p95": 6.086041,
+        "p99": 7.047458,
+        "max": 9.149749
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "long-hall",
+      "start": 128,
+      "seconds": 70,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.357222217652533,
+        "p95": 8.899999976158142,
+        "p99": 9.799999952316284,
+        "max": 14.5
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.08426650555556,
+        "p95": 6.065083,
+        "p99": 7.13925,
+        "max": 7.331124
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.79999999998836,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "onward",
+      "start": 248,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.641111114621163,
+        "p95": 9.299999952316284,
+        "p99": 9.800000071525574,
+        "max": 11.200000047683716
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.434879536111112,
+        "p95": 6.652749,
+        "p99": 7.932958,
+        "max": 8.538999
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.80000000000291,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "stepped-hall",
+      "start": 306,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.203055557277468,
+        "p95": 8.799999952316284,
+        "p99": 9.199999928474426,
+        "max": 10.5
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.148689413888892,
+        "p95": 6.12775,
+        "p99": 7.161125,
+        "max": 8.202041
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.665833333333325,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "return",
+      "start": 449,
+      "seconds": 32,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 7.187777776850594,
+        "p95": 10.399999976158142,
+        "p99": 11.800000071525574,
+        "max": 12.200000047683716
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.84803653888889,
+        "p95": 7.461916,
+        "p99": 9.328125,
+        "max": 10.017374
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.666111111111118,
+        "p95": 16.70000000001164,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    },
+    {
+      "build": "unified",
+      "section": "seam",
+      "start": 506.4411725213754,
+      "seconds": 16,
+      "viewport": [
+        2560,
+        1440
+      ],
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "warmupFrames": 180,
+      "frames": 360,
+      "completed": {
+        "samples": 360,
+        "mean": 6.412499996357494,
+        "p95": 9.100000023841858,
+        "p99": 10.5,
+        "max": 11.5
+      },
+      "gpu": {
+        "samples": 360,
+        "mean": 4.265284025000001,
+        "p95": 6.48625,
+        "p99": 8.1365,
+        "max": 9.198
+      },
+      "raf": {
+        "samples": 360,
+        "mean": 16.66638888888887,
+        "p95": 16.80000000000291,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291
+      },
+      "disjoint": 0,
+      "gpuTimer": true,
+      "device": {
+        "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+        "antialias": true
+      }
+    }
+  ]
+}

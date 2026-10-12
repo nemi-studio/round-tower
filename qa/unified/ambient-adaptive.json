@@ -1,0 +1,43 @@
+{
+  "changes": [
+    {
+      "at": 3665.4,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "css": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "at": 22931.3,
+      "buffer": [
+        1632,
+        918
+      ],
+      "css": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "at": 40230.6,
+      "buffer": [
+        1536,
+        864
+      ],
+      "css": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "finalBuffer": [
+    1536,
+    864
+  ],
+  "canvasCount": 1,
+  "kind": "Synthetic 18ms completion-delay controller test only; not a lower-performance physical-GPU qualification"
+}
