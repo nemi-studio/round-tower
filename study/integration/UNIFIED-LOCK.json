@@ -1,8 +1,8 @@
 {
   "purpose": "Unified P1.5 review candidate; approved Tower assets and geometry are independently protected by their existing locks.",
   "files": {
-    "study/integration/assets/unified/connections-radiance.webp": "498b5415108034fb7f96dc85c047d9f29b519f14ef6cecbac06782b2417c1fa8",
-    "study/integration/assets/unified/hall-radiance.webp": "fd80a2f187a4115bb3595080fcc1f7ccd03176c883ed9a2c12d5b0c0f7464455",
+    "study/integration/assets/unified/connections-radiance.webp": "928ca4acad0e7b31f75e91dd7981269231e7a0407975eda563e8033d0c9f019d",
+    "study/integration/assets/unified/hall-radiance.webp": "b89acb36243e6c86a4e8d35cfdf3b3d766340fff7a3cc4ff6969ed7a46cd5825",
     "study/integration/assets/unified/manifest.json": "f3b9f208002159df78b3ebaca31d95edd714350705ab7bd431a77f2276d88051",
     "study/integration/assets/unified/owner10-mesh0-uv.f32": "64a1dd513239cca5562ab5d90454b4b2462438797f80ac9da604b240fbe9312c",
     "study/integration/assets/unified/owner10-mesh2-uv.f32": "87bba2c2c3ff7b777b1f3e634418234fe4241f404a115e5927591cda5ab92a5a",
@@ -20,8 +20,8 @@
     "study/integration/assets/unified/owner8-mesh0-uv.f32": "571014b3c203014eb5db2e90cd9fb60a61417bd2e9620421d6e585a2e5d92624",
     "study/integration/assets/unified/owner9-mesh0-uv.f32": "c8127d5982463f36e907d64624427555d16bd8a2e3b88aae71befdbe91ed70b1",
     "study/integration/assets/unified/owner9-mesh2-uv.f32": "697faec393c8ddeefeb9087979f085eb11a2c71578a49cb74df3849ef529cb03",
-    "study/integration/assets/unified/return-radiance.webp": "7af57d49adcd40c6c235dbd0817a2c92fae0b305f4f4e67fd6a53f987164ba21",
-    "study/integration/assets/unified/stepped-radiance.webp": "1629fd8697531e445c3d8260ca938592247cab620e8e4344738c0ffb1f62b501",
+    "study/integration/assets/unified/return-radiance.webp": "c8e572fa6ce1ada696ee18fdffe5c2bcf90ed183840091e31c6e063210a6fa53",
+    "study/integration/assets/unified/stepped-radiance.webp": "a83c48bae666b70218fb757c92a4c43b199d729f8d85a77e7b8122b8c7df857d",
     "study/integration/corridor.js": "aaeda096c4bc2ef78a42285a82d4c66c778f5a143547670bb26b4cf0a1d89715",
     "study/integration/physical-shaders.js": "d67067775968283b6da7d47239d9f3420ec586bed964a3fbd483c409e7d79bad",
     "study/integration/visibility.js": "3cf5433bf8122d9e0f306dcd4b0ce529cfc36680768baa2f02b22e5be5a3134b",

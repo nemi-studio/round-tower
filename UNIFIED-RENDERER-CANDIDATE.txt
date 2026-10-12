@@ -41,7 +41,10 @@ bump, material noise or albedo texture. New lightmaps use Cycles physical direct
 light and six diffuse bounces, fixed seed 3003, with fixed UV-space denoising.
 The hall bakes exclude inactive overlapping charts; their stray shadows must
 not remain after the visibility correction. Tower lighting files stay locked.
-New atlases use lossless storage, with decoded pixels checked against source.
+New atlases use lossless storage. Residual Monte Carlo bake mottling is
+removed within each UV surface island, preserving its average illumination
+and isolating neighboring islands. This is fixed lightmap processing, not
+screen-space filtering or material texture. Tower maps are untouched.
 
 Unchanged contracts
 518.4411725213754 s; pace .6906489701722577 units/s; one impossible join.
