@@ -15,6 +15,7 @@ export async function createLockedArtwork({signal, onFatal = () => {}} = {}) {
     disposed = true;
     canvas.removeEventListener('webglcontextlost', lost);
     antialias?.dispose();
+    scene.disposeVisibility?.();
     const seen = new Set(), release = item => {
       if (!item || seen.has(item)) return;
       seen.add(item); item.dispose?.();
@@ -28,6 +29,10 @@ export async function createLockedArtwork({signal, onFatal = () => {}} = {}) {
         }
       });
     }
+    for (const auxiliary of [scene.portalScene, scene.clearScene]) auxiliary?.traverse(object => {
+      release(object.geometry); for (const material of [object.material].flat().filter(Boolean)) release(material);
+    });
+    for (const owner of [scene.tower, ...scene.assembly.rooms, scene.opened, scene.range, scene.walk, scene.early, scene.collar, scene.threshold, scene.sharedStair]) release(owner.contours?.material);
     renderer.dispose(); renderer.forceContextLoss(); canvas.remove();
   };
   try {

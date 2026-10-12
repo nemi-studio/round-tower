@@ -33,7 +33,7 @@ if(candidate){
 edit('stage2-route/loop.js',s=>{
  s=replace(s,"document.body.prepend(canvas);",'');
  s=s.slice(0,s.indexOf('function frame(t,'));
- return s+'export const loop={renderAt,renderer,camera,range,walk,early,collar,assembly,tower,threshold,sharedStair,opened,info:PATH_INFO};\n';
+ return s+'export const loop={renderAt,renderer,camera,range,walk,early,collar,assembly,tower,threshold,sharedStair,opened,portalScene,clearScene,info:PATH_INFO};\n';
 });
 edit('stage2-craft/craft.js',s=>{
  s=replace(s,"await import('../stage2-route/loop.js');","import {loop} from '../stage2-route/loop.js';");
@@ -67,7 +67,7 @@ edit('public/runtime.js',s=>{
  return s;
 });
 fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');fs.cpSync('static','dist',{recursive:true});
-if(candidate)fs.cpSync(lightSource,'dist/assets/light-'+lightKey,{recursive:true});
+if(candidate)fs.cpSync(lightSource,'dist/assets/light-'+lightKey,{recursive:true,filter:p=>!p.includes('/hall/')&&!p.endsWith('/hall')&&!p.endsWith('/hall-reference.json')});
 const result=await build({entryPoints:['src/boot.js',...(candidate?['src/ambient/entry.js']:[])],define:{__TOWER_LIGHT_BASE__:JSON.stringify('/assets/light-'+lightKey+'/'),__TOWER_PARENT_ORIGINS__:JSON.stringify(parentOrigins),__TOWER_AMBIENT_START__:JSON.stringify(ambientConfig.startSeconds)},bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,loader:{'.woff2':'file'},assetNames:'fonts/[name]-[hash]',alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
 const entry=Object.keys(result.metafile.outputs).find(k=>result.metafile.outputs[k].entryPoint==='src/boot.js');
 const publicPath=p=>'/'+p.replace(/^dist\//,'');

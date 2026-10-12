@@ -2,12 +2,13 @@ import * as THREE from 'three';
 import {AdaptiveQuality,QUALITY_POLICY,statistics} from './quality.js';
 import {RenderMeter} from '../../artwork/public/meter.js';
 import {installAntialias} from './antialias.js';
-import {finishScene} from './materials.js';
+
 const params=new URLSearchParams(location.search),baseline=params.has('baseline'),setup=params.has('setup');
 await import(baseline?'../../artwork/stage2-final/renderer.js':'./runtime/stage2-final/renderer.js');
 const path=await import(baseline?'../../artwork/stage2-route/path.js':'./runtime/stage2-route/path.js');
 const seam=await import('../../artwork/stage2-seam/path.js');
-const {owners,surfaces,contours,physical,ownerId}=await finishScene(loop,{enabled:!baseline&&!setup,...(params.has('before')?{assetsBase:new URL('../../../work/p15-final/before-assets/',import.meta.url)}:{})});
+const {finishScene}=await import(params.has('previous')?'../../../work/renderer-unification/before-materials.js':'./materials.js');
+const {owners,surfaces,contours,physical,ownerId}=await finishScene(loop,{enabled:!baseline&&!setup,correctGeometry:!baseline,assetsBase:new URL('./assets/',import.meta.url),...(params.has('before')?{assetsBase:new URL('../../../work/p15-final/before-assets/',import.meta.url)}:{})});
 let ready=false,scale=1,width=1920,height=1080;
 const nativeSetSize=loop.renderer.setSize.bind(loop.renderer);
 loop.renderer.setSize=(w,h)=>nativeSetSize(Math.round(w*scale),Math.round(h*scale),false);

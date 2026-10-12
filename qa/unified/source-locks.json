@@ -1,0 +1,87 @@
+[
+  {
+    "file": "artwork/stage2-route/path.js",
+    "sha256": "f4e4e443fea55656485716be42eb02fcca27acb7668b2f73c4b0dfd47b09a88b",
+    "unchanged": true
+  },
+  {
+    "file": "artwork/stage2-seam/path.js",
+    "sha256": "2f7c5f399671a1479138b1f221f81d934c629bda273be9a1c66c47fa295b9fa0",
+    "unchanged": true
+  },
+  {
+    "file": "study/architecture.js",
+    "sha256": "2eae0970a676e7b76cdd8983157172a24c9ebfe0ed8cd855a3fe7841e2eb2820",
+    "unchanged": true
+  },
+  {
+    "file": "study/proposal.js",
+    "sha256": "c22cf0c9906cd1494ecd04bdecacef4d7a2f53134de515bdbd86833e3be09590",
+    "unchanged": true
+  },
+  {
+    "file": "study/circulation.js",
+    "sha256": "3bf65ec0543a6b444ef28afaaac7415de55bf9b07402a213de20805c97ea2036",
+    "unchanged": true
+  },
+  {
+    "file": "study/integration/tower.js",
+    "sha256": "984d3705f13ab18227eecf2a65a963bd21b4e5b362b6f3261d2b01f806f3d2b4",
+    "unchanged": true
+  },
+  {
+    "file": "study/integration/quality.js",
+    "sha256": "be602bbcccd0df054a39cd250effa47ecabb550b2a66364153c8b69bd9f1e24e",
+    "unchanged": true
+  },
+  {
+    "file": "study/integration/antialias.js",
+    "sha256": "004174797eee3d9cfc39df328bd3fcd1277537412e1d0f14504be9ba4edc9dbd",
+    "unchanged": true
+  },
+  {
+    "file": "src/ambient/adapter.js",
+    "sha256": "beb47be38449c91d290c7b9a6e557638124a5c12c3b034236032260f01770280",
+    "unchanged": true
+  },
+  {
+    "file": "src/ambient/entry.js",
+    "sha256": "1bc6895c9c9d83226c5883258fca437bcee8bf84b2bf84813af1787d3d998b49",
+    "unchanged": true
+  },
+  {
+    "file": "src/ambient/config.json",
+    "sha256": "33b0e67b0ad59670d3aa1c098281b94ecc1e3684a5b16153c6f411a04eab5d87",
+    "unchanged": true
+  },
+  {
+    "file": "src/ambient/webflow-embed.template.html",
+    "sha256": "64858792eba2aba22d92b452e66765be1d606bfa396631de89ff07f7f8d539b9",
+    "unchanged": true
+  },
+  {
+    "file": "scaffolds/ambient/clock.mjs",
+    "sha256": "03adc1bd43990731adef21b41732f657607e7ec526176604663ca73e2290e412",
+    "unchanged": true
+  },
+  {
+    "file": "scaffolds/ambient/shell.mjs",
+    "sha256": "d3ba1da68dd7c2e4d004e8ca77e874f932f646c447ccb0490c27390acab305e4",
+    "unchanged": true
+  },
+  {
+    "file": "src/boot.js",
+    "sha256": "ce9dcc3d912b63d486b4102c59999c4014c7b4ceb9803f3e141f7a98ae5c2a0e",
+    "unchanged": true
+  },
+  {
+    "file": "src/look.js",
+    "sha256": "ef83364226557cc97be37ad99cd2e4456dd26d76d6570a655138db32c050c280",
+    "unchanged": true
+  },
+  {
+    "file": "vercel.json",
+    "sha256": "18f9bd4eeee8cd0a15a12dda98438f6460c48b1c4efe9f8dd3e7608aad99682f",
+    "unchanged": true
+  }
+]

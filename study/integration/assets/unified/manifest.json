@@ -1,0 +1,139 @@
+{
+  "family": "P1.5 physical radiance",
+  "material": {
+    "base": 0.72,
+    "roughness": 0.88,
+    "specular": 0.15,
+    "hatch": false,
+    "outline": false,
+    "noise": false
+  },
+  "assignments": {
+    "owner4-mesh0": {
+      "image": "unified/hall-radiance.webp",
+      "uv": "unified/owner4-mesh0-uv.f32",
+      "vertices": 634512,
+      "positionHash": "333c504e7881c865a697202436d6a55cc72cc40a47250bf2942e71c6f1db6e91",
+      "group": "hall physical P1.5"
+    },
+    "owner4-mesh2": {
+      "image": "unified/hall-radiance.webp",
+      "uv": "unified/owner4-mesh2-uv.f32",
+      "vertices": 389376,
+      "positionHash": "51f422a58a3cbe90cd47acba4f3e659093a6dc67e0d25f6f8c160fd4d1a9b90f",
+      "group": "hall physical P1.5"
+    },
+    "owner7-mesh0": {
+      "image": "unified/stepped-radiance.webp",
+      "uv": "unified/owner7-mesh0-uv.f32",
+      "vertices": 515112,
+      "positionHash": "cd60290ef8827236144fd0f2f62dd756c513ed14405e12db9691f355e2612074",
+      "group": "stepped physical P1.5"
+    },
+    "owner7-mesh2": {
+      "image": "unified/stepped-radiance.webp",
+      "uv": "unified/owner7-mesh2-uv.f32",
+      "vertices": 183540,
+      "positionHash": "c4383010cf490bb142cd4198c4d7e4e42f5b5c864d83456d47ac31a3d2370d17",
+      "group": "stepped physical P1.5"
+    },
+    "owner10-mesh0": {
+      "image": "unified/return-radiance.webp",
+      "uv": "unified/owner10-mesh0-uv.f32",
+      "vertices": 17496,
+      "positionHash": "8085246721fa68fda89bb6af348a8212c124535d39d15d79696d116145a7368f",
+      "group": "return physical P1.5"
+    },
+    "owner10-mesh2": {
+      "image": "unified/return-radiance.webp",
+      "uv": "unified/owner10-mesh2-uv.f32",
+      "vertices": 8352,
+      "positionHash": "66574e6178d00ae65764f38c46bc54b216bc02989a6a107f5889aeac4d990b98",
+      "group": "return physical P1.5"
+    },
+    "owner11-mesh0": {
+      "image": "unified/return-radiance.webp",
+      "uv": "unified/owner11-mesh0-uv.f32",
+      "vertices": 9432,
+      "positionHash": "73e73d6514b2c3f9be65166c3621a1374252083a4ac59d5b40858e272a8cb620",
+      "group": "return physical P1.5"
+    },
+    "owner12-mesh0": {
+      "image": "unified/return-radiance.webp",
+      "uv": "unified/owner12-mesh0-uv.f32",
+      "vertices": 3600,
+      "positionHash": "41e94ae14e5358bd73bbdc46f31d3073520c1bed83ed8bef685c1c5d4768f43a",
+      "group": "return physical P1.5"
+    },
+    "owner13-mesh0": {
+      "image": "unified/return-radiance.webp",
+      "uv": "unified/owner13-mesh0-uv.f32",
+      "vertices": 840,
+      "positionHash": "021fa6a0fa3a5316d8d00fb50290baf986f8f9c94e066dd51c9e5bc6699157c4",
+      "group": "return physical P1.5"
+    },
+    "owner9-mesh2": {
+      "image": "unified/return-radiance.webp",
+      "uv": "unified/owner9-mesh2-uv.f32",
+      "vertices": 144,
+      "positionHash": "4e83ef20ece77e3934b5104fcc9c41ebf4f23202d7584e65d00d759e19c93f34",
+      "group": "return physical P1.5"
+    },
+    "owner2-mesh0": {
+      "image": "unified/connections-radiance.webp",
+      "uv": "unified/owner2-mesh0-uv.f32",
+      "vertices": 144,
+      "positionHash": "21c503a53003dd961f4e2eec7a07f5cad3f1d9ab8f1db055be8102912ac17817",
+      "group": "connections physical P1.5"
+    },
+    "owner3-mesh0": {
+      "image": "unified/connections-radiance.webp",
+      "uv": "unified/owner3-mesh0-uv.f32",
+      "vertices": 1764,
+      "positionHash": "bc48c3276991caf6fce8f533f73723b76d7ae07493930e4d82bdd5228da75432",
+      "group": "connections physical P1.5"
+    },
+    "owner5-mesh0": {
+      "image": "unified/connections-radiance.webp",
+      "uv": "unified/owner5-mesh0-uv.f32",
+      "vertices": 360,
+      "positionHash": "092bfc8ae87cfd849e001567fd15a845feaef38dd88456755455584702f0991e",
+      "group": "connections physical P1.5"
+    },
+    "owner6-mesh0": {
+      "image": "unified/connections-radiance.webp",
+      "uv": "unified/owner6-mesh0-uv.f32",
+      "vertices": 468,
+      "positionHash": "14969d80c3d6bebb5eb84e0d9c835ac2e02cf0eeb6b01ab88da9305a6597eb27",
+      "group": "connections physical P1.5"
+    },
+    "owner8-mesh0": {
+      "image": "unified/connections-radiance.webp",
+      "uv": "unified/owner8-mesh0-uv.f32",
+      "vertices": 144,
+      "positionHash": "2589b0012e2c26c1931fbf351917f0676ede21f907fedd3133de0a81c0673944",
+      "group": "connections physical P1.5"
+    },
+    "owner9-mesh0": {
+      "image": "unified/stepped-radiance.webp",
+      "uv": "unified/owner9-mesh0-uv.f32",
+      "vertices": 515076,
+      "positionHash": "c9a6cd0460608511aeed2f130b2ef149fd5ee4a4fb3c223c76b9a73062b6df37",
+      "group": "stepped physical P1.5"
+    },
+    "owner9-mesh4": {
+      "image": "unified/stepped-radiance.webp",
+      "uv": "unified/owner7-mesh2-uv.f32",
+      "vertices": 183540,
+      "positionHash": "c4383010cf490bb142cd4198c4d7e4e42f5b5c864d83456d47ac31a3d2370d17",
+      "group": "stepped physical P1.5"
+    },
+    "owner14-mesh0": {
+      "image": "tower/connectors-filtered.png",
+      "uv": "tower/threshold-uv.f32",
+      "vertices": 1860,
+      "positionHash": "7c9ced205ffd2d14ce04754e385f17aa32e3995f4968f8fd5798507372c3ca12",
+      "group": "locked Tower-side physical threshold"
+    }
+  }
+}

@@ -17,5 +17,5 @@ assert.ok(css.includes('#world { pointer-events: auto;'));assert.ok(css.includes
 assert.ok(boot.includes("if(!loading)loading=import('./live.js')"));
 const installed=JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.resolve('@nemi/ui'))),'../package.json')));assert.equal(Object.keys(installed.dependencies||{}).length,0);
 const meta=JSON.parse(fs.readFileSync('.generated/build-meta.json'));const entry=Object.values(meta.outputs).find(x=>x.entryPoint==='src/boot.js');assert.ok(entry.cssBundle);assert.ok(!Object.keys(entry.inputs).some(x=>x.startsWith('.generated/')));
-assert.deepEqual(JSON.parse(fs.readFileSync('vercel.json')).rewrites,[{source:'/passage',destination:'/index.html'}]);
+assert.deepEqual(JSON.parse(fs.readFileSync('vercel.json')).rewrites,[{source:'/passage',destination:'/index.html'},{source:'/ambient',destination:'/ambient/index.html'}]);
 console.log('Shared package exports, pinned install, lazy renderer boundary and CSS isolation pass.');

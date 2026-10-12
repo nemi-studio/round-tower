@@ -1,0 +1,512 @@
+{
+  "duration": 518.4411725213754,
+  "exactStateEqual": true,
+  "zero": {
+    "phase": 0,
+    "position": [
+      13.8401106406498,
+      16,
+      30.177662889206186
+    ],
+    "quaternion": [
+      -0.015345327968204444,
+      0.282247656158734,
+      0.0045153729923503305,
+      0.9592082114479573
+    ],
+    "world": [
+      0.8406317439992821,
+      -1.734723475976807e-18,
+      -0.5416071186577273,
+      0,
+      -0.01732473140805109,
+      0.9994882646325763,
+      -0.026889822301380747,
+      0,
+      0.5413299591398618,
+      0.03198763607647406,
+      0.8402015630048987,
+      0,
+      13.8401106406498,
+      16,
+      30.177662889206186,
+      1
+    ],
+    "projection": [
+      0.9549355046209254,
+      0,
+      0,
+      0,
+      0,
+      1.6976631193260894,
+      0,
+      0,
+      0,
+      0,
+      -1.0010375750389089,
+      -1,
+      0,
+      0,
+      -0.2801452605054473,
+      0
+    ],
+    "fov": 61,
+    "near": 0.14,
+    "far": 270,
+    "geometry": "approved-round2",
+    "material": "P1.5-fixed-tower-light",
+    "deterministic": {
+      "temporalHistory": null,
+      "materialTime": null,
+      "randomSeed": null
+    },
+    "boundary": {
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  },
+  "end": {
+    "phase": 0,
+    "position": [
+      13.8401106406498,
+      16,
+      30.177662889206186
+    ],
+    "quaternion": [
+      -0.015345327968204444,
+      0.282247656158734,
+      0.0045153729923503305,
+      0.9592082114479573
+    ],
+    "world": [
+      0.8406317439992821,
+      -1.734723475976807e-18,
+      -0.5416071186577273,
+      0,
+      -0.01732473140805109,
+      0.9994882646325763,
+      -0.026889822301380747,
+      0,
+      0.5413299591398618,
+      0.03198763607647406,
+      0.8402015630048987,
+      0,
+      13.8401106406498,
+      16,
+      30.177662889206186,
+      1
+    ],
+    "projection": [
+      0.9549355046209254,
+      0,
+      0,
+      0,
+      0,
+      1.6976631193260894,
+      0,
+      0,
+      0,
+      0,
+      -1.0010375750389089,
+      -1,
+      0,
+      0,
+      -0.2801452605054473,
+      0
+    ],
+    "fov": 61,
+    "near": 0.14,
+    "far": 270,
+    "geometry": "approved-round2",
+    "material": "P1.5-fixed-tower-light",
+    "deterministic": {
+      "temporalHistory": null,
+      "materialTime": null,
+      "randomSeed": null
+    },
+    "boundary": {
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  },
+  "velocityBefore": [
+    0.6035535344395271,
+    -0.18999999994662176,
+    -0.2768016092247194
+  ],
+  "velocityAfter": [
+    0.6035529809800266,
+    -0.18999999999991246,
+    -0.27680281633024606
+  ],
+  "velocityMaximumError": 0.0000012071055266460462,
+  "angularBefore": [
+    -1.0408340855862577e-13,
+    0.0199999999977129,
+    3.469446951954192e-14
+  ],
+  "angularAfter": [
+    7.37257477290266e-14,
+    0.019999999999934702,
+    -1.7347234759770958e-14
+  ],
+  "boundary": {
+    "incomingCanonical": {
+      "phase": 0,
+      "position": [
+        13.8401106406498,
+        16,
+        30.177662889206186
+      ],
+      "quaternion": [
+        -0.015345327968204444,
+        0.282247656158734,
+        0.0045153729923503305,
+        0.9592082114479573
+      ],
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ],
+      "fov": 61,
+      "near": 0.14,
+      "far": 270,
+      "aspect": 1.7777777777777777,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "markCoordinates": "canonical object/world coordinates",
+      "marks": {
+        "markDensity": 1,
+        "strokeWeight": 1,
+        "maxInkDensity": 0.82,
+        "distanceRetention": 1.55
+      },
+      "randomSeed": null,
+      "temporalHistory": null,
+      "materialTime": null,
+      "visibleArchitecture": "frozen tower; source returns outside the boundary frustum",
+      "renderer": {
+        "pixelRatio": 1,
+        "antialias": true,
+        "toneMapping": "NoToneMapping",
+        "output": "srgb"
+      }
+    },
+    "outgoingCanonical": {
+      "phase": 0,
+      "position": [
+        13.8401106406498,
+        16,
+        30.177662889206186
+      ],
+      "quaternion": [
+        -0.015345327968204444,
+        0.282247656158734,
+        0.0045153729923503305,
+        0.9592082114479573
+      ],
+      "velocity": [
+        0.6035532577841237,
+        -0.19,
+        -0.27680221281299594
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ],
+      "fov": 61,
+      "near": 0.14,
+      "far": 270,
+      "aspect": 1.7777777777777777,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "markCoordinates": "canonical object/world coordinates",
+      "marks": {
+        "markDensity": 1,
+        "strokeWeight": 1,
+        "maxInkDensity": 0.82,
+        "distanceRetention": 1.55
+      },
+      "randomSeed": null,
+      "temporalHistory": null,
+      "materialTime": null,
+      "visibleArchitecture": "frozen tower; source returns outside the boundary frustum",
+      "renderer": {
+        "pixelRatio": 1,
+        "antialias": true,
+        "toneMapping": "NoToneMapping",
+        "output": "srgb"
+      }
+    },
+    "incomingSource": {
+      "position": [
+        -103.99999999999999,
+        33.9,
+        70
+      ],
+      "quaternion": [
+        -0.001137526566116989,
+        -0.9973405912994283,
+        -0.015955366402034845,
+        0.07110469226988356
+      ],
+      "velocity": [
+        -0.6639999999999998,
+        -0.19,
+        0
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    },
+    "rawTransport": {
+      "position": [
+        13.840110640649797,
+        16,
+        30.177662889206204
+      ],
+      "quaternion": [
+        -0.015345327968204443,
+        0.282247656158734,
+        0.00451537299235033,
+        0.9592082114479573
+      ],
+      "velocity": [
+        0.6035532577841233,
+        -0.19,
+        -0.27680221281299583
+      ],
+      "angularVelocity": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  },
+  "visibility": {
+    "departureEnds": 108.15806215300583,
+    "aperturePlane": [
+      -0.4168708026409149,
+      0,
+      -0.9089657664299011,
+      29.199997513563176
+    ],
+    "joinCount": 1
+  },
+  "columns": {
+    "columns": [
+      [
+        -21,
+        0,
+        14
+      ],
+      [
+        21,
+        0,
+        14
+      ]
+    ],
+    "removed": [
+      {
+        "vertices": 635280,
+        "start": 500244,
+        "count": 768,
+        "sha": "ce5ff1e3cc1fac30ec60268e930ada26072a579e23d88bddced97ad965a27434",
+        "label": "two crossing shafts",
+        "remaining": 634512
+      },
+      {
+        "vertices": 393816,
+        "start": 374616,
+        "count": 4440,
+        "sha": "12114bba68e2c9165cc8b3c4b69a178f3bef5c9b644a6c988f4b23e5a2d488de",
+        "label": "their bases and capitals",
+        "remaining": 389376
+      }
+    ]
+  },
+  "inventory": {
+    "family": "P1.5 physical radiance",
+    "architecturalAssignments": [
+      {
+        "id": "owner0-mesh0",
+        "owner": "canonical-tower",
+        "vertices": 686064,
+        "lighting": "revised-tower"
+      },
+      {
+        "id": "owner1-mesh0",
+        "owner": "tower",
+        "vertices": 686028,
+        "lighting": "revised-tower"
+      },
+      {
+        "id": "owner15-mesh0",
+        "owner": "shared-stair",
+        "vertices": 8070,
+        "lighting": "revised-tower"
+      },
+      {
+        "id": "owner2-mesh0",
+        "owner": "exit",
+        "vertices": 144,
+        "lighting": "connections physical P1.5"
+      },
+      {
+        "id": "owner3-mesh0",
+        "owner": "approach",
+        "vertices": 1764,
+        "lighting": "connections physical P1.5"
+      },
+      {
+        "id": "owner4-mesh0",
+        "owner": "2A",
+        "vertices": 634512,
+        "lighting": "hall physical P1.5"
+      },
+      {
+        "id": "owner4-mesh2",
+        "owner": "2A",
+        "vertices": 389376,
+        "lighting": "hall physical P1.5"
+      },
+      {
+        "id": "owner5-mesh0",
+        "owner": "entry2",
+        "vertices": 360,
+        "lighting": "connections physical P1.5"
+      },
+      {
+        "id": "owner6-mesh0",
+        "owner": "join",
+        "vertices": 468,
+        "lighting": "connections physical P1.5"
+      },
+      {
+        "id": "owner7-mesh0",
+        "owner": "3B",
+        "vertices": 515112,
+        "lighting": "stepped physical P1.5"
+      },
+      {
+        "id": "owner7-mesh2",
+        "owner": "3B",
+        "vertices": 183540,
+        "lighting": "stepped physical P1.5"
+      },
+      {
+        "id": "owner8-mesh0",
+        "owner": "entry3",
+        "vertices": 144,
+        "lighting": "connections physical P1.5"
+      },
+      {
+        "id": "owner9-mesh0",
+        "owner": "opened-3B",
+        "vertices": 515076,
+        "lighting": "stepped physical P1.5"
+      },
+      {
+        "id": "owner9-mesh2",
+        "owner": "opened-3B",
+        "vertices": 144,
+        "lighting": "return physical P1.5"
+      },
+      {
+        "id": "owner9-mesh4",
+        "owner": "opened-3B",
+        "vertices": 183540,
+        "lighting": "stepped physical P1.5"
+      },
+      {
+        "id": "owner10-mesh0",
+        "owner": "return",
+        "vertices": 17496,
+        "lighting": "return physical P1.5"
+      },
+      {
+        "id": "owner10-mesh2",
+        "owner": "return",
+        "vertices": 8352,
+        "lighting": "return physical P1.5"
+      },
+      {
+        "id": "owner11-mesh0",
+        "owner": "walk",
+        "vertices": 9432,
+        "lighting": "return physical P1.5"
+      },
+      {
+        "id": "owner12-mesh0",
+        "owner": "early",
+        "vertices": 3600,
+        "lighting": "return physical P1.5"
+      },
+      {
+        "id": "owner13-mesh0",
+        "owner": "collar",
+        "vertices": 840,
+        "lighting": "return physical P1.5"
+      },
+      {
+        "id": "owner14-mesh0",
+        "owner": "threshold",
+        "vertices": 1860,
+        "lighting": "locked Tower-side physical threshold"
+      }
+    ],
+    "detachedContours": [
+      "owner0-mesh1",
+      "owner1-mesh1",
+      "owner2-mesh1",
+      "owner3-mesh1",
+      "owner4-mesh1",
+      "owner4-mesh3",
+      "owner5-mesh1",
+      "owner6-mesh1",
+      "owner7-mesh1",
+      "owner7-mesh3",
+      "owner8-mesh1",
+      "owner9-mesh1",
+      "owner9-mesh3",
+      "owner9-mesh5",
+      "owner10-mesh1",
+      "owner10-mesh3",
+      "owner11-mesh1",
+      "owner12-mesh1",
+      "owner13-mesh1",
+      "owner14-mesh1",
+      "owner15-mesh1"
+    ],
+    "legacyAssignments": 0
+  }
+}

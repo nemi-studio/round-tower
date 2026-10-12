@@ -1,0 +1,53 @@
+NEMI RESEARCH 003 — unified P1.5 renderer candidate
+
+Review only. Do not promote this branch or either preview without approval.
+The public production branch and tower.nemi.studio are not changed.
+
+Canonical integration
+Both standalone and ambient shells import src/artwork/locked.js. That factory
+constructs the locked route, applies study/integration/materials.js, and installs
+the unchanged spatial antialiasing. Ambient has no separate visual finish.
+
+Geometry exception
+Only the two Long Hall crossing supports at local (-21,0,14) and (21,0,14)
+are removed, together with their own bases/capitals. corridor.js checks the
+original batch hashes and copies every remaining corner without modification.
+The floor, crossing fascia and ceiling were already continuous behind them.
+No replacement structures or camera adjustments are introduced.
+
+Materials
+All 21 architectural batches receive P1.5 fixed physical illumination. Every
+assignment is explicit and position-hash validated; there is no material
+fallback. Opened/closed 3B geometry shares the same corner lightmap samples.
+All 21 contour batches are detached and their GPU resources disposed.
+The physical shaders contain no stroke, hatch, crosshatch, joint-line, noise,
+outline or derivative-based tonal code. The Tower's approved broad value
+calibration and existing physical maps are retained exactly.
+
+Visibility corrections discovered by full-loop QA
+1. The departure Tower chart previously remained active inside the later halls,
+   exposing the backs of its deeper chambers as dark slabs. It now stops at the
+   existing 2A threshold (108.15806215300583 s), after it is fully concealed.
+   The threshold frame is pixel-identical with and without that departure draw.
+2. The existing destination aperture now clips destination geometry to the far
+   side of its existing plane during the stencil draw. This prevents near-side
+   Tower geometry intruding through the opening during the Return Range.
+   No new aperture, transform, teleport, timing or camera clipping distance is
+   introduced. Canonical Tower and the final matched approach remain unchanged.
+
+Lighting
+The pale matte material uses base .72, roughness .88 and specular .15, with no
+bump, material noise or albedo texture. New lightmaps use Cycles physical direct
+light and six diffuse bounces, fixed seed 3003, with fixed UV-space denoising.
+The hall bakes exclude inactive overlapping charts; their stray shadows must
+not remain after the visibility correction. Tower lighting files stay locked.
+New atlases use lossless storage, with decoded pixels checked against source.
+
+Unchanged contracts
+518.4411725213754 s; pace .6906489701722577 units/s; one impossible join.
+Tower architecture, route source, seam transform, camera, UI, mobile fallback,
+adaptive policy, antialiasing, and ambient loading/visibility/clock scaffold.
+Lowest retained live quality tier remains .80 (tiers 1.00/.85/.80).
+
+Validation evidence and review media are assembled separately in
+outputs/renderer-unification and work/renderer-unification.

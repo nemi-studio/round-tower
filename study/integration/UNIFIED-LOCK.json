@@ -1,0 +1,30 @@
+{
+  "purpose": "Unified P1.5 review candidate; approved Tower assets and geometry are independently protected by their existing locks.",
+  "files": {
+    "study/integration/assets/unified/connections-radiance.webp": "498b5415108034fb7f96dc85c047d9f29b519f14ef6cecbac06782b2417c1fa8",
+    "study/integration/assets/unified/hall-radiance.webp": "fd80a2f187a4115bb3595080fcc1f7ccd03176c883ed9a2c12d5b0c0f7464455",
+    "study/integration/assets/unified/manifest.json": "f3b9f208002159df78b3ebaca31d95edd714350705ab7bd431a77f2276d88051",
+    "study/integration/assets/unified/owner10-mesh0-uv.f32": "64a1dd513239cca5562ab5d90454b4b2462438797f80ac9da604b240fbe9312c",
+    "study/integration/assets/unified/owner10-mesh2-uv.f32": "87bba2c2c3ff7b777b1f3e634418234fe4241f404a115e5927591cda5ab92a5a",
+    "study/integration/assets/unified/owner11-mesh0-uv.f32": "23527691b7cec4dc2de6874a62d21cc7bc5f4340f491c8da0e5735df1b215c98",
+    "study/integration/assets/unified/owner12-mesh0-uv.f32": "c454923a9bcbf4d175878b943793b40f4cec5014bc20a37a1a6e18bcd51d61a4",
+    "study/integration/assets/unified/owner13-mesh0-uv.f32": "11700465f2021015a1a1bf8f8aabffbcbe5f45b5561f51ae7a938517d0234150",
+    "study/integration/assets/unified/owner2-mesh0-uv.f32": "6c1ff5bd09e3bd7a1871383274c9758322d56e126b59b7141dc589bb83a8cfed",
+    "study/integration/assets/unified/owner3-mesh0-uv.f32": "90457e3f1cbdca7369b8e3c09b231fdf2724b87b2a9530205a7c615ff9f3676f",
+    "study/integration/assets/unified/owner4-mesh0-uv.f32": "dcb7a059e9e95c1a806952d59a338cb2ffac3baa2053fadcffc9f2dab3783321",
+    "study/integration/assets/unified/owner4-mesh2-uv.f32": "2c7e24296bdc6d2a3976aa972648273e0740fae6d1b6b8d8fd0d85a7d9a713f0",
+    "study/integration/assets/unified/owner5-mesh0-uv.f32": "fd434a7fa0c50127bacdb7b744505c17e3d79608a505dcdc730e6a1ed2950874",
+    "study/integration/assets/unified/owner6-mesh0-uv.f32": "49e7f763669a0d7daf7640910e33379b6cf9f2447d5799304e8a77e17b6534c2",
+    "study/integration/assets/unified/owner7-mesh0-uv.f32": "4de3baf50d2c51bb64e0b2640578feccc8ab3044a8373e7a971e1397c953a8ec",
+    "study/integration/assets/unified/owner7-mesh2-uv.f32": "76d72ba838bcd69549333a4fa9b9701ac4bf6fae46f087b696f78bccdfe957b6",
+    "study/integration/assets/unified/owner8-mesh0-uv.f32": "571014b3c203014eb5db2e90cd9fb60a61417bd2e9620421d6e585a2e5d92624",
+    "study/integration/assets/unified/owner9-mesh0-uv.f32": "c8127d5982463f36e907d64624427555d16bd8a2e3b88aae71befdbe91ed70b1",
+    "study/integration/assets/unified/owner9-mesh2-uv.f32": "697faec393c8ddeefeb9087979f085eb11a2c71578a49cb74df3849ef529cb03",
+    "study/integration/assets/unified/return-radiance.webp": "7af57d49adcd40c6c235dbd0817a2c92fae0b305f4f4e67fd6a53f987164ba21",
+    "study/integration/assets/unified/stepped-radiance.webp": "1629fd8697531e445c3d8260ca938592247cab620e8e4344738c0ffb1f62b501",
+    "study/integration/corridor.js": "aaeda096c4bc2ef78a42285a82d4c66c778f5a143547670bb26b4cf0a1d89715",
+    "study/integration/physical-shaders.js": "d67067775968283b6da7d47239d9f3420ec586bed964a3fbd483c409e7d79bad",
+    "study/integration/visibility.js": "3cf5433bf8122d9e0f306dcd4b0ce529cfc36680768baa2f02b22e5be5a3134b",
+    "study/integration/materials.js": "741f3de713072cc681f710b03ea1c74e0a61f147b4a2dcfccb8be3e176277b6c"
+  }
+}
