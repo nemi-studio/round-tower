@@ -1,0 +1,2 @@
+from pathlib import Path
+script=Path('work/visual-remediation/geometry.py').read_text();exec(script.split('# Preserve source IDs')[0]);existing=json.load(open(O/'scene.json'));H=clean(combine(['owner3-mesh0','owner4-mesh0','owner4-mesh2'],['owner5-mesh0','hall-side-relief','hall-connector']),'long-hall');r=save('hall',H,byid['owner4-mesh0']['matrix'],'hall');existing=[r if x['id']=='hall'else x for x in existing];json.dump(existing,open(O/'scene.json','w'),indent=2);json.dump(audit,open(W/'hall-junction-correction.json','w'),indent=2)

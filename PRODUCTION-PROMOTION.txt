@@ -1,0 +1,16 @@
+Round Tower — production promotion, 13 October 2026
+
+User-approved candidate lock: 6ab3c30b5f79b9c888caccf27d5c96484592f0e8476dbfbb76668c951fa74124
+Lighting: Dramatic Directional
+Loop: 564.5329133668993 seconds (9:24.53)
+Quality tiers: 1.00, 0.85, 0.80
+
+The production build selects the approved canonical renderer by default. Its renderer, geometry, radiance and camera sources remain byte-for-byte identical to the approved candidate. Shared @nemi/ui 0.1.0 and corrected fallback media are unchanged.
+
+release.json records the build package, canonical renderer modules, scene/radiance and media hashes. The immutable candidate lock retains its original review-candidate status wording to preserve the approved hash; approval is recorded here and in PRODUCTION-RELEASE.json.
+
+Public routes: /, /#passage, /passage (entry-gated on direct visit/refresh), /ambient. Ambient review pages and authoring tools are excluded from production output. The prepared Webflow integration remains a separate staging task and is not published by this release.
+
+Previous production rollback target: dpl_4TwX26bX8J14Q17jS6vsXV5N3FzH
+Rollback command: vercel rollback dpl_4TwX26bX8J14Q17jS6vsXV5N3FzH --scope nemi2 --yes
+Do not delete the previous deployment. The hosted smoke report and promotion timestamp are recorded separately in the parent workspace outputs/production-promotion.

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tower",
+    "triangles": 574833,
+    "finite": true,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "degenerates": 0,
+    "duplicateTrianglesAtPoint0001": 0,
+    "opposingNormalTriangles": 0,
+    "attributes": [
+      "position",
+      "normal",
+      "aLightUV"
+    ],
+    "positionHash": "74fee287f63ac0bb84e6ba8792f6d45c9ce24ddf2a2ea94ac3c4e6ae972a4529"
+  },
+  {
+    "id": "hall",
+    "triangles": 384479,
+    "finite": true,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "degenerates": 0,
+    "duplicateTrianglesAtPoint0001": 0,
+    "opposingNormalTriangles": 0,
+    "attributes": [
+      "position",
+      "normal",
+      "aLightUV"
+    ],
+    "positionHash": "091b91b77d9ad6a72ea38ee859f4a3b4be3021c9b20b564258184fbde2f5c181"
+  },
+  {
+    "id": "stepped",
+    "triangles": 270899,
+    "finite": true,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "degenerates": 0,
+    "duplicateTrianglesAtPoint0001": 0,
+    "opposingNormalTriangles": 0,
+    "attributes": [
+      "position",
+      "normal",
+      "aLightUV"
+    ],
+    "positionHash": "4475c00e839a30d11af1ba91c73314ecac171044064f89b947fa642fe7375b9e"
+  },
+  {
+    "id": "return",
+    "triangles": 82695,
+    "finite": true,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "degenerates": 0,
+    "duplicateTrianglesAtPoint0001": 0,
+    "opposingNormalTriangles": 0,
+    "attributes": [
+      "position",
+      "normal",
+      "aLightUV"
+    ],
+    "positionHash": "36661de8007c1075720d50e49bf12b4fa0b0fd46cbbf0c659bc09b0be297e29f"
+  },
+  {
+    "id": "departure",
+    "triangles": 574833,
+    "finite": true,
+    "normalLengthRange": [
+      0.9999999403953552,
+      1.0
+    ],
+    "degenerates": 0,
+    "duplicateTrianglesAtPoint0001": 0,
+    "opposingNormalTriangles": 0,
+    "attributes": [
+      "position",
+      "normal",
+      "aLightUV"
+    ],
+    "positionHash": "74fee287f63ac0bb84e6ba8792f6d45c9ce24ddf2a2ea94ac3c4e6ae972a4529"
+  }
+]

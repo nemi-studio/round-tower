@@ -14,3 +14,10 @@ for(const [file,expected] of Object.entries(unified.files)){
  if(actual!==expected)throw Error('Unified renderer candidate changed: '+file);
 }
 console.log(`Verified ${Object.keys(unified.files).length} unified material, correction and illumination files.`);
+
+const corrected=JSON.parse(fs.readFileSync('study/remediation/REMEDIATION-LOCK.json'));
+for(const [file,expected] of Object.entries(corrected.files)){
+ const actual=createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+ if(actual!==expected)throw Error('Corrected renderer candidate changed: '+file);
+}
+console.log(`Verified ${Object.keys(corrected.files).length} corrected renderer, path and radiance files.`);

@@ -1,0 +1,48 @@
+{
+  "rate": 120,
+  "method": "Exact point-to-triangle distance on traversed room charts and their physical approaches; remote rooms visible only through doorway apertures are excluded; conservative between-sample bound subtracts speed/240. 0.23-unit sphere encloses the 16:9 near clipping rectangle in any look orientation.",
+  "envelope": 0.23,
+  "results": {
+    "hall": {
+      "minimum": 0.6361977615717187,
+      "time": 226.19166666666666,
+      "samples": 23999,
+      "near": [],
+      "triangle": 198297,
+      "continuousLowerBound": 0.6333200575293343
+    },
+    "stepped": {
+      "minimum": 0.7000030517577968,
+      "time": 279.3666666666667,
+      "samples": 52516,
+      "near": [],
+      "triangle": 123043,
+      "continuousLowerBound": 0.6971253477154123
+    },
+    "tower": {
+      "minimum": 0.9657558254808233,
+      "time": 546.7666666666667,
+      "samples": 15709,
+      "near": [],
+      "triangle": 418807,
+      "continuousLowerBound": 0.9628781214384389
+    },
+    "return": {
+      "minimum": 0.82047669230142,
+      "time": 478.7583333333333,
+      "samples": 43746,
+      "near": [],
+      "triangle": 77886,
+      "continuousLowerBound": 0.8175989882590355
+    },
+    "departure": {
+      "minimum": 1.5488646231831078,
+      "time": 65.23333333333333,
+      "samples": 7799,
+      "near": [],
+      "triangle": 414355,
+      "continuousLowerBound": 1.5459869191407234
+    }
+  },
+  "pass": true
+}

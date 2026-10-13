@@ -1,0 +1,3 @@
+Separate non-blocking presentation task — not included in this release
+
+Reuse the existing Garden grain as a low-opacity static CSS overlay above the artwork and below the UI, across main, ambient and fallback presentations. Make no renderer changes. Review and deploy independently after the corrected Dramatic Directional production release is stable.

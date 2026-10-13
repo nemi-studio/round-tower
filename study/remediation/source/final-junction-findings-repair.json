@@ -1,0 +1,90 @@
+{
+  "findings": [
+    {
+      "group": "stepped",
+      "finding": "Uncovered floor footprint left after rail-post removal",
+      "bounds": [
+        182.44,
+        16.7019,
+        182.56,
+        16.8219
+      ],
+      "area": 0.014400000000000666,
+      "repair": "Close with the same floor elevation and UV interpolation; no offset, new material, or added structure."
+    },
+    {
+      "group": "stepped",
+      "finding": "Uncovered floor footprint left after rail-post removal",
+      "bounds": [
+        182.44,
+        14.60666,
+        182.56,
+        14.72666
+      ],
+      "area": 0.014400000000000666,
+      "repair": "Close with the same floor elevation and UV interpolation; no offset, new material, or added structure."
+    },
+    {
+      "group": "stepped",
+      "finding": "Uncovered floor footprint left after rail-post removal",
+      "bounds": [
+        182.44,
+        18.79714,
+        182.56,
+        18.91714
+      ],
+      "area": 0.014400000000000666,
+      "repair": "Close with the same floor elevation and UV interpolation; no offset, new material, or added structure."
+    },
+    {
+      "group": "stepped",
+      "finding": "Uncovered floor footprint left after rail-post removal",
+      "bounds": [
+        182.44,
+        12.51142,
+        182.56,
+        12.63142
+      ],
+      "area": 0.014400000000000666,
+      "repair": "Close with the same floor elevation and UV interpolation; no offset, new material, or added structure."
+    },
+    {
+      "group": "return",
+      "finding": "One isolated wall triangle was stretched by a chart repair, making a false vertical mark at the wall base",
+      "face": 74243,
+      "adjacentFace": 74242,
+      "uvBefore": [
+        [
+          0.9538300633430481,
+          0.4476914703845978
+        ],
+        [
+          0.9538169503211975,
+          0.43872323632240295
+        ],
+        [
+          0.9627857208251953,
+          0.43872323632240295
+        ]
+      ],
+      "uvAfter": [
+        [
+          0.38559842109680176,
+          0.2575511038303375
+        ],
+        [
+          0.4164240185325269,
+          0.2526669969658024
+        ],
+        [
+          0.41661497950553894,
+          0.25515511631965637
+        ]
+      ],
+      "repair": "Continue the adjacent physical wall chart across their shared diagonal; preserve world coordinates and material."
+    }
+  ],
+  "geometryChanged": "Eight floor cap triangles only",
+  "cameraChanged": false,
+  "lightingChanged": false
+}

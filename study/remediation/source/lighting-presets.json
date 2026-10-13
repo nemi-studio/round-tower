@@ -1,0 +1,216 @@
+{
+  "CURRENT": {
+    "world": 0.035,
+    "lights": {}
+  },
+  "BALANCED DIRECTIONAL": {
+    "world": 0.018,
+    "lights": {
+      "Tower high": {
+        "energy": 90000,
+        "size": 18,
+        "position": [
+          -20,
+          41,
+          -15
+        ],
+        "target": [
+          12,
+          8,
+          18
+        ]
+      },
+      "Tower gallery": {
+        "energy": 14000,
+        "size": 26
+      },
+      "Tower upper": {
+        "energy": 25000,
+        "size": 24
+      },
+      "Long Hall broad": {
+        "energy": 150000,
+        "size": 24
+      },
+      "Long Hall far": {
+        "energy": 180000,
+        "size": 34
+      },
+      "Long Hall fill": {
+        "energy": 8000,
+        "size": 22
+      },
+      "Long Hall continuation": {
+        "energy": 310000,
+        "size": 54
+      },
+      "Long Hall transept": {
+        "energy": 300000,
+        "size": 50
+      },
+      "Stepped upper": {
+        "energy": 105000,
+        "size": 26,
+        "position": [
+          22,
+          68,
+          25
+        ],
+        "target": [
+          -18,
+          22,
+          65
+        ]
+      },
+      "Stepped rear": {
+        "energy": 78750,
+        "size": 28
+      },
+      "Stepped bounce": {
+        "energy": 6000,
+        "size": 24
+      },
+      "Stepped continuation": {
+        "energy": 180000,
+        "size": 56
+      },
+      "Stepped adjacent": {
+        "energy": 180000,
+        "size": 58
+      },
+      "Return reflected 36": {
+        "energy": 900,
+        "size": 4.5
+      },
+      "Return reflected 52": {
+        "energy": 1100,
+        "size": 4.5
+      },
+      "Return reflected 68": {
+        "energy": 750,
+        "size": 4.5
+      },
+      "Return reflected 83": {
+        "energy": 600,
+        "size": 4.5
+      },
+      "Return reflected 96": {
+        "energy": 450,
+        "size": 4.5
+      },
+      "Untravelled hall reflected 61": {
+        "energy": 4200,
+        "size": 5
+      },
+      "Untravelled hall reflected 69": {
+        "energy": 4000,
+        "size": 5
+      }
+    }
+  },
+  "DRAMATIC DIRECTIONAL": {
+    "world": 0.01,
+    "lights": {
+      "Tower high": {
+        "energy": 105000,
+        "size": 10,
+        "position": [
+          -20,
+          41,
+          -15
+        ],
+        "target": [
+          12,
+          8,
+          18
+        ]
+      },
+      "Tower gallery": {
+        "energy": 5000,
+        "size": 22
+      },
+      "Tower upper": {
+        "energy": 16000,
+        "size": 20
+      },
+      "Long Hall broad": {
+        "energy": 140000,
+        "size": 16
+      },
+      "Long Hall far": {
+        "energy": 160000,
+        "size": 26
+      },
+      "Long Hall fill": {
+        "energy": 3000,
+        "size": 20
+      },
+      "Long Hall continuation": {
+        "energy": 310000,
+        "size": 48
+      },
+      "Long Hall transept": {
+        "energy": 270000,
+        "size": 44
+      },
+      "Stepped upper": {
+        "energy": 80500,
+        "size": 16,
+        "position": [
+          22,
+          68,
+          25
+        ],
+        "target": [
+          -18,
+          22,
+          65
+        ]
+      },
+      "Stepped rear": {
+        "energy": 59500,
+        "size": 22
+      },
+      "Stepped bounce": {
+        "energy": 2450,
+        "size": 22
+      },
+      "Stepped continuation": {
+        "energy": 147000,
+        "size": 48
+      },
+      "Stepped adjacent": {
+        "energy": 147000,
+        "size": 50
+      },
+      "Return reflected 36": {
+        "energy": 600,
+        "size": 4
+      },
+      "Return reflected 52": {
+        "energy": 750,
+        "size": 4
+      },
+      "Return reflected 68": {
+        "energy": 500,
+        "size": 4
+      },
+      "Return reflected 83": {
+        "energy": 400,
+        "size": 4
+      },
+      "Return reflected 96": {
+        "energy": 325,
+        "size": 4
+      },
+      "Untravelled hall reflected 61": {
+        "energy": 4200,
+        "size": 4.5
+      },
+      "Untravelled hall reflected 69": {
+        "energy": 4000,
+        "size": 4.5
+      }
+    }
+  }
+}

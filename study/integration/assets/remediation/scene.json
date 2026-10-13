@@ -1,0 +1,287 @@
+[
+  {
+    "id": "tower",
+    "role": "tower",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "vertices": 1724499,
+    "attributes": {
+      "position": {
+        "file": "departure-position.f32.gz",
+        "size": 3,
+        "sha256": "74fee287f63ac0bb84e6ba8792f6d45c9ce24ddf2a2ea94ac3c4e6ae972a4529",
+        "encoding": "gzip",
+        "rawBytes": 20693988
+      },
+      "normal": {
+        "file": "departure-normal.f32.gz",
+        "size": 3,
+        "sha256": "15b47d9ed7f2f27128fa917b7bb79ccbb241f6683fa78adf09cd6bdb408d1dd1",
+        "encoding": "gzip",
+        "rawBytes": 20693988
+      },
+      "aLightUV": {
+        "size": 2,
+        "file": "tower-uv.f32.gz",
+        "sha256": "4e0dabebfbed2f9fc4d5417ea0b56a6a110c7c778851e1b5cca860e3b164da9e",
+        "encoding": "gzip",
+        "rawBytes": 13795992
+      }
+    },
+    "light": "tower-radiance.webp",
+    "lightHash": "735151a8e342364c97251f76547fa634feb6a169e98f819fa6a317b5da69fa66",
+    "sampling": {
+      "wrap": "clamp-to-edge",
+      "mipmaps": true,
+      "min": "trilinear",
+      "maxLevel": 2,
+      "paddingPixels": 8,
+      "gutterDilation": true
+    },
+    "lighting": "DRAMATIC DIRECTIONAL"
+  },
+  {
+    "id": "hall",
+    "role": "hall",
+    "matrix": [
+      -0.1736481776669303,
+      0,
+      -0.984807753012208,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0.984807753012208,
+      0,
+      -0.1736481776669303,
+      0,
+      94.57217897647446,
+      -132.7,
+      179.30170931600648,
+      1
+    ],
+    "vertices": 1153437,
+    "attributes": {
+      "position": {
+        "size": 3,
+        "file": "hall-position.f32.gz",
+        "sha256": "091b91b77d9ad6a72ea38ee859f4a3b4be3021c9b20b564258184fbde2f5c181",
+        "encoding": "gzip",
+        "rawBytes": 13841244
+      },
+      "normal": {
+        "size": 3,
+        "file": "hall-normal.f32.gz",
+        "sha256": "95bc76d2c47ee8861bfda623e6cd693200f64e1c1520f8ef1d25ddbcd0f1380f",
+        "encoding": "gzip",
+        "rawBytes": 13841244
+      },
+      "aLightUV": {
+        "size": 2,
+        "file": "hall-uv.f32.gz",
+        "sha256": "f01803d2c794cb942ad68fcb7791f34a382383797ac4969f77111b4495d3a079",
+        "encoding": "gzip",
+        "rawBytes": 9227496
+      }
+    },
+    "light": "hall-radiance.webp",
+    "lightHash": "f8620da97baef804ff3d6e672c4eb50d1c6b9204f3d104cf97f6255f6d879bf8",
+    "sampling": {
+      "wrap": "clamp-to-edge",
+      "mipmaps": true,
+      "min": "trilinear",
+      "maxLevel": 2,
+      "paddingPixels": 8,
+      "gutterDilation": true
+    },
+    "lighting": "DRAMATIC DIRECTIONAL"
+  },
+  {
+    "id": "stepped",
+    "role": "stepped",
+    "matrix": [
+      0.1736481776669302,
+      0,
+      0.984807753012208,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.984807753012208,
+      0,
+      0.1736481776669302,
+      0,
+      -9.279048223145068,
+      -140.7,
+      -340.5626216484606,
+      1
+    ],
+    "vertices": 812697,
+    "attributes": {
+      "position": {
+        "size": 3,
+        "file": "stepped-position.f32.gz",
+        "sha256": "4475c00e839a30d11af1ba91c73314ecac171044064f89b947fa642fe7375b9e",
+        "encoding": "gzip",
+        "rawBytes": 9752364
+      },
+      "normal": {
+        "size": 3,
+        "file": "stepped-normal.f32.gz",
+        "sha256": "fb9fc1f73991b4ffe8be48aa2598cb02ac96e1142000bfead2721b588e31eb3c",
+        "encoding": "gzip",
+        "rawBytes": 9752364
+      },
+      "aLightUV": {
+        "size": 2,
+        "file": "stepped-uv.f32.gz",
+        "sha256": "52478bc8f38df15f3945dd9f65b27f5e469a79b9025eda773e02b641b9adc81c",
+        "encoding": "gzip",
+        "rawBytes": 6501576
+      }
+    },
+    "light": "stepped-radiance.webp",
+    "lightHash": "00ba5bff15175c3e2ca12b6bf229f9ebf176fd493e9451ed159d8e5905cacad0",
+    "sampling": {
+      "wrap": "clamp-to-edge",
+      "mipmaps": true,
+      "min": "trilinear",
+      "maxLevel": 2,
+      "paddingPixels": 8,
+      "gutterDilation": true
+    },
+    "lighting": "DRAMATIC DIRECTIONAL"
+  },
+  {
+    "id": "return",
+    "role": "return",
+    "matrix": [
+      0.1736481776669302,
+      0,
+      0.984807753012208,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.984807753012208,
+      0,
+      0.1736481776669302,
+      0,
+      -9.279048223145068,
+      -140.7,
+      -340.5626216484606,
+      1
+    ],
+    "vertices": 248085,
+    "attributes": {
+      "position": {
+        "size": 3,
+        "file": "return-position.f32.gz",
+        "sha256": "36661de8007c1075720d50e49bf12b4fa0b0fd46cbbf0c659bc09b0be297e29f",
+        "encoding": "gzip",
+        "rawBytes": 2977020
+      },
+      "normal": {
+        "size": 3,
+        "file": "return-normal.f32.gz",
+        "sha256": "7c25f7126c78a00288a83dab6361f272b2ce1a31146baa8c5001a7dcb1befa5e",
+        "encoding": "gzip",
+        "rawBytes": 2977020
+      },
+      "aLightUV": {
+        "size": 2,
+        "file": "return-uv.f32.gz",
+        "sha256": "cb030d5ddb2218ffe322982eb12cb28b2734979732c73ebf7cd24ca9fa481a86",
+        "encoding": "gzip",
+        "rawBytes": 1984680
+      }
+    },
+    "light": "return-radiance.webp",
+    "lightHash": "71b759a37012dc319a7b2f939402615eb1726ab407cd0ec441fed9eeb149823c",
+    "sampling": {
+      "wrap": "clamp-to-edge",
+      "mipmaps": true,
+      "min": "trilinear",
+      "maxLevel": 2,
+      "paddingPixels": 8,
+      "gutterDilation": true
+    },
+    "lighting": "DRAMATIC DIRECTIONAL"
+  },
+  {
+    "id": "departure",
+    "role": "departure",
+    "matrix": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "vertices": 1724499,
+    "attributes": {
+      "position": {
+        "file": "departure-position.f32.gz",
+        "size": 3,
+        "sha256": "74fee287f63ac0bb84e6ba8792f6d45c9ce24ddf2a2ea94ac3c4e6ae972a4529",
+        "encoding": "gzip",
+        "rawBytes": 20693988
+      },
+      "normal": {
+        "file": "departure-normal.f32.gz",
+        "size": 3,
+        "sha256": "15b47d9ed7f2f27128fa917b7bb79ccbb241f6683fa78adf09cd6bdb408d1dd1",
+        "encoding": "gzip",
+        "rawBytes": 20693988
+      },
+      "aLightUV": {
+        "size": 2,
+        "file": "tower-uv.f32.gz",
+        "sha256": "4e0dabebfbed2f9fc4d5417ea0b56a6a110c7c778851e1b5cca860e3b164da9e",
+        "encoding": "gzip",
+        "rawBytes": 13795992
+      }
+    },
+    "light": "tower-radiance.webp",
+    "lightHash": "735151a8e342364c97251f76547fa634feb6a169e98f819fa6a317b5da69fa66",
+    "sampling": {
+      "wrap": "clamp-to-edge",
+      "mipmaps": true,
+      "min": "trilinear",
+      "maxLevel": 2,
+      "paddingPixels": 8,
+      "gutterDilation": true
+    },
+    "lighting": "DRAMATIC DIRECTIONAL"
+  }
+]

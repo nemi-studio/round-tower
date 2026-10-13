@@ -1,4 +1,4 @@
-import {finishScene} from '../../study/integration/materials.js';
+import {finishRemediatedScene} from '../../study/remediation/scene.js';
 import {installAntialias} from '../../study/integration/antialias.js';
 
 // Both presentation shells use this one artwork module and the same finish.
@@ -29,7 +29,7 @@ export async function createLockedArtwork({signal, onFatal = () => {}} = {}) {
         }
       });
     }
-    for (const auxiliary of [scene.portalScene, scene.clearScene]) auxiliary?.traverse(object => {
+    for (const auxiliary of [scene.portalScene, scene.clearScene,...(scene.visibilityApertures||[])]) auxiliary?.traverse(object => {
       release(object.geometry); for (const material of [object.material].flat().filter(Boolean)) release(material);
     });
     for (const owner of [scene.tower, ...scene.assembly.rooms, scene.opened, scene.range, scene.walk, scene.early, scene.collar, scene.threshold, scene.sharedStair]) release(owner.contours?.material);
@@ -37,7 +37,7 @@ export async function createLockedArtwork({signal, onFatal = () => {}} = {}) {
   };
   try {
     signal?.throwIfAborted();
-    await finishScene(scene, {assetsBase: new URL(__TOWER_LIGHT_BASE__, location.origin)});
+    await finishRemediatedScene(scene, {assetsBase: new URL(__TOWER_LIGHT_BASE__, location.origin)});
     signal?.throwIfAborted();
     antialias = await installAntialias(scene);
     signal?.throwIfAborted();

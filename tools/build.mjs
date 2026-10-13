@@ -3,7 +3,8 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {build} from 'esbuild';
 import './verify.mjs';
-const candidate=process.argv.includes('--candidate')||process.env.NEMI_CANDIDATE==='1';
+// The approved renderer is now the only public build target.
+const candidate=true;
 const ambientConfig=JSON.parse(fs.readFileSync('src/ambient/config.json','utf8'));
 const parentOrigins=ambientConfig.parentOrigins;
 for(const origin of parentOrigins)if(new URL(origin).origin!==origin||!origin.startsWith('https://'))throw Error('Ambient parents must be exact HTTPS origins');
@@ -15,7 +16,7 @@ if(candidate){
  }
 }
 if(candidate)await import('./verify-candidate.mjs');
-const lightSource='study/integration/assets';
+const lightSource='study/integration/assets/remediation';
 function filesAt(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?filesAt(path.join(dir,e.name)):[path.join(dir,e.name)]).sort();}
 const lightKey=candidate?createHash('sha256').update(filesAt(lightSource).map(p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex')).join('')).digest('hex').slice(0,16):null;
 
@@ -99,4 +100,5 @@ if(candidate){
  }
 }
 fs.writeFileSync('.generated/build-meta.json',JSON.stringify(result.metafile,null,2));
-console.log(candidate?'Private Round 2 / P1.5 candidate ready; shared UI unchanged.':'Static public build ready. Studio and export entry points excluded.');
+await (await import('./release-manifest.mjs')).writeReleaseManifest(result.metafile);
+console.log('Approved Dramatic Directional production package ready; shared UI unchanged.');

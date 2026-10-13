@@ -1,0 +1,2 @@
+from pathlib import Path
+script=Path('work/visual-remediation/geometry.py').read_text();exec(script.split('# Preserve source IDs')[0]);records=json.load(open(O/'scene.json'));r=next(r for r in records if r['id']=='return');a={k:np.fromfile(O/v['file'],np.float32).reshape(-1,v['size'])for k,v in r['attributes'].items()};r=save('return',clean(a,'return-final-planar'),r['matrix'],'return');json.dump([r if x['id']=='return'else x for x in records],open(O/'scene.json','w'),indent=2)

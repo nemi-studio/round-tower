@@ -1,0 +1,24 @@
+{
+  "name": "Round Tower \u2014 Dramatic Directional",
+  "candidateLock": "6ab3c30b5f79b9c888caccf27d5c96484592f0e8476dbfbb76668c951fa74124",
+  "duration": 564.5329133668993,
+  "qualityTiers": [
+    1,
+    0.85,
+    0.8
+  ],
+  "lightingChoice": "DRAMATIC DIRECTIONAL",
+  "lightingChoiceSha256": "ecba98f3fc974fcffc4e8c6f5faa8e32b7d2adfc8ec226799532f73994833982",
+  "lightingPresetsSha256": "23c28da22f36b0502c9c321bd3ea764280e3254cc8ba8b9fec1a14519753790a",
+  "uiPackage": "@nemi/ui",
+  "uiVersion": "0.1.0",
+  "uiTarballSha256": "c49c47da9bd343da81d55728ec9e42ac907b310ac59c0b42f3161c45bbabf3df",
+  "fallbackFiles": {
+    "static/media/film-poster.jpg": "94c30afe00c907b577a1b219a5ae6290671385bdac545aa854e871996618d194",
+    "static/media/passage-30s.mp4": "7e7041e968e2853167fbe57f0558584a978f1357bcd3b838eda0bf17378478ea",
+    "static/media/plate.jpg": "377893d95e951ec1b5f8f305dc52c63ffcb3ffadaf2539e0791b5a11b2889c0d"
+  },
+  "posterFiles": {
+    "static/assets/ambient-poster-b1dec2d619a7.webp": "b1dec2d619a7428b3bcf42b0039226c91708b1589168c38ae5f5547a2b0b36de"
+  }
+}

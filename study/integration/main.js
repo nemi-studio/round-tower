@@ -5,10 +5,12 @@ import {installAntialias} from './antialias.js';
 
 const params=new URLSearchParams(location.search),baseline=params.has('baseline'),setup=params.has('setup');
 await import(baseline?'../../artwork/stage2-final/renderer.js':'./runtime/stage2-final/renderer.js');
-const path=await import(baseline?'../../artwork/stage2-route/path.js':'./runtime/stage2-route/path.js');
+const remediate=params.has('remediation');
+const path=await import(remediate?'../remediation/path.js':baseline?'../../artwork/stage2-route/path.js':'./runtime/stage2-route/path.js');
 const seam=await import('../../artwork/stage2-seam/path.js');
+const {finishRemediatedScene}=remediate?await import('../remediation/scene.js'):{};
 const {finishScene}=await import(params.has('previous')?'../../../work/renderer-unification/before-materials.js':'./materials.js');
-const {owners,surfaces,contours,physical,ownerId}=await finishScene(loop,{enabled:!baseline&&!setup,correctGeometry:!baseline,assetsBase:new URL('./assets/',import.meta.url),...(params.has('before')?{assetsBase:new URL('../../../work/p15-final/before-assets/',import.meta.url)}:{})});
+const {owners,surfaces,contours,physical,ownerId}=await (remediate?finishRemediatedScene(loop,{proof:!params.has('baked'),inspect:params.has('inspect')}):finishScene(loop,{enabled:!baseline&&!setup,correctGeometry:!baseline,assetsBase:new URL('./assets/',import.meta.url),...(params.has('before')?{assetsBase:new URL('../../../work/p15-final/before-assets/',import.meta.url)}:{})}));
 let ready=false,scale=1,width=1920,height=1080;
 const nativeSetSize=loop.renderer.setSize.bind(loop.renderer);
 loop.renderer.setSize=(w,h)=>nativeSetSize(Math.round(w*scale),Math.round(h*scale),false);
@@ -16,7 +18,7 @@ function encode(array){const b=new Uint8Array(array.buffer,array.byteOffset,arra
 async function digest(a){const b=a instanceof ArrayBuffer?a:a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);return [...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(x=>x.toString(16).padStart(2,'0')).join('');}
 function draw(t,q=scale,w=width,h=height,debug={}){scale=q;width=w;height=h;loop.renderAt(t,w,h,debug);return loop.renderer.domElement;}
 function pose(t,w=width,h=height){draw(t,scale,w,h);const c=path.normalizeTime(t)>=path.MATCHED_START?(()=>{const c=new THREE.PerspectiveCamera(61,w/h,.14,270);path.seamPose(path.normalizeTime(t)-path.DURATION,c);return c;})():loop.camera;return{phase:path.normalizeTime(t),position:c.position.toArray(),quaternion:c.quaternion.toArray(),world:c.matrixWorld.toArray(),projection:c.projectionMatrix.toArray(),fov:c.fov,near:c.near,far:c.far};}
-function state(t,w=1920,h=1080){const phase=path.normalizeTime(t);return{...pose(t,w,h),geometry:baseline?'production-B':'approved-round2',material:baseline?'B-medium-parity':'P1.5-fixed-tower-light',deterministic:{temporalHistory:null,materialTime:null,randomSeed:null},boundary:phase===0?{velocity:seam.canonicalState(0,w,h).velocity,angularVelocity:[0,.020,0]}:null};}
+function state(t,w=1920,h=1080){const phase=path.normalizeTime(t);return{...pose(t,w,h),geometry:remediate?'remediated-round2':baseline?'production-B':'approved-round2',material:remediate?'P1.5-dramatic-directional':baseline?'B-medium-parity':'P1.5-fixed-tower-light',deterministic:{temporalHistory:null,materialTime:null,randomSeed:null},boundary:phase===0?{velocity:seam.canonicalState(0,w,h).velocity,angularVelocity:[0,.020,0]}:null};}
 function pixels(){const c=loop.renderer.domElement,gl=loop.renderer.getContext(),p=new Uint8Array(c.width*c.height*4);gl.readPixels(0,0,c.width,c.height,gl.RGBA,gl.UNSIGNED_BYTE,p);return p;}
 function presented(){const c=document.createElement('canvas');c.width=width;c.height=height;const x=c.getContext('2d',{alpha:false});x.imageSmoothingEnabled=true;x.imageSmoothingQuality='low';x.drawImage(loop.renderer.domElement,0,0,width,height);return c;}
 window.integration={baseline,path,seam,owners,surfaces,contours,physical,digest,draw,pose,state,pixels,presented,

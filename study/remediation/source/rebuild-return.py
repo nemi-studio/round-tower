@@ -1,0 +1,2 @@
+from pathlib import Path
+script=Path('work/visual-remediation/geometry.py').read_text();exec(script.split('# Preserve source IDs')[0]);existing=json.load(open(O/'scene.json'));exec(Path('work/visual-remediation/landing.py').read_text());R=clean(arrival,'return-gallery');r=save('return',R,byid['owner7-mesh0']['matrix'],'return');existing=[r if x['id']=='return'else x for x in existing];json.dump(existing,open(O/'scene.json','w'),indent=2);json.dump(audit,open(W/'return-terminal-correction.json','w'),indent=2)

@@ -1,0 +1,10 @@
+{
+  "type": "Exact doorway-plane projection degeneracy",
+  "beforeMeanPixelDifference": 57.48884693287037,
+  "fixed": true,
+  "cameraChanged": false,
+  "lightingChanged": false,
+  "geometryChanged": false,
+  "method": "One-sided aperture projection limit inside a 1e-7-unit numerical neighborhood; all actual camera matrices and drawing geometry are unchanged.",
+  "validation": "Exact and \u00b110\u00b5s samples, 40 look orientations, tiers 1/.85/.8; final build-stamped evidence in switch-check.json and motion-metrics.json."
+}

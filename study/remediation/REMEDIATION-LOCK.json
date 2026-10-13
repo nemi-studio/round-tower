@@ -1,0 +1,64 @@
+{
+  "status": "review candidate; production and Webflow unchanged",
+  "sourceBaseline": "3dfdd39",
+  "lighting": "DRAMATIC DIRECTIONAL",
+  "lightingPresetsSha256": "23c28da22f36b0502c9c321bd3ea764280e3254cc8ba8b9fec1a14519753790a",
+  "bakes": {
+    "tower": {
+      "metadataSha256": "a63aab7e1739f9b886869c742840016b5dd1dba551d2477d94002727a7087a7b",
+      "uvSha256": "4e0dabebfbed2f9fc4d5417ea0b56a6a110c7c778851e1b5cca860e3b164da9e",
+      "geometryHashes": {
+        "return": "36661de8007c1075720d50e49bf12b4fa0b0fd46cbbf0c659bc09b0be297e29f",
+        "tower": "74fee287f63ac0bb84e6ba8792f6d45c9ce24ddf2a2ea94ac3c4e6ae972a4529"
+      }
+    },
+    "hall": {
+      "metadataSha256": "e81dc14eed49b98c464e2c411a207c7a1e531cd640bba1170c6054cb96a56351",
+      "uvSha256": "f01803d2c794cb942ad68fcb7791f34a382383797ac4969f77111b4495d3a079",
+      "geometryHashes": {
+        "hall": "091b91b77d9ad6a72ea38ee859f4a3b4be3021c9b20b564258184fbde2f5c181"
+      }
+    },
+    "stepped": {
+      "metadataSha256": "4a85744b31f63d39e40c254db0b75e9488086670044124dd1e9722350a5a7987",
+      "uvSha256": "52478bc8f38df15f3945dd9f65b27f5e469a79b9025eda773e02b641b9adc81c",
+      "geometryHashes": {
+        "stepped": "4475c00e839a30d11af1ba91c73314ecac171044064f89b947fa642fe7375b9e"
+      }
+    },
+    "return": {
+      "metadataSha256": "cf1a75cbd1bae81f21a252f0d08c322d6de1364595be20a341991c70c969bb3e",
+      "uvSha256": "cb030d5ddb2218ffe322982eb12cb28b2734979732c73ebf7cd24ca9fa481a86",
+      "geometryHashes": {
+        "return": "36661de8007c1075720d50e49bf12b4fa0b0fd46cbbf0c659bc09b0be297e29f",
+        "tower": "74fee287f63ac0bb84e6ba8792f6d45c9ce24ddf2a2ea94ac3c4e6ae972a4529"
+      }
+    }
+  },
+  "duration": 564.5329133668993,
+  "sharedFactory": "src/artwork/locked.js",
+  "files": {
+    "src/artwork/locked.js": "c6a78169911ba62ae92d6502648a9e8d4962d657b6608fb9b1e850eb1230cf05",
+    "study/integration/antialias.js": "004174797eee3d9cfc39df328bd3fcd1277537412e1d0f14504be9ba4edc9dbd",
+    "study/integration/assets/remediation/departure-normal.f32.gz": "39d0c1f1727fe7d7e43cd6deda545563d8d8fadb6a9ff0fd4bed3306495745f7",
+    "study/integration/assets/remediation/departure-position.f32.gz": "b38ef7b3211aeba127dd9f577a129e431dc3840625acf5d092e7a38a79bb2468",
+    "study/integration/assets/remediation/hall-normal.f32.gz": "7c41cefbdc2d4b9eed601ca53f5c1d9454549b1dccd96bd138d125ba5d88afc3",
+    "study/integration/assets/remediation/hall-position.f32.gz": "9000970924b9a7212a0ede3a38669e8cc5efe048d6d45fc897b07d16fd31c721",
+    "study/integration/assets/remediation/hall-radiance.webp": "f8620da97baef804ff3d6e672c4eb50d1c6b9204f3d104cf97f6255f6d879bf8",
+    "study/integration/assets/remediation/hall-uv.f32.gz": "04666aee6398c8a9e9bb0aa08d7ce77e17dd3731d05c45b56e358256437aa4d5",
+    "study/integration/assets/remediation/return-normal.f32.gz": "6286b8715ec082df28eabfeaf35d0a553b79602e8593f413c44c0afafd95dddf",
+    "study/integration/assets/remediation/return-position.f32.gz": "d364cc767f20b4f49004d0113f8bef2e511e7c816d70d0b58a52768a40ec12d0",
+    "study/integration/assets/remediation/return-radiance.webp": "71b759a37012dc319a7b2f939402615eb1726ab407cd0ec441fed9eeb149823c",
+    "study/integration/assets/remediation/return-uv.f32.gz": "1cd3af18241c7ee44eae5b0e81e987373396b780bacabecb44777664aeb7714b",
+    "study/integration/assets/remediation/scene.json": "b6b7a3d99bbfa5a47f85c4af333f378debda9d5cb12389ec35eaf757cf8f13c6",
+    "study/integration/assets/remediation/stepped-normal.f32.gz": "002d4c0ef6f8311d8342c1babd7d79af97e1d25f6ac0591622eb75210d4f91d9",
+    "study/integration/assets/remediation/stepped-position.f32.gz": "2e5171adf60043137f03ca3411a3a9be4c0591594c0018bac5d0fb7430d2ab03",
+    "study/integration/assets/remediation/stepped-radiance.webp": "00ba5bff15175c3e2ca12b6bf229f9ebf176fd493e9451ed159d8e5905cacad0",
+    "study/integration/assets/remediation/stepped-uv.f32.gz": "4b3a1697116dda5683c599daef70ebc5aea95bda070422130a80e845cfcd7871",
+    "study/integration/assets/remediation/tower-radiance.webp": "735151a8e342364c97251f76547fa634feb6a169e98f819fa6a317b5da69fa66",
+    "study/integration/assets/remediation/tower-uv.f32.gz": "8c32ecbc2ca9c0792ffe148d6296feb878fc262c61d14face22380326f752fd6",
+    "study/integration/quality.js": "be602bbcccd0df054a39cd250effa47ecabb550b2a66364153c8b69bd9f1e24e",
+    "study/remediation/path.js": "6358ad9f7172435be6c6c75f1fea3fceedf3db0dd0e95e9cdfefedb19317cce2",
+    "study/remediation/scene.js": "49cc011598faba2437f448fab6179bddbf6740873d5ac313bf1686644d2dce39"
+  }
+}

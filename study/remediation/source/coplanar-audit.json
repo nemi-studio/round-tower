@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tower",
+    "flatTriangles": 175029,
+    "trianglesTested": 175029,
+    "totalProjectedArea": 503597.3812670966,
+    "overlapPatchesAbovePoint002": [],
+    "method": "Same-facing flat planes grouped within 0.002 scene units; projected polygon-union area compared with triangle-area sum. Excludes curved faces and independent room charts."
+  },
+  {
+    "id": "hall",
+    "flatTriangles": 360799,
+    "trianglesTested": 360799,
+    "totalProjectedArea": 806163.2328066126,
+    "overlapPatchesAbovePoint002": [],
+    "method": "Same-facing flat planes grouped within 0.002 scene units; projected polygon-union area compared with triangle-area sum. Excludes curved faces and independent room charts."
+  },
+  {
+    "id": "stepped",
+    "flatTriangles": 242355,
+    "trianglesTested": 242355,
+    "totalProjectedArea": 905232.9965122946,
+    "overlapPatchesAbovePoint002": [],
+    "method": "Same-facing flat planes grouped within 0.002 scene units; projected polygon-union area compared with triangle-area sum. Excludes curved faces and independent room charts."
+  },
+  {
+    "id": "return",
+    "flatTriangles": 8685,
+    "trianglesTested": 7806,
+    "totalProjectedArea": 7569.720157850021,
+    "overlapPatchesAbovePoint002": [],
+    "method": "Same-facing flat planes grouped within 0.002 scene units; projected polygon-union area compared with triangle-area sum. Excludes curved faces and independent room charts."
+  }
+]

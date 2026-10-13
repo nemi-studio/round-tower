@@ -1,0 +1,41 @@
+{
+  "method": "Exact UV triangle polygon intersections; shared edges have zero area. Numerical tolerance 0.05 square texel.",
+  "results": [
+    {
+      "group": "tower",
+      "atlas": 8192,
+      "triangles": 574833,
+      "maximumIntersectionTexels": 0.03472611426756578,
+      "totalIntersectionTexels": 0.5112832110790683,
+      "overlapsAbovePoint05Texel": [],
+      "seconds": 7.099945068359375
+    },
+    {
+      "group": "hall",
+      "atlas": 8192,
+      "triangles": 384479,
+      "maximumIntersectionTexels": 0.012156362883804173,
+      "totalIntersectionTexels": 0.30137760225963744,
+      "overlapsAbovePoint05Texel": [],
+      "seconds": 6.393105983734131
+    },
+    {
+      "group": "stepped",
+      "atlas": 8192,
+      "triangles": 270899,
+      "maximumIntersectionTexels": 0.04409801959991455,
+      "totalIntersectionTexels": 0.609700924572342,
+      "overlapsAbovePoint05Texel": [],
+      "seconds": 5.571794033050537
+    },
+    {
+      "group": "return",
+      "atlas": 4096,
+      "triangles": 82695,
+      "maximumIntersectionTexels": 0.04755778421474588,
+      "totalIntersectionTexels": 0.6148101413131486,
+      "overlapsAbovePoint05Texel": [],
+      "seconds": 1.941795825958252
+    }
+  ]
+}
