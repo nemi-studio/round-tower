@@ -1,4 +1,4 @@
-Presentation finish — preview pending approval
+Presentation finish — production promotion approved 2026-10-13
 
 Artwork lock: 6ab3c30b5f79b9c888caccf27d5c96484592f0e8476dbfbb76668c951fa74124
 Production rollback: dpl_CCRev2gBfLna5KZdJ3HekGdsA9kS
@@ -26,6 +26,8 @@ Fallback: media-only overlays; text remains clear. The bottom 56 CSS pixels of t
 video are unoverlaid so the transport controls and focus indicators remain unobscured.
 All grain surfaces use pointer-events:none and fixed 512px repetition without scaling.
 
-This branch is for Vercel preview only. Promotion requires visual approval.
+The user approved the 1.75% static grain and Leave removal for production.
+The approved preview was reviewed before promotion; review pages are excluded
+from the production build. Renderer and artwork checksums remain unchanged.
 Webflow remains unpublished. Updating an existing host will require the prepared snippet
 containing the parent grain layer; the iframe loading/message contract is unchanged.
