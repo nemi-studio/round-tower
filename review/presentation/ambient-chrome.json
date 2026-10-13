@@ -1,0 +1,69 @@
+{
+  "engine": "chrome",
+  "base": "https://tower.nemi.studio",
+  "environment": "Instrumented cross-origin review fixture, not a Webflow staging page",
+  "checks": [
+    "phone poster only / zero renderer requests",
+    "phone grain without renderer",
+    "phone zero canvas / WebGL",
+    "phone no retry on eligibility change",
+    "small desktop poster only / zero renderer requests",
+    "small desktop grain without renderer",
+    "small desktop zero canvas / WebGL",
+    "small desktop no retry on eligibility change",
+    "landscape phone poster only / zero renderer requests",
+    "landscape phone grain without renderer",
+    "landscape phone zero canvas / WebGL",
+    "landscape phone no retry on eligibility change",
+    "reduced motion poster only / zero renderer requests",
+    "reduced motion grain without renderer",
+    "reduced motion zero canvas / WebGL",
+    "reduced motion no retry on eligibility change",
+    "Save-Data poster only / zero renderer requests",
+    "Save-Data grain without renderer",
+    "Save-Data zero canvas / WebGL",
+    "Save-Data no retry on eligibility change",
+    "Lazy: zero iframe/renderer requests before intersection",
+    "Adapter reached first scheduled frame",
+    "Poster remains until actual frame",
+    "No parent canvas/context probe",
+    "Real first frame gated by full-buffer GPU completion",
+    "One parent grain covers poster and live artwork",
+    "Zero visitor input handlers",
+    "Frame and canvas inert / not focusable / pointer transparent",
+    "Canonical clock advances",
+    "Offscreen cancels scheduling",
+    "Offscreen time frozen exactly",
+    "Resume exact last pixels / no hidden-time catch-up",
+    "Forward motion resumes",
+    "Tab hidden pauses child RAF",
+    "Tab resume exact",
+    "No duplicate iframe or scheduler",
+    "Context loss returns to retained poster",
+    "Child posts real context-loss error",
+    "failed WebGL context retains poster / removes iframe",
+    "failed WebGL context child error message",
+    "failed WebGL context no duplicate retry",
+    "failed renderer module retains poster / removes iframe",
+    "failed renderer module child error message",
+    "failed renderer module no duplicate retry",
+    "unresponsive renderer timeout retains poster / removes iframe",
+    "unresponsive renderer timeout no duplicate retry",
+    "No uncaught runtime errors"
+  ],
+  "cases": [
+    {
+      "name": "failed WebGL context",
+      "foregroundAtTestStart": true
+    },
+    {
+      "name": "failed renderer module",
+      "foregroundAtTestStart": true
+    },
+    {
+      "name": "unresponsive renderer timeout",
+      "foregroundAtTestStart": true
+    }
+  ],
+  "errors": []
+}

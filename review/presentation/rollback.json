@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-10-13T15:18:42.444Z",
+  "previous": {
+    "id": "dpl_CCRev2gBfLna5KZdJ3HekGdsA9kS",
+    "url": "https://round-tower-gqy6eq003-nemi2.vercel.app",
+    "readyState": "READY",
+    "target": "production",
+    "aliases": [
+      "round-tower-nemi2.vercel.app",
+      "round-tower-git-main-nemi2.vercel.app"
+    ],
+    "gitSource": {
+      "ref": "main",
+      "repoId": 1404819763,
+      "sha": "b6263927159807b3dac7598cae37a97effd0fc38",
+      "type": "github",
+      "prId": null
+    },
+    "meta": {
+      "githubCommitSha": "b6263927159807b3dac7598cae37a97effd0fc38"
+    }
+  },
+  "project": {
+    "id": "prj_DpgxFKi1hOjD6Ts5AqeLas4NOzdl",
+    "name": "round-tower",
+    "ssoProtection": {
+      "deploymentType": "all_except_custom_domains"
+    },
+    "productionBranch": "main",
+    "buildCommand": "npm run build",
+    "autoAssignCustomDomains": true,
+    "deploymentExpiration": {
+      "expirationDays": 30,
+      "expirationDaysProduction": 30,
+      "expirationDaysCanceled": 30,
+      "expirationDaysErrored": 30,
+      "deploymentsToKeep": 10
+    }
+  },
+  "rollbackCommand": "vercel rollback dpl_CCRev2gBfLna5KZdJ3HekGdsA9kS --scope nemi2 --yes",
+  "approvedCandidateLock": "6ab3c30b5f79b9c888caccf27d5c96484592f0e8476dbfbb76668c951fa74124"
+}

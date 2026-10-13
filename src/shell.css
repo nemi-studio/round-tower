@@ -6,9 +6,6 @@ html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
 #experience { position: fixed; inset: 0; pointer-events: none; }
 #world { pointer-events: auto; display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; outline: none; }
 #world:active { cursor: grabbing; }
-#world:focus-visible { outline: 1px solid #777; outline-offset: -4px; }
-#leave { pointer-events: auto; position: fixed; right: max(var(--nemi-space-5), env(safe-area-inset-right)); bottom: max(var(--nemi-space-5), env(safe-area-inset-bottom)); z-index: 4; }
-#look-hint { position: fixed; bottom: var(--nemi-space-6); left: 50%; transform: translateX(-50%); background: var(--nemi-paper-surface); padding: var(--nemi-space-2) var(--nemi-space-3); border-radius: var(--nemi-radius-small); pointer-events: none; }
 .static-mode, .static-mode body { height: auto; min-height: 100%; overflow: auto; }
 .static-mode #static-view { max-width: 760px; margin: 0 auto; padding: var(--nemi-space-6) max(var(--nemi-space-5), env(safe-area-inset-right)) max(var(--nemi-space-5), env(safe-area-inset-bottom)) max(var(--nemi-space-5), env(safe-area-inset-left)); }
 .static-header { border-bottom: var(--nemi-border-width) solid var(--nemi-border); padding-bottom: var(--nemi-space-5); }

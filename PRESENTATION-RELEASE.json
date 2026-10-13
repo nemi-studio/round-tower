@@ -1,0 +1,25 @@
+{
+  "source": "Garden src/render/grade.ts",
+  "sourceSha256": "69698916e40395865b9c05a5e22513aaaa3dcd9a2ed8e285d77797702c8c2636",
+  "sourceLines": "189\u2013191",
+  "pattern": "fract(sin(x * 311.7 + y * 1471.3) * 43758.5453) - 0.5",
+  "phase": 0,
+  "cssCellPixels": 1,
+  "dimensions": [
+    512,
+    512
+  ],
+  "file": "assets/garden-grain-489b5e7a88c7.png",
+  "sha256": "489b5e7a88c796cf884ab75c86445756c222f4fdd45121c0385b5547fd88bd0f",
+  "bytes": 356576,
+  "encoding": "8-bit grayscale + alpha PNG, lossless. Negative field = black; positive = white; alpha = 2 \u00d7 absolute field. No smoothing, edge blending, resizing or new random seed.",
+  "tile": "Uncorrelated field repeats at 512 CSS pixels. Wrap statistics checked rather than altering edge pixels.",
+  "seamMeanStep": 0.31948146446078424,
+  "interiorMeanStep": 0.332705022291451,
+  "seamRatio": 0.9602544087264098,
+  "device": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+  "runtime": "Static self-hosted PNG; this offline extraction code is never shipped.",
+  "userApproval": "2026-10-13: freeze existing Garden pattern into a local static alpha overlay",
+  "opacity": 0.0175,
+  "leaveControl": false
+}

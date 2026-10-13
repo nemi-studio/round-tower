@@ -1,0 +1,77 @@
+{
+  "device": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "method": "Same compiled live renderer, 60 warm-up frames then 240 completed-frame samples per block; alternating off/on/on/off. Each sample ends in a synchronous one-pixel readback. CSS compositor work lies outside this renderer completion measurement. No extra sampling or RAF in production.",
+  "gpuTimings": [
+    1.775875,
+    1.769708,
+    1.77875,
+    1.792541,
+    1.788624,
+    1.774499,
+    1.76925,
+    1.776666,
+    1.782916,
+    1.781749,
+    1.774374
+  ],
+  "blocks": [
+    {
+      "grain": false,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "n": 240,
+      "mean": 2.3695833333302287,
+      "p95": 3.5,
+      "p99": 3.699999999254942
+    },
+    {
+      "grain": true,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "n": 240,
+      "mean": 2.4158333333364377,
+      "p95": 3.5,
+      "p99": 3.700000001527369
+    },
+    {
+      "grain": true,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "n": 240,
+      "mean": 2.4012499999875825,
+      "p95": 3.5049999998882395,
+      "p99": 3.699999999254942
+    },
+    {
+      "grain": false,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "n": 240,
+      "mean": 2.3979166666977108,
+      "p95": 3.5049999998882395,
+      "p99": 3.7610000001639112
+    }
+  ],
+  "off": {
+    "mean": 2.3837500000139697,
+    "p95": 3.5,
+    "p99": 3.699999999254942
+  },
+  "on": {
+    "mean": 2.40854166666201,
+    "p95": 3.5,
+    "p99": 3.699999999254942
+  }
+}

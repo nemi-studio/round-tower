@@ -69,7 +69,7 @@ edit('public/runtime.js',s=>{
 });
 fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');fs.cpSync('static','dist',{recursive:true});
 if(candidate)fs.cpSync(lightSource,'dist/assets/light-'+lightKey,{recursive:true,filter:p=>!p.includes('/hall/')&&!p.endsWith('/hall')&&!p.endsWith('/hall-reference.json')});
-const result=await build({entryPoints:['src/boot.js',...(candidate?['src/ambient/entry.js']:[])],define:{__TOWER_LIGHT_BASE__:JSON.stringify('/assets/light-'+lightKey+'/'),__TOWER_PARENT_ORIGINS__:JSON.stringify(parentOrigins),__TOWER_AMBIENT_START__:JSON.stringify(ambientConfig.startSeconds)},bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,loader:{'.woff2':'file'},assetNames:'fonts/[name]-[hash]',alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
+const result=await build({external:['/assets/garden-grain-489b5e7a88c7.png'],entryPoints:['src/boot.js',...(candidate?['src/ambient/entry.js']:[])],define:{__TOWER_LIGHT_BASE__:JSON.stringify('/assets/light-'+lightKey+'/'),__TOWER_PARENT_ORIGINS__:JSON.stringify(parentOrigins),__TOWER_AMBIENT_START__:JSON.stringify(ambientConfig.startSeconds)},bundle:true,splitting:true,format:'esm',target:'es2022',outdir:'dist/assets',entryNames:'entry-[hash]',chunkNames:'[name]-[hash]',minify:true,sourcemap:false,metafile:true,loader:{'.woff2':'file'},assetNames:'fonts/[name]-[hash]',alias:{three:path.resolve('.generated/round-tower/dist/vendor/three.module.js')},legalComments:'linked'});
 const entry=Object.keys(result.metafile.outputs).find(k=>result.metafile.outputs[k].entryPoint==='src/boot.js');
 const publicPath=p=>'/'+p.replace(/^dist\//,'');
 const css=result.metafile.outputs[entry].cssBundle;
@@ -88,6 +88,7 @@ if(candidate){
   // pending. It uses the shipped embed contract, without relaxing the site CSP.
   const poster=fs.readdirSync('static/assets').find(n=>n.startsWith('ambient-poster-')&&n.endsWith('.webp'));
   let embed=fs.readFileSync('src/ambient/webflow-embed.template.html','utf8').replace('__POSTER_URL__','/assets/'+poster)
+   .replace('__GRAIN_URL__','/assets/garden-grain-489b5e7a88c7.png')
    .replace("const AMBIENT_URL = '__AMBIENT_URL__';","const AMBIENT_URL = new URL('/ambient', location.href).href;");
   const script=embed.match(/<script>([\s\S]+)<\/script>/)[1];
   embed=embed.replace(/<script>[\s\S]+<\/script>/,'<script src="/ambient-review/host.js"></script>');
@@ -98,6 +99,11 @@ if(candidate){
   fs.writeFileSync('dist/ambient-review/style.css',`body{margin:0;background:#f7f5ef;color:#272520;font-family:Arial,sans-serif}header,footer{padding:32px}h1{font-size:28px;font-weight:400}p{font-size:14px;line-height:1.5}.spacer{height:110vh}`+rules.join('\n'));
   fs.writeFileSync('dist/ambient-review.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Round Tower — ambient review</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/ambient-review/style.css"></head><body><header><p>NEMI · RESEARCH 003</p><h1>Round Tower</h1><p>Ambient integration preview. Scroll past the artwork to test pause and resume.</p></header>'+embed+'<footer><p>Webflow staging approval remains pending.</p></footer><div class="spacer"></div></body></html>');
  }
+}
+if(process.env.NEMI_PRESENTATION_REVIEW==='1'&&process.env.VERCEL_ENV!=='production'){
+ fs.cpSync('review/presentation','dist/presentation-review',{recursive:true});
+ const review='dist/presentation-review/index.html';
+ fs.writeFileSync(review,fs.readFileSync(review,'utf8').replace('__ENTRY_STYLE__',publicPath(css)));
 }
 fs.writeFileSync('.generated/build-meta.json',JSON.stringify(result.metafile,null,2));
 await (await import('./release-manifest.mjs')).writeReleaseManifest(result.metafile);

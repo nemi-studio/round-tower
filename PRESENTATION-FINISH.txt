@@ -1,0 +1,31 @@
+Presentation finish — preview pending approval
+
+Artwork lock: 6ab3c30b5f79b9c888caccf27d5c96484592f0e8476dbfbb76668c951fa74124
+Production rollback: dpl_CCRev2gBfLna5KZdJ3HekGdsA9kS
+
+No renderer, artwork, camera, pace, lightmaps, seam or quality-policy changes.
+Leave, its hit area/icon/listeners/shortcut and the transient look hint are removed.
+The entry is unchanged. Normal browser back/forward and /passage gating remain.
+The canvas retains its existing look input; its accessible label no longer advertises Escape.
+
+Frozen Garden field: grayscale/alpha PNG, 512 x 512, one cell per CSS pixel.
+Exact source formula and phase are preserved; no edge blending or new noise design.
+Garden uses signed luminance-dependent shader grain, not a reusable CSS asset.
+The user approved freezing its pattern for an ordinary alpha-composited image.
+Final opacity: 0.0175. Approximately 42–59% of Garden's grain deviation on neutral
+middle/pale fields; the initial suggested 0.035 measured approximately full strength.
+Only opacity was tuned. No animation, seeds, blend effects or runtime generation.
+
+A small standalone CSS layer is shared by the main/fallback shell and mirrored by the
+existing framework-free ambient embed. @nemi/ui 0.1.0 stays unchanged: there was no
+existing shared grain primitive, and no package release is needed for this presentation.
+
+Main: fixed overlay inside the hidden/live section; absent from the clean entry.
+Ambient: one parent layer above both poster and iframe; nothing added inside the iframe.
+Fallback: media-only overlays; text remains clear. The bottom 56 CSS pixels of the native
+video are unoverlaid so the transport controls and focus indicators remain unobscured.
+All grain surfaces use pointer-events:none and fixed 512px repetition without scaling.
+
+This branch is for Vercel preview only. Promotion requires visual approval.
+Webflow remains unpublished. Updating an existing host will require the prepared snippet
+containing the parent grain layer; the iframe loading/message contract is unchanged.

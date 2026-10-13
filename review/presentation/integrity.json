@@ -1,0 +1,15 @@
+{
+  "candidateLockUnchanged": true,
+  "rendererModulesUnchanged": true,
+  "protectedSourceFiles": 292,
+  "changedProtectedSources": [],
+  "ambientHostBehaviorUnchanged": true,
+  "unchangedOutputFiles": 51,
+  "baselineOutputFiles": 54,
+  "qualityTiers": [
+    1,
+    0.85,
+    0.8
+  ],
+  "duration": 564.5329133668993
+}

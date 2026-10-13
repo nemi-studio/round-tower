@@ -1,0 +1,30 @@
+{
+  "engine": "webkit",
+  "base": "http://127.0.0.1:4324",
+  "checks": [
+    "Entry grain not visible",
+    "One static ordinary-alpha overlay",
+    "CSS grain leaves rendered pixels identical",
+    "Repeated identical frame screenshot",
+    "No Leave node or live control",
+    "No hidden corner hit area",
+    "Accessible name has no obsolete Leave instruction",
+    "Resize keeps grain scale and phase",
+    "Tab visibility exact resume",
+    "Back restores clean entry",
+    "Exact boundary pixels T = 0",
+    "No runtime errors"
+  ],
+  "errors": [],
+  "timings": [],
+  "style": {
+    "opacity": "0.0175",
+    "pointerEvents": "none",
+    "backgroundImage": "url(\"http://127.0.0.1:4324/assets/garden-grain-489b5e7a88c7.png\")",
+    "backgroundSize": "512px 512px",
+    "backgroundPosition": "0px 0px",
+    "backgroundAttachment": "fixed",
+    "animationName": "none",
+    "mixBlendMode": "normal"
+  }
+}

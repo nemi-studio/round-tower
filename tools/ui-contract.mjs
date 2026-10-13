@@ -11,9 +11,10 @@ assert.ok(import.meta.resolve('@nemi/ui/icons'));assert.ok(import.meta.resolve('
 for(const group of ['dependencies','devDependencies'])for(const value of Object.values(pkg[group]||{})){assert.ok(!/workspace:|\/Users\/|localhost|file:(?:\/|\.\.)/.test(value));}
 const html=fs.readFileSync('src/index.html','utf8'),css=fs.readFileSync('src/shell.css','utf8'),boot=fs.readFileSync('src/boot.js','utf8');
 assert.ok(!html.includes('<body class="nemi-root">'));
-assert.ok(html.includes('nemi-entry nemi-root'));assert.ok(html.includes('nemi-leave'));
+assert.ok(html.includes('nemi-entry nemi-root'));assert.ok(!html.includes('nemi-leave'));
 assert.ok(css.includes('#experience { position: fixed; inset: 0; pointer-events: none; }'));
-assert.ok(css.includes('#world { pointer-events: auto;'));assert.ok(css.includes('#leave { pointer-events: auto;'));
+assert.ok(css.includes('#world { pointer-events: auto;'));assert.ok(!css.includes('#leave'));
+assert.ok(!boot.includes("@nemi/ui/icons")&&!boot.includes("querySelector('#leave')")&&!boot.includes("e.key==='Escape'"));
 assert.ok(boot.includes("if(!loading)loading=import('./live.js')"));
 const installed=JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.resolve('@nemi/ui'))),'../package.json')));assert.equal(Object.keys(installed.dependencies||{}).length,0);
 const meta=JSON.parse(fs.readFileSync('.generated/build-meta.json'));const entry=Object.values(meta.outputs).find(x=>x.entryPoint==='src/boot.js');assert.ok(entry.cssBundle);assert.ok(!Object.keys(entry.inputs).some(x=>x.startsWith('.generated/')));
