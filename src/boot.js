@@ -28,7 +28,7 @@ else {
    if(!seen){hint.hidden=false;hintTimer=setTimeout(()=>hint.hidden=true,5500);}
   }catch(error){
    console.error('Round Tower could not start.',error);player?.dispose();document.querySelectorAll('canvas').forEach(c=>c.remove());showStatic();
-  }finally{enter.disabled=false;enter.textContent='Enter';entry.removeAttribute('aria-busy');}
+  }finally{enter.disabled=false;enter.textContent='enter';entry.removeAttribute('aria-busy');}
  }
  function stop(){request++;active=false;player?.pause();clearTimeout(hintTimer);hint.hidden=true;experience.hidden=true;entry.hidden=false;enter.focus({preventScroll:true});}
  enter.addEventListener('click',()=>start());

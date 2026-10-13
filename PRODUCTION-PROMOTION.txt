@@ -14,3 +14,5 @@ Public routes: /, /#passage, /passage (entry-gated on direct visit/refresh), /am
 Previous production rollback target: dpl_4TwX26bX8J14Q17jS6vsXV5N3FzH
 Rollback command: vercel rollback dpl_4TwX26bX8J14Q17jS6vsXV5N3FzH --scope nemi2 --yes
 Do not delete the previous deployment. The hosted smoke report and promotion timestamp are recorded separately in the parent workspace outputs/production-promotion.
+
+Follow-up entry copy approved by user: remove the NEMI / RESEARCH 003 entry mark; retain only Round Tower, A continuous passage through an impossible building., and lower-case enter. Apply only to the desktop entry. Renderer lock and shared UI package stay unchanged.
